@@ -24,7 +24,7 @@ export const Backdrop: React.FC<{ accent: string; focus?: [number, number][] }> 
     return pts.join(" ");
   };
   return (
-    <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0, filter: `blur(${fo * 7}px)`, opacity: 1 - fo * 0.45 }}>
+    <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0, filter: fo > 0.01 ? `blur(${fo * 7}px)` : "none", opacity: 1 - fo * 0.45 }}>
       {Array.from({ length: 34 }, (_, i) => {
         const k = 1 + Math.floor(hash(i + 9) * 3); // ganze Umlaeufe pro Video
         const x = CONTENT.x + hash(i) * CONTENT.w;
@@ -45,7 +45,7 @@ export const Backdrop: React.FC<{ accent: string; focus?: [number, number][] }> 
 export const Defocus: React.FC<{ from: number; to?: number; amount?: number; children: React.ReactNode }> = ({ from, to = 1e9, amount = 1, children }) => {
   const f = useCurrentFrame();
   const d = interpolate(f, [from, from + 6, to - 4, to], [0, 1, 1, 0], clamp) * amount;
-  return <div style={{ filter: `blur(${d * 7}px)`, opacity: 1 - d * 0.6 }}>{children}</div>;
+  return <div style={{ filter: d > 0.01 ? `blur(${d * 7}px)` : "none", opacity: 1 - d * 0.6 }}>{children}</div>;
 };
 
 // Szenen-Rahmen: Einblendung (aufsteigen, kurz unscharf), Ausblendung am Ende.
@@ -58,7 +58,7 @@ export const SceneIn: React.FC<{ dur: number; enter?: boolean; exit?: boolean; c
         position: "absolute",
         inset: 0,
         opacity: interpolate(f, [0, 4], [0, 1], clamp) * (exit ? interpolate(f0, [dur - 4, dur], [1, 0], clamp) : 1),
-        filter: `blur(${interpolate(f, [0, 4], [8, 0], clamp)}px)`,
+        filter: f < 4 ? `blur(${interpolate(f, [0, 4], [8, 0], clamp)}px)` : "none",
         translate: `0px ${interpolate(f, [0, 8], [40, 0], { ...clamp, easing: ease })}px`, // keine Drift: sonst wandert Text in die Sicherheitszone
       }}
     >

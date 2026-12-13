@@ -42,10 +42,10 @@ export const WordReveal: React.FC<{
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             }),
-            filter: `blur(${interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 4], [5, 0], {
+            filter: frame < (w.start - 0.05) * fps + 4 ? `blur(${interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 4], [5, 0], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
-            })}px)`,
+            })}px)` : "none",
             translate: interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 6], ["0px 12px", "0px 0px"], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",

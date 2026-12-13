@@ -62,7 +62,9 @@ const F = 1 / 30;
 const CHANGES = ["s2", "s3", "s5", "s7", "s9", "s11", "s12"]; // Szenenwechsel
 function cues() {
   const c = [];
-  const add = (file, t) => c.push({ file, at: Math.max(0, +t.toFixed(3)) });
+  // Feedback v4: chime, sparkle, thud und tick klingen nach Rassel (fast nur Energie > 4 kHz) und werden nicht verwendet.
+  const BANNED = new Set(["chime", "sparkle", "thud", "tick"]);
+  const add = (file, t) => { if (!BANNED.has(file)) c.push({ file, at: Math.max(0, +t.toFixed(3)) }); };
   const W = (sid, text, nth = 0) => at(sid, text, nth);
   for (const sid of CHANGES) add("whoosh", id(sid).from - 0.1);
   // Hook: Einschlag auf Frame 0 (beim Loop loest er den Riser vom Ende auf), "?"-Ring bei "worth."

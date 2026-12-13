@@ -45,3 +45,7 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 ## al-ikhlas (v4, Rueckmeldung: "Sehr gut gemacht", nur 2 Aenderungen)
 28. **Kein Rassel-Sound:** Der Tick-/Rassel-Effekt (u. a. beim Einblenden der Verse, beim Zaehler) ist schlecht. Tick-SFX werden nicht mehr verwendet.
 29. **Kein kosmisches Flackern in den Vers-Kaesten:** Hintergrund-Sterne funkelten durch die durchscheinenden Karten. Karten sind jetzt deckend, Sterne funkeln nicht mehr (ruhiger Hintergrund).
+
+## al-ikhlas (v4.1, Rueckmeldung: Rassel und Flackern noch da)
+30. **Rassel = chime, sparkle, thud, tick:** Analyse: Diese vier SFX bestehen fast nur aus Energie > 4 kHz (auch der "thud" ist ein hohes Knistern) und klingen wie Rasseln. Sie werden nicht mehr verwendet (Sperrliste in build-timeline.mjs). Bleiben: whoosh, swish, pop, boom, riser.
+31. **Flackern = Render-Aussetzer:** Einzelne Bilder zeigten die Vers-Karte halb oder gar nicht (33 Bilder im Video). Ursache: CSS-Filter blur(0px) auf vielen Elementen (Szene, Hintergrund, jedes Wort). Filter jetzt nur noch aktiv, solange der Wert > 0 ist. check-video hat einen Flacker-Test (Einzelbild-Ausreisser), der solche Bilder findet.

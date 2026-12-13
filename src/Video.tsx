@@ -96,7 +96,7 @@ const Mover: React.FC<{ swap: number; dy?: number; children: React.ReactNode }> 
 const FadeOut: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
   const f = useCurrentFrame();
   const k = interpolate(f, [at, at + 8], [0, 1], clamp);
-  return <div style={{ position: "absolute", inset: 0, opacity: 1 - k, filter: `blur(${k * 10}px)` }}>{children}</div>;
+  return <div style={{ position: "absolute", inset: 0, opacity: 1 - k, filter: k > 0.01 ? `blur(${k * 10}px)` : "none" }}>{children}</div>;
 };
 const FadeIn: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
   const f = useCurrentFrame();

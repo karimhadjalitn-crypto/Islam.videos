@@ -1058,16 +1058,8 @@
    "at": 5.079
   },
   {
-   "file": "chime",
-   "at": 5.329
-  },
-  {
    "file": "whoosh",
    "at": 5.464
-  },
-  {
-   "file": "chime",
-   "at": 6.464
   },
   {
    "file": "pop",
@@ -1092,10 +1084,6 @@
   {
    "file": "swish",
    "at": 11.154
-  },
-  {
-   "file": "chime",
-   "at": 11.504
   },
   {
    "file": "pop",
@@ -1130,10 +1118,6 @@
    "at": 20.777
   },
   {
-   "file": "chime",
-   "at": 21.127
-  },
-  {
    "file": "pop",
    "at": 22.559
   },
@@ -1158,20 +1142,12 @@
    "at": 25.073
   },
   {
-   "file": "chime",
-   "at": 25.663
-  },
-  {
    "file": "pop",
    "at": 28.863
   },
   {
    "file": "pop",
    "at": 30.082
-  },
-  {
-   "file": "sparkle",
-   "at": 30.282
   },
   {
    "file": "whoosh",
@@ -1182,28 +1158,12 @@
    "at": 31.533
   },
   {
-   "file": "chime",
-   "at": 31.883
-  },
-  {
-   "file": "thud",
-   "at": 32.267
-  },
-  {
-   "file": "sparkle",
-   "at": 32.334
-  },
-  {
-   "file": "thud",
-   "at": 33.581
+   "file": "pop",
+   "at": 32.134
   },
   {
    "file": "swish",
    "at": 33.689
-  },
-  {
-   "file": "sparkle",
-   "at": 33.781
   },
   {
    "file": "pop",
@@ -1224,10 +1184,6 @@
   {
    "file": "swish",
    "at": 38.003
-  },
-  {
-   "file": "chime",
-   "at": 38.353
   },
   {
    "file": "pop",
@@ -1254,10 +1210,6 @@
    "at": 45.498
   },
   {
-   "file": "thud",
-   "at": 45.53
-  },
-  {
    "file": "pop",
    "at": 47.345
   },
@@ -1266,20 +1218,12 @@
    "at": 49.883
   },
   {
-   "file": "chime",
-   "at": 50.033
-  },
-  {
    "file": "riser",
    "at": 52.368
   },
   {
    "file": "boom",
    "at": 54.098
-  },
-  {
-   "file": "sparkle",
-   "at": 54.398
   },
   {
    "file": "whoosh",
@@ -1298,7 +1242,7 @@
    "at": 58.076
   },
   {
-   "file": "chime",
+   "file": "pop",
    "at": 58.761
   },
   {

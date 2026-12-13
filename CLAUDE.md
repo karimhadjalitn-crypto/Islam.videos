@@ -50,3 +50,5 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Auch einzelne arabische Begriffe (As-Samad, Ikhlas usw.) werden nicht gesprochen, nur englisch umschrieben; Arabisch steht nur im Bild. Jeder Vers muss im Bild komplett sichtbar sein (einzeln in Vollbreite pruefen).
 - Vers-Anzeige (Uebersetzung): Anfuehrungszeichen der Saheeh-International-Fassung weglassen, ein Komma am Versende als Punkt zeigen (wirkt sonst wie ein Tippfehler); Wortlaut sonst unveraendert, Hinweis im Pruefbericht. Lange Verse (> 26 Zeichen) mit kleinerer arabischer Schrift, damit nichts aus der Karte ragt.
 - Kein Tick-/Rassel-SFX (Feedback v4). Karten (Vers/Hadith/Tafsir) haben einen deckenden Hintergrund; der Hintergrund funkelt nicht (kein kosmisches Flackern durch die Karten).
+- SFX-Sperrliste: chime, sparkle, thud, tick (klingen wie Rasseln). Neue SFX vor Einsatz mit Spektrum pruefen (nicht fast nur > 4 kHz).
+- Nie `filter: blur(0px)` stehen lassen: Filter nur setzen, solange der Wert > 0 ist (sonst Render-Aussetzer/Flackern). check-video muss "Flacker-Test: 0 Ausreisser" melden.

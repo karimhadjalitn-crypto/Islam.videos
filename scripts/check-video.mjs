@@ -28,6 +28,20 @@ export function loopSeam(video) {
   return { diff, head, tail, issues };
 }
 
+// Flacker-Test: Einzelbilder, die sich von beiden Nachbarn stark unterscheiden, obwohl die Nachbarn gleich sind (Render-Aussetzer).
+export function flickerFrames(video) {
+  const w = 135, h = 240;
+  const buf = execFileSync("ffmpeg", ["-v", "error", "-i", video, "-vf", `scale=${w}:${h},format=gray`, "-f", "rawvideo", "-"], { maxBuffer: 1 << 30 });
+  const n = Math.floor(buf.length / (w * h));
+  const diff = (i, j) => { let s = 0; for (let k = 0; k < w * h; k++) s += Math.abs(buf[i * w * h + k] - buf[j * w * h + k]); return s / (w * h); };
+  const bad = [];
+  for (let i = 1; i < n - 1; i++) {
+    const a = diff(i, i - 1), b = diff(i, i + 1);
+    if (Math.min(a, b) > 0.4 && diff(i - 1, i + 1) < 0.5 * Math.min(a, b)) bad.push(i);
+  }
+  return bad;
+}
+
 export async function checkVideo({ video, composition, scenes, pixels = true }) {
   const report = { media: checkMedia(video), pixels: [], layout: [], glyphs: [] };
   if (pixels) {
@@ -45,6 +59,8 @@ export async function checkVideo({ video, composition, scenes, pixels = true }) 
     report.glyphs = glyphIssues(samples);
   }
   report.loop = loopSeam(video);
+  report.flicker = flickerFrames(video);
+  if (report.flicker.length) report.loop.issues.push(`Flackern: ${report.flicker.length} Einzelbild-Ausreisser (Frames ${report.flicker.slice(0, 8).join(", ")}), Render-Aussetzer`);
   report.issues = [...report.media.issues, ...report.pixels, ...report.layout, ...report.glyphs, ...report.loop.issues];
   report.ok = report.issues.length === 0;
   return report;
@@ -55,6 +71,7 @@ if (process.argv[1]?.endsWith("check-video.mjs")) {
   console.log(`Dauer: ${r.media.seconds} s | ${r.media.width}x${r.media.height} | Lautheit: ${r.media.loudness ? `${r.media.loudness.lufs} LUFS, True Peak ${r.media.loudness.truePeak} dBTP` : "–"}`);
   for (const n of r.media.notes) console.log("Hinweis:", n);
   console.log(`Loop-Naht: Bilddifferenz ${r.loop.diff} (max ${LOOP_MAX_DIFF}), Ton Anfang ${r.loop.head} dB / Ende ${r.loop.tail} dB`);
+  console.log(`Flacker-Test: ${r.flicker.length} Ausreisser`);
   console.log(r.ok ? "TECHNISCHE PRUEFUNG: GRUEN" : "TECHNISCHE PRUEFUNG: ROT");
   for (const i of r.issues) console.log(" -", i);
   process.exit(r.ok ? 0 : 1);

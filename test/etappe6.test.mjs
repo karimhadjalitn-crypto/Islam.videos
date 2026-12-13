@@ -89,5 +89,5 @@ test("Klangkonzept: jeder Szenenwechsel hat einen Whoosh, jedes Schluesselwort e
     assert.ok(tl.sfx.some((x) => x.file === "whoosh" && Math.abs(x.at - (s.from - 0.1)) < 0.06), `kein Whoosh bei ${sid}`);
   }
   for (const s of tl.sentences) for (const w of s.words) if (w.key) assert.ok(tl.sfx.some((x) => Math.abs(x.at - w.start) <= 0.25), `Schluesselwort "${w.text}" ohne Klang`);
-  assert.ok(tl.sfx.length >= 60, `nur ${tl.sfx.length} Effekte`);
+  assert.ok(tl.sfx.length >= 50, `nur ${tl.sfx.length} Effekte`);
 });
