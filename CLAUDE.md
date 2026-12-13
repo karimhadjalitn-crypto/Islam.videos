@@ -40,3 +40,10 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Stimme erzaehlerisch (Storytelling-Stil im Skript), Tempo hoch: Pausen <= ca. 0,3 s, Sprechtempo ueber atempo (ca. 1,1), kurze Animationen.
 - Verse, Hadithe und Kernaussagen werden hervorgehoben (groesser, dicker, Rahmen) und alles andere waehrend des Lesens unscharf/gedimmt (`Defocus`, Backdrop-Fokus).
 - Layout meist zentriert; Hook-Text mittig.
+- Hook muss in 2 s ohne Vorwissen zuenden (Muster: "Fast jeder kennt X, aber fast keiner kennt Y"); eine Geschichte ohne klaren Anreiz reicht nicht.
+- Sprachspur: keine arabisch klingenden Passagen; Aussprache der Eigennamen pruefen/vereinfachen (Karim hoert Arabisch heraus).
+- Verse in Grossaufnahme pruefen (Zeichen/Rendering), zweite Quelle zum Abgleich.
+- SFX von ElevenLabs statt synthetisch.
+- Loop echt nahtlos: letzter Satz setzt den ersten fort, kein Replay-Hinweis, kein Fade-to-Black, kein Stille-Ende.
+- Kein @HANDLE/CTA im Bild, solange kein echter Kanalname vorliegt.
+- Keine Deko ohne Aussage (kein Ripple/pochende Kreise).

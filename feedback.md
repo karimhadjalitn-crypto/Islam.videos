@@ -2,6 +2,16 @@
 
 Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und Video.
 
+## 2026-12-13 · al-ikhlas (v3, Rueckmeldung)
+
+19. **Hook war richtig schlecht, unverstaendlich.** Die Geschichte ("Over and over, a man heard ...") zieht nicht. Neuer Hook im Stil "Fast jeder kennt diese Surah, aber fast keiner kennt ihren Wert" (Typ most-people-dont-know), nur besser formuliert. Hook muss in 2 Sekunden sofort klar und neugierig machen, ohne Vorwissen.
+20. **Arabisch wird nicht vorgelesen.** Karim hoert trotzdem Arabisches in der Sprachspur. Verdacht: die IPA-Aussprachen (Surah, al-Ikhlas, Allah, As-Samad, Qur'an) klingen fuer ihn arabisch. Vor dem naechsten Video klaeren/aendern: nur englische Woerter, Eigennamen wie im Englischen ausgesprochen, keine arabisch klingenden Passagen. Nichts vorlesen, was im Bild arabisch steht.
+21. **Eine Ayah war falsch geschrieben (vermutlich Vers 1).** Der Text kommt unveraendert von Quran.com (Codepunkte geprueft, stimmt), also vermutlich ein Darstellungsfehler der Schrift (Zeichen wie Sukun/Zeichen sieht im Bild wie Komma aus). Vor dem naechsten Video: Schrift/Rendering pruefen, Vers in Grossaufnahme ansehen, ggf. andere Schrift; Abgleich mit zweiter Quelle (Tanzil).
+22. **Soundeffekte jetzt von ElevenLabs** (nicht mehr synthetisch), da die bisherigen nicht gefallen. Vor Generierung Kosten klaeren.
+23. **Loop muss echt nahtlos sein:** Zuschauer darf nicht merken, dass das Video endet und neu startet. Kein "schau es nochmal an", kein Replay-Pfeil. Der letzte Satz muss grammatisch/inhaltlich in den ersten Satz muenden (Satz wird am Anfang fortgesetzt), Bild und Ton ohne Schnitt-Gefuehl (kein Fade nach Schwarz, kein Stille-Ende, gleiche Ausgangslage zum ersten Bild).
+24. **Kein @HANDLE im Bild**, bis Karim einen echten Kanalnamen nennt. Auch kein CTA-Platzhalter.
+25. **Kein pochender Kreis (Ripple) am Anfang:** Dekoration ohne Sinn raus. Jedes Bildelement muss etwas erklaeren.
+
 ## 2026-12-13 · al-ikhlas (v3)
 
 12. **Hooks wechseln von Video zu Video:** mal Geschichte, mal offene Frage, mal direkte Frage an den Zuschauer, mal "Most people don't know this ...", mal "Most people make this mistake ...". Nie zweimal hintereinander derselbe Typ (`config/hook-history.json`, Pruefung im Skript-Tor).
