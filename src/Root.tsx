@@ -1,5 +1,5 @@
 import React from "react";
-import { Composition, AbsoluteFill } from "remotion";
+import { Composition, AbsoluteFill, Sequence } from "remotion";
 import { W, H, FPS, CONTENT, accents } from "./theme";
 import { fontsReady } from "./fonts";
 import { Frame } from "./components/Frame";
@@ -31,8 +31,37 @@ const stills: Record<string, React.ReactNode> = {
   "Test-EndCard": <EndCard line={"Say: He is Allah, the One.".split(" ").map((t, i) => ({ text: t, start: i * 0.2, end: i * 0.2 + 0.2, key: i > 3 }))} cta="Save this for later." ctaFrom={0} handle={config.channel.handle} accent={accent} />,
 };
 
+
+// Fixtures fuer die Tests der technischen Pruefung (Fix-Good soll bestehen, Fix-Bad absichtlich durchfallen).
+const quick = (t: string, key = false): Word[] => t.split(" ").map((x, i) => ({ text: x, start: i * 0.1, end: i * 0.1 + 0.1, key: key && i === 0 }));
+const FixGood: React.FC = () => (
+  <Frame accent={accent}>
+    <Sequence from={0} durationInFrames={60}>
+      <Box top={40}><VersePanel verses={testdata.verses.slice(0, 2)} activeFrames={[0, 30]} accent={accent} /></Box>
+      <SourceLine text="Surah al-Ikhlas · 112:1–2 · Saheeh International" accent={accent} />
+    </Sequence>
+    <Sequence from={60} durationInFrames={60}>
+      <Box top={300}><WordReveal words={quick("A calm sentence without religious content.")} accent={accent} /></Box>
+    </Sequence>
+  </Frame>
+);
+const FixBad: React.FC = () => (
+  <Frame accent={accent}>
+    <Sequence from={0} durationInFrames={60}>
+      <Box top={40}><VersePanel verses={testdata.verses.slice(0, 2)} activeFrames={[0, 30]} accent={accent} /></Box>
+    </Sequence>
+    <Sequence from={60} durationInFrames={60}>
+      <Box top={300}><WordReveal words={quick("First line sits here.")} accent={accent} /></Box>
+      <Box top={320}><WordReveal words={quick("Second line overlaps it.")} accent={accent} /></Box>
+      <Box top={-150}><WordReveal words={quick("Third line in the top margin.")} accent={accent} fontSize={60} /></Box>
+    </Sequence>
+  </Frame>
+);
+
 export const Root: React.FC = () => (
   <>
+    <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
+    <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />
     {Object.entries(stills).map(([id, node]) => (
       <Composition key={id} id={id} width={W} height={H} fps={FPS} durationInFrames={240} component={() => <Test id={id}>{node}</Test>} />
     ))}

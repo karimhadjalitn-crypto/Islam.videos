@@ -38,10 +38,10 @@ export const VersePanel: React.FC<{ verses: Verse[]; activeFrames: number[]; acc
               {v.n}
             </div>
             <div style={{ flex: 1 }}>
-              <div dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 66, lineHeight: 1.6, color: colors.text, textAlign: "right" }}>
+              <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 66, lineHeight: 1.6, color: colors.text, textAlign: "right" }}>
                 {v.arabic}
               </div>
-              <div style={{ fontFamily: fonts.serif, fontWeight: 500, fontStyle: "italic", fontSize: 42, lineHeight: 1.2, color: colors.text, marginTop: 6 }}>
+              <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 500, fontStyle: "italic", fontSize: 42, lineHeight: 1.2, color: colors.text, marginTop: 6 }}>
                 {v.english}
               </div>
             </div>

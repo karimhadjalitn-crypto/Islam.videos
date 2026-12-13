@@ -17,6 +17,7 @@ export const WordReveal: React.FC<{
   const { fps } = useVideoConfig();
   return (
     <div
+      data-tb="text"
       style={{
         fontFamily: font === "serif" ? fonts.serif : fonts.sans,
         fontWeight: font === "serif" ? 600 : 700,

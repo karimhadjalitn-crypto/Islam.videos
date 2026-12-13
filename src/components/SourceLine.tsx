@@ -7,6 +7,7 @@ export const SourceLine: React.FC<{ text: string; from?: number; accent: string 
   const frame = useCurrentFrame();
   return (
     <div
+      data-tb="source"
       style={{
         position: "absolute",
         left: CONTENT.x,

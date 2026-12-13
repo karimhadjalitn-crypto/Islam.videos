@@ -13,6 +13,7 @@ export const EndCard: React.FC<{ line: Word[]; cta: string; ctaFrom: number; han
         <WordReveal words={line} accent={accent} fontSize={92} align="left" />
       </div>
       <div
+        data-tb="text"
         style={{
           position: "absolute",
           left: CONTENT.x,
@@ -29,6 +30,7 @@ export const EndCard: React.FC<{ line: Word[]; cta: string; ctaFrom: number; han
         {cta}
       </div>
       <div
+        data-tb="text"
         style={{
           position: "absolute",
           left: CONTENT.x,

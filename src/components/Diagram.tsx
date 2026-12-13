@@ -22,7 +22,7 @@ export const Diagram: React.FC<{ center: string; rings: string[]; revealFrames: 
         return (
           <g key={i}>
             <circle cx={c} cy={c} r={r} fill="none" stroke={accent} strokeWidth={3} strokeDasharray={len} strokeDashoffset={len * (1 - p)} transform={`rotate(-90 ${c} ${c})`} opacity={0.9} />
-            <text x={c} y={c - r - 14} textAnchor="middle" opacity={p} fill={colors.text} fontFamily={fonts.sans} fontWeight={500} fontSize={30} letterSpacing={2}>
+            <text data-tb="text" x={c} y={c - r - 14} textAnchor="middle" opacity={p} fill={colors.text} fontFamily={fonts.sans} fontWeight={500} fontSize={30} letterSpacing={2}>
               {label}
             </text>
           </g>
@@ -30,7 +30,7 @@ export const Diagram: React.FC<{ center: string; rings: string[]; revealFrames: 
       })}
       <circle cx={c} cy={c} r={step * 0.9} fill={accent} opacity={0.18} />
       <circle cx={c} cy={c} r={step * 0.9} fill="none" stroke={accent} strokeWidth={4} />
-      <text x={c} y={c + 14} textAnchor="middle" fill={colors.text} fontFamily={fonts.serif} fontWeight={600} fontSize={44} fontStyle="italic">
+      <text data-tb="text" x={c} y={c + 14} textAnchor="middle" fill={colors.text} fontFamily={fonts.serif} fontWeight={600} fontSize={44} fontStyle="italic">
         {center}
       </text>
     </svg>

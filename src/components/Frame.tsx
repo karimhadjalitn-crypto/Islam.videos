@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { colors, CONTENT } from "../theme";
+import { LayoutReporter } from "./LayoutReporter";
 
 // Fester Rahmen: dunkler Grund, ein weicher Akzent-Schimmer nur im Inhaltsbereich (nicht in den Sicherheitszonen).
 export const Frame: React.FC<{ accent: string; children?: React.ReactNode }> = ({ accent, children }) => (
@@ -16,5 +17,6 @@ export const Frame: React.FC<{ accent: string; children?: React.ReactNode }> = (
       }}
     />
     {children}
+    <LayoutReporter />
   </AbsoluteFill>
 );

@@ -1,0 +1,17 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "verse",
+   "from": 0,
+   "to": 2,
+   "religious": true
+  },
+  {
+   "id": "text",
+   "from": 2,
+   "to": 4,
+   "religious": false
+  }
+ ]
+}
