@@ -5,13 +5,24 @@
     "Quran": "kʊrˈɑːn",
     "Qur'an": "kʊrˈɑːn",
     "Surah": "ˈsuːrɑ",
-    "al-Ikhlas": "æl ɪxˈlɑːs",
     "Hadith": "ħaˈdiːθ",
     "Sahih": "sɑˈħiːħ",
     "al-Bukhari": "æl buːˈxɑːriː",
     "Ibn Kathir": "ɪbn kæˈθiːr",
     "Muhammad": "mʊˈħæmmæd",
-    "As-Samad": "æs sɑˈmɑd",
-    "Ibn Abbas": "ɪbn æbˈbɑːs"
-  }
+    "Ibn Abbas": "ɪbn æbˈbɑːs",
+    "al-Ikhlas": "æl ɪxˈlɑːs",
+    "As-Samad": "æs sɑˈmɑd"
+  },
+  "neverSpeak": [
+    "As-Samad",
+    "Samad",
+    "al-Ikhlas",
+    "Ikhlas",
+    "Ahad",
+    "Allahu",
+    "Kufuwan",
+    "Lam yalid"
+  ],
+  "_neverSpeak": "Arabische Begriffe werden nie gesprochen (Feedback v3), nur im Bild gezeigt. Das Tor stoppt, wenn einer davon im Skript steht. (IPA-Eintraege fuer al-Ikhlas/As-Samad bleiben nur fuer die alte Hoerprobe.)"
 }

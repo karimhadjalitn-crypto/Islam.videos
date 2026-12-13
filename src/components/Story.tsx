@@ -52,7 +52,7 @@ export const QuestionRing: React.FC<{ at: number; size: number; accent: string }
   const p = interpolate(f, [at, at + 12], [0, 1], { ...clamp, easing: ease });
   const pulse = 1 + 0.04 * Math.sin((f - at) / 4);
   return (
-    <div style={{ position: "relative", width: size, height: size, scale: pulse }}>
+    <div style={{ position: "relative", width: size, height: size, scale: pulse, opacity: interpolate(f, [at - 3, at + 2], [0, 1], clamp) }}>
       <svg width={size} height={size}>
         <circle cx={c} cy={c} r={r} fill="none" stroke={`${colors.text}22`} strokeWidth={10} />
         <circle cx={c} cy={c} r={r} fill="none" stroke={accent} strokeWidth={10} strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - p)} transform={`rotate(-90 ${c} ${c})`} />

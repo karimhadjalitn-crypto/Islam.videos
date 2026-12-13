@@ -49,7 +49,7 @@ export const Defocus: React.FC<{ from: number; to?: number; amount?: number; chi
 };
 
 // Szenen-Rahmen: Einblendung (aufsteigen, kurz unscharf), Ausblendung am Ende.
-export const SceneIn: React.FC<{ dur: number; enter?: boolean; children: React.ReactNode }> = ({ dur, enter = true, children }) => {
+export const SceneIn: React.FC<{ dur: number; enter?: boolean; exit?: boolean; children: React.ReactNode }> = ({ dur, enter = true, exit = true, children }) => {
   const f0 = useCurrentFrame();
   const f = enter ? f0 : Math.max(f0, 12); // ohne Einblendung: ab Frame 0 voll sichtbar (Hook)
   return (
@@ -57,7 +57,7 @@ export const SceneIn: React.FC<{ dur: number; enter?: boolean; children: React.R
       style={{
         position: "absolute",
         inset: 0,
-        opacity: interpolate(f, [0, 4], [0, 1], clamp) * interpolate(f0, [dur - 4, dur], [1, 0], clamp),
+        opacity: interpolate(f, [0, 4], [0, 1], clamp) * (exit ? interpolate(f0, [dur - 4, dur], [1, 0], clamp) : 1),
         filter: `blur(${interpolate(f, [0, 4], [8, 0], clamp)}px)`,
         translate: `0px ${interpolate(f, [0, 8], [40, 0], { ...clamp, easing: ease })}px`, // keine Drift: sonst wandert Text in die Sicherheitszone
       }}

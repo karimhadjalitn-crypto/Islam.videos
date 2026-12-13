@@ -2,1028 +2,1002 @@
  "slug": "al-ikhlas",
  "fps": 30,
  "lead": 0.15,
- "tail": 0.5,
- "voiceSeconds": 61.309388,
- "totalSeconds": 61.959,
- "durationInFrames": 1859,
+ "tail": 0.25,
+ "voiceSeconds": 60.786939,
+ "totalSeconds": 61.187,
+ "durationInFrames": 1836,
  "handle": "@HANDLE",
  "accent": "#C9A24B",
  "sentences": [
   {
    "id": "s1",
-   "religious": true,
-   "words": [
-    {
-     "text": "Over",
-     "start": 0,
-     "end": 0.37,
-     "key": true
-    },
-    {
-     "text": "and",
-     "start": 0.37,
-     "end": 0.425,
-     "key": false
-    },
-    {
-     "text": "over,",
-     "start": 0.425,
-     "end": 1.031,
-     "key": true
-    },
-    {
-     "text": "a",
-     "start": 1.104,
-     "end": 1.178,
-     "key": false
-    },
-    {
-     "text": "man",
-     "start": 1.251,
-     "end": 1.618,
-     "key": false
-    },
-    {
-     "text": "heard",
-     "start": 1.691,
-     "end": 2.044,
-     "key": false
-    },
-    {
-     "text": "someone",
-     "start": 2.066,
-     "end": 2.331,
-     "key": false
-    },
-    {
-     "text": "repeat",
-     "start": 2.373,
-     "end": 2.694,
-     "key": false
-    },
-    {
-     "text": "one",
-     "start": 2.756,
-     "end": 2.939,
-     "key": false
-    },
-    {
-     "text": "Surah.",
-     "start": 3.086,
-     "end": 3.624,
-     "key": false
-    },
-    {
-     "text": "Next",
-     "start": 3.648,
-     "end": 4.098,
-     "key": false
-    },
-    {
-     "text": "morning,",
-     "start": 4.153,
-     "end": 4.52,
-     "key": false
-    },
-    {
-     "text": "he",
-     "start": 4.575,
-     "end": 4.685,
-     "key": false
-    },
-    {
-     "text": "told",
-     "start": 4.832,
-     "end": 5.199,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 5.235,
-     "end": 5.272,
-     "key": false
-    },
-    {
-     "text": "Prophet,",
-     "start": 5.345,
-     "end": 5.859,
-     "key": false
-    },
-    {
-     "text": "peace",
-     "start": 5.969,
-     "end": 6.079,
-     "key": false
-    },
-    {
-     "text": "be",
-     "start": 6.153,
-     "end": 6.189,
-     "key": false
-    },
-    {
-     "text": "upon",
-     "start": 6.226,
-     "end": 6.446,
-     "key": false
-    },
-    {
-     "text": "him,",
-     "start": 6.52,
-     "end": 6.887,
-     "key": false
-    },
-    {
-     "text": "as",
-     "start": 6.96,
-     "end": 7.033,
-     "key": false
-    },
-    {
-     "text": "if",
-     "start": 7.107,
-     "end": 7.18,
-     "key": false
-    },
-    {
-     "text": "it",
-     "start": 7.217,
-     "end": 7.254,
-     "key": false
-    },
-    {
-     "text": "was",
-     "start": 7.327,
-     "end": 7.4,
-     "key": false
-    },
-    {
-     "text": "not",
-     "start": 7.474,
-     "end": 7.621,
-     "key": false
-    },
-    {
-     "text": "enough.",
-     "start": 7.694,
-     "end": 8.244,
-     "key": true
-    }
-   ],
-   "from": 0,
-   "to": 8.084999999999999
-  },
-  {
-   "id": "s2",
    "religious": false,
    "words": [
     {
-     "text": "What",
-     "start": 8.385,
-     "end": 8.458,
+     "text": "Almost",
+     "start": 0,
+     "end": 0.569,
      "key": false
     },
     {
-     "text": "did",
-     "start": 8.532,
-     "end": 8.605,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 8.678,
-     "end": 8.752,
-     "key": false
-    },
-    {
-     "text": "Prophet",
-     "start": 8.825,
-     "end": 9.119,
-     "key": false
-    },
-    {
-     "text": "answer?",
-     "start": 9.192,
-     "end": 9.633,
+     "text": "every",
+     "start": 0.607,
+     "end": 1.019,
      "key": true
     },
     {
-     "text": "First,",
-     "start": 9.951,
-     "end": 10.538,
+     "text": "Muslim",
+     "start": 1.064,
+     "end": 1.521,
      "key": false
     },
     {
-     "text": "the",
-     "start": 10.611,
-     "end": 10.685,
+     "text": "knows",
+     "start": 1.598,
+     "end": 1.826,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 1.94,
+     "end": 2.055,
      "key": false
     },
     {
      "text": "Surah",
-     "start": 10.758,
-     "end": 11.052,
+     "start": 2.093,
+     "end": 2.36,
      "key": false
     },
     {
-     "text": "itself.",
-     "start": 11.162,
-     "end": 11.795,
+     "text": "by",
+     "start": 2.436,
+     "end": 2.588,
+     "key": false
+    },
+    {
+     "text": "heart.",
+     "start": 2.664,
+     "end": 3.198,
+     "key": true
+    },
+    {
+     "text": "But",
+     "start": 3.35,
+     "end": 3.502,
+     "key": false
+    },
+    {
+     "text": "almost",
+     "start": 3.693,
+     "end": 3.883,
+     "key": false
+    },
+    {
+     "text": "no",
+     "start": 4.036,
+     "end": 4.188,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 4.264,
+     "end": 4.417,
+     "key": false
+    },
+    {
+     "text": "knows",
+     "start": 4.493,
+     "end": 4.721,
+     "key": false
+    },
+    {
+     "text": "what",
+     "start": 4.798,
+     "end": 4.874,
+     "key": false
+    },
+    {
+     "text": "it's",
+     "start": 4.95,
+     "end": 5.102,
+     "key": false
+    },
+    {
+     "text": "worth.",
+     "start": 5.179,
+     "end": 5.713,
+     "key": true
+    }
+   ],
+   "from": 0,
+   "to": 5.564
+  },
+  {
+   "id": "s2",
+   "religious": true,
+   "words": [
+    {
+     "text": "Chapter",
+     "start": 5.864,
+     "end": 6.169,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 6.321,
+     "end": 6.398,
+     "key": false
+    },
+    {
+     "text": "hundred",
+     "start": 6.474,
+     "end": 6.702,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 6.779,
+     "end": 6.931,
+     "key": false
+    },
+    {
+     "text": "twelve.",
+     "start": 7.007,
+     "end": 7.769,
+     "key": false
+    },
+    {
+     "text": "Four",
+     "start": 7.883,
+     "end": 7.998,
+     "key": true
+    },
+    {
+     "text": "short",
+     "start": 8.15,
+     "end": 8.379,
+     "key": false
+    },
+    {
+     "text": "verses.",
+     "start": 8.455,
+     "end": 9.14,
+     "key": false
+    },
+    {
+     "text": "Let's",
+     "start": 9.293,
+     "end": 9.445,
+     "key": false
+    },
+    {
+     "text": "open",
+     "start": 9.56,
+     "end": 9.674,
+     "key": false
+    },
+    {
+     "text": "them.",
+     "start": 9.75,
+     "end": 10.06,
      "key": false
     }
    ],
-   "from": 8.084999999999999,
-   "to": 11.719
+   "from": 5.564,
+   "to": 9.933
   },
   {
    "id": "s3",
    "religious": true,
    "words": [
     {
-     "text": "Surah",
-     "start": 12.019,
-     "end": 12.312,
+     "text": "Verse",
+     "start": 10.233,
+     "end": 10.461,
      "key": false
     },
     {
-     "text": "al-Ikhlas.",
-     "start": 12.386,
-     "end": 13.267,
-     "key": true
-    },
-    {
-     "text": "Four",
-     "start": 13.587,
-     "end": 13.807,
-     "key": true
-    },
-    {
-     "text": "verses.",
-     "start": 13.88,
-     "end": 14.467,
+     "text": "one.",
+     "start": 10.614,
+     "end": 10.983,
      "key": false
+    },
+    {
+     "text": "Say:",
+     "start": 11.221,
+     "end": 11.602,
+     "key": false
+    },
+    {
+     "text": "He",
+     "start": 11.983,
+     "end": 12.212,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 12.364,
+     "end": 12.44,
+     "key": false
+    },
+    {
+     "text": "Allah,",
+     "start": 12.593,
+     "end": 13.507,
+     "key": false
+    },
+    {
+     "text": "One.",
+     "start": 13.583,
+     "end": 14.047,
+     "key": true
     }
    ],
-   "from": 11.719,
-   "to": 14.427
+   "from": 9.933,
+   "to": 13.859
   },
   {
    "id": "s4",
    "religious": true,
    "words": [
     {
-     "text": "Verse",
-     "start": 14.727,
-     "end": 15.021,
+     "text": "Ibn",
+     "start": 14.159,
+     "end": 14.311,
      "key": false
     },
     {
-     "text": "one.",
-     "start": 15.094,
-     "end": 15.388,
+     "text": "Kathir",
+     "start": 14.387,
+     "end": 14.73,
      "key": false
     },
     {
-     "text": "Say:",
-     "start": 15.736,
-     "end": 16.103,
+     "text": "explains:",
+     "start": 14.768,
+     "end": 15.454,
      "key": false
     },
     {
-     "text": "He",
-     "start": 16.42,
-     "end": 16.64,
+     "text": "no",
+     "start": 15.835,
+     "end": 15.987,
      "key": false
     },
     {
-     "text": "is",
-     "start": 16.787,
-     "end": 16.86,
+     "text": "peer,",
+     "start": 16.063,
+     "end": 16.673,
+     "key": true
+    },
+    {
+     "text": "no",
+     "start": 16.749,
+     "end": 16.825,
      "key": false
     },
     {
-     "text": "Allah,",
-     "start": 17.007,
-     "end": 17.594,
+     "text": "assistant,",
+     "start": 16.901,
+     "end": 17.74,
      "key": false
     },
     {
-     "text": "One.",
-     "start": 17.894,
-     "end": 18.313,
+     "text": "no",
+     "start": 17.816,
+     "end": 17.968,
+     "key": false
+    },
+    {
+     "text": "rival,",
+     "start": 18.044,
+     "end": 18.806,
+     "key": false
+    },
+    {
+     "text": "no",
+     "start": 18.882,
+     "end": 18.959,
+     "key": false
+    },
+    {
+     "text": "equal.",
+     "start": 19.111,
+     "end": 19.67,
      "key": true
     }
    ],
-   "from": 14.427,
-   "to": 18.169
+   "from": 13.859,
+   "to": 19.788999999999998
   },
   {
    "id": "s5",
    "religious": true,
    "words": [
     {
-     "text": "Ibn",
-     "start": 18.469,
-     "end": 18.616,
+     "text": "Verse",
+     "start": 20.089,
+     "end": 20.165,
      "key": false
     },
     {
-     "text": "Kathir",
-     "start": 18.689,
-     "end": 19.056,
+     "text": "two.",
+     "start": 20.47,
+     "end": 20.806,
      "key": false
     },
     {
-     "text": "explains:",
-     "start": 19.13,
-     "end": 19.79,
+     "text": "Allah,",
+     "start": 20.844,
+     "end": 21.606,
      "key": false
     },
     {
-     "text": "no",
-     "start": 20.096,
-     "end": 20.243,
+     "text": "the",
+     "start": 21.644,
+     "end": 21.72,
      "key": false
     },
     {
-     "text": "peer,",
-     "start": 20.389,
-     "end": 20.977,
-     "key": true
-    },
-    {
-     "text": "no",
-     "start": 21.05,
-     "end": 21.123,
+     "text": "Eternal",
+     "start": 21.873,
+     "end": 22.33,
      "key": false
     },
     {
-     "text": "assistant,",
-     "start": 21.197,
-     "end": 22.004,
-     "key": false
-    },
-    {
-     "text": "no",
-     "start": 22.078,
-     "end": 22.224,
-     "key": false
-    },
-    {
-     "text": "rival,",
-     "start": 22.298,
-     "end": 23.032,
-     "key": false
-    },
-    {
-     "text": "no",
-     "start": 23.105,
-     "end": 23.178,
-     "key": false
-    },
-    {
-     "text": "equal.",
-     "start": 23.325,
-     "end": 23.831,
+     "text": "Refuge.",
+     "start": 22.559,
+     "end": 23.225,
      "key": true
     }
    ],
-   "from": 18.169,
-   "to": 23.672
+   "from": 19.788999999999998,
+   "to": 23.078
   },
   {
    "id": "s6",
    "religious": true,
    "words": [
     {
-     "text": "Verse",
-     "start": 23.972,
-     "end": 24.266,
+     "text": "Scholars",
+     "start": 23.378,
+     "end": 23.682,
      "key": false
     },
     {
-     "text": "two.",
-     "start": 24.339,
-     "end": 24.798,
+     "text": "explained",
+     "start": 24.063,
+     "end": 24.14,
      "key": false
     },
     {
-     "text": "Allah,",
-     "start": 24.953,
-     "end": 25.613,
+     "text": "this",
+     "start": 24.292,
+     "end": 24.368,
      "key": false
     },
     {
-     "text": "As-Samad.",
-     "start": 25.833,
-     "end": 26.494,
+     "text": "in",
+     "start": 24.52,
+     "end": 24.597,
+     "key": false
+    },
+    {
+     "text": "several",
+     "start": 24.673,
+     "end": 25.092,
      "key": true
+    },
+    {
+     "text": "ways.",
+     "start": 25.282,
+     "end": 25.625,
+     "key": false
+    },
+    {
+     "text": "Ibn",
+     "start": 25.663,
+     "end": 25.816,
+     "key": false
+    },
+    {
+     "text": "Abbas",
+     "start": 25.892,
+     "end": 26.425,
+     "key": false
+    },
+    {
+     "text": "said:",
+     "start": 26.578,
+     "end": 26.959,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 27.111,
+     "end": 27.187,
+     "key": false
+    },
+    {
+     "text": "One",
+     "start": 27.416,
+     "end": 27.568,
+     "key": false
+    },
+    {
+     "text": "all",
+     "start": 27.72,
+     "end": 27.797,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 27.873,
+     "end": 27.949,
+     "key": false
+    },
+    {
+     "text": "creation",
+     "start": 28.406,
+     "end": 28.482,
+     "key": false
+    },
+    {
+     "text": "depends",
+     "start": 28.863,
+     "end": 29.054,
+     "key": true
+    },
+    {
+     "text": "upon",
+     "start": 29.244,
+     "end": 29.32,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 29.397,
+     "end": 29.473,
+     "key": false
+    },
+    {
+     "text": "their",
+     "start": 29.549,
+     "end": 29.625,
+     "key": false
+    },
+    {
+     "text": "needs.",
+     "start": 30.082,
+     "end": 30.451,
+     "key": false
     }
    ],
-   "from": 23.672,
-   "to": 26.467
+   "from": 23.078,
+   "to": 30.456
   },
   {
    "id": "s7",
    "religious": true,
    "words": [
     {
-     "text": "Scholars",
-     "start": 26.767,
-     "end": 27.207,
+     "text": "Verse",
+     "start": 30.756,
+     "end": 30.832,
      "key": false
     },
     {
-     "text": "differed",
-     "start": 27.28,
-     "end": 27.574,
+     "text": "three.",
+     "start": 31.137,
+     "end": 31.448,
+     "key": false
+    },
+    {
+     "text": "He",
+     "start": 31.6,
+     "end": 31.677,
+     "key": false
+    },
+    {
+     "text": "neither",
+     "start": 31.753,
+     "end": 31.981,
+     "key": false
+    },
+    {
+     "text": "begets,",
+     "start": 32.134,
+     "end": 32.743,
      "key": true
     },
     {
-     "text": "here.",
-     "start": 27.647,
-     "end": 28.033,
+     "text": "nor",
+     "start": 32.896,
+     "end": 32.972,
      "key": false
     },
     {
-     "text": "Ibn",
-     "start": 28.182,
-     "end": 28.329,
+     "text": "is",
+     "start": 33.124,
+     "end": 33.2,
      "key": false
     },
     {
-     "text": "Abbas",
-     "start": 28.402,
-     "end": 28.843,
-     "key": false
-    },
-    {
-     "text": "said:",
-     "start": 28.989,
-     "end": 29.32,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 29.503,
-     "end": 29.577,
-     "key": false
-    },
-    {
-     "text": "One",
-     "start": 29.65,
-     "end": 29.87,
-     "key": false
-    },
-    {
-     "text": "all",
-     "start": 30.017,
-     "end": 30.237,
-     "key": false
-    },
-    {
-     "text": "of",
-     "start": 30.311,
-     "end": 30.384,
-     "key": false
-    },
-    {
-     "text": "creation",
-     "start": 30.457,
-     "end": 30.898,
-     "key": false
-    },
-    {
-     "text": "depends",
-     "start": 30.971,
-     "end": 31.338,
+     "text": "born.",
+     "start": 33.581,
+     "end": 33.962,
      "key": true
-    },
-    {
-     "text": "upon",
-     "start": 31.522,
-     "end": 31.705,
-     "key": false
-    },
-    {
-     "text": "for",
-     "start": 31.778,
-     "end": 31.852,
-     "key": false
-    },
-    {
-     "text": "their",
-     "start": 31.925,
-     "end": 32.072,
-     "key": false
-    },
-    {
-     "text": "needs.",
-     "start": 32.145,
-     "end": 32.7,
-     "key": false
     }
    ],
-   "from": 26.467,
-   "to": 32.532000000000004
+   "from": 30.456,
+   "to": 33.739000000000004
   },
   {
    "id": "s8",
    "religious": true,
    "words": [
     {
-     "text": "Verse",
-     "start": 32.832,
-     "end": 33.125,
+     "text": "No",
+     "start": 34.039,
+     "end": 34.191,
      "key": false
     },
     {
-     "text": "three.",
-     "start": 33.199,
-     "end": 33.66,
-     "key": false
-    },
-    {
-     "text": "He",
-     "start": 33.825,
-     "end": 33.899,
-     "key": false
-    },
-    {
-     "text": "neither",
-     "start": 33.972,
-     "end": 34.266,
-     "key": false
-    },
-    {
-     "text": "begets,",
-     "start": 34.339,
-     "end": 35,
+     "text": "child.",
+     "start": 34.648,
+     "end": 34.877,
      "key": true
     },
     {
-     "text": "nor",
-     "start": 35.073,
-     "end": 35.293,
+     "text": "No",
+     "start": 34.953,
+     "end": 35.105,
      "key": false
     },
     {
-     "text": "is",
-     "start": 35.367,
-     "end": 35.513,
+     "text": "parent.",
+     "start": 35.486,
+     "end": 35.791,
+     "key": true
+    },
+    {
+     "text": "No",
+     "start": 35.867,
+     "end": 35.943,
      "key": false
     },
     {
-     "text": "born.",
-     "start": 35.587,
-     "end": 36.168,
+     "text": "spouse.",
+     "start": 36.096,
+     "end": 36.861,
      "key": true
     }
    ],
-   "from": 32.532000000000004,
-   "to": 35.942
+   "from": 33.739000000000004,
+   "to": 36.790000000000006
   },
   {
    "id": "s9",
    "religious": true,
    "words": [
     {
-     "text": "No",
-     "start": 36.242,
-     "end": 36.389,
+     "text": "Verse",
+     "start": 37.09,
+     "end": 37.166,
      "key": false
     },
     {
-     "text": "child.",
-     "start": 36.462,
-     "end": 37.122,
-     "key": true
-    },
-    {
-     "text": "No",
-     "start": 37.159,
-     "end": 37.196,
+     "text": "four.",
+     "start": 37.471,
+     "end": 37.841,
      "key": false
     },
     {
-     "text": "parent.",
-     "start": 37.343,
-     "end": 38.003,
-     "key": true
-    },
-    {
-     "text": "No",
-     "start": 38.077,
-     "end": 38.15,
+     "text": "Nor",
+     "start": 38.07,
+     "end": 38.146,
      "key": false
     },
     {
-     "text": "spouse.",
-     "start": 38.223,
-     "end": 38.811,
+     "text": "is",
+     "start": 38.222,
+     "end": 38.299,
+     "key": false
+    },
+    {
+     "text": "there",
+     "start": 38.451,
+     "end": 38.527,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 38.603,
+     "end": 38.68,
+     "key": false
+    },
+    {
+     "text": "Him",
+     "start": 38.756,
+     "end": 38.984,
+     "key": false
+    },
+    {
+     "text": "any",
+     "start": 39.213,
+     "end": 39.365,
+     "key": false
+    },
+    {
+     "text": "equivalent.",
+     "start": 39.518,
+     "end": 40.235,
      "key": true
     }
    ],
-   "from": 35.942,
-   "to": 38.781000000000006
+   "from": 36.790000000000006,
+   "to": 40.011
   },
   {
    "id": "s10",
    "religious": true,
    "words": [
     {
-     "text": "Verse",
-     "start": 39.081,
-     "end": 39.301,
+     "text": "Ibn",
+     "start": 40.311,
+     "end": 40.54,
      "key": false
     },
     {
-     "text": "four.",
-     "start": 39.448,
-     "end": 39.91,
+     "text": "Kathir",
+     "start": 40.578,
+     "end": 40.92,
      "key": false
     },
     {
-     "text": "Nothing",
-     "start": 40.127,
-     "end": 40.567,
+     "text": "asks:",
+     "start": 41.301,
+     "end": 41.606,
+     "key": false
+    },
+    {
+     "text": "He",
+     "start": 41.759,
+     "end": 41.987,
+     "key": false
+    },
+    {
+     "text": "created",
+     "start": 42.216,
+     "end": 42.368,
+     "key": false
+    },
+    {
+     "text": "everything,",
+     "start": 42.901,
+     "end": 43.168,
      "key": true
     },
     {
-     "text": "is",
-     "start": 40.641,
-     "end": 40.714,
+     "text": "so",
+     "start": 43.282,
+     "end": 43.435,
      "key": false
     },
     {
-     "text": "comparable",
-     "start": 40.788,
-     "end": 41.301,
+     "text": "how",
+     "start": 43.587,
+     "end": 43.663,
      "key": false
     },
     {
-     "text": "to",
-     "start": 41.375,
-     "end": 41.448,
+     "text": "can",
+     "start": 43.816,
+     "end": 43.892,
      "key": false
     },
     {
-     "text": "Him.",
-     "start": 41.522,
-     "end": 41.742,
+     "text": "any",
+     "start": 44.12,
+     "end": 44.197,
      "key": false
+    },
+    {
+     "text": "creature",
+     "start": 44.501,
+     "end": 44.578,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 44.654,
+     "end": 44.73,
+     "key": false
+    },
+    {
+     "text": "His",
+     "start": 44.806,
+     "end": 44.882,
+     "key": false
+    },
+    {
+     "text": "equal?",
+     "start": 45.263,
+     "end": 45.669,
+     "key": true
     }
    ],
-   "from": 38.781000000000006,
-   "to": 41.675000000000004
+   "from": 40.011,
+   "to": 45.598000000000006
   },
   {
    "id": "s11",
    "religious": true,
    "words": [
     {
-     "text": "Ibn",
-     "start": 41.975,
-     "end": 42.122,
+     "text": "So",
+     "start": 45.898,
+     "end": 46.126,
      "key": false
     },
     {
-     "text": "Kathir",
-     "start": 42.268,
-     "end": 42.562,
+     "text": "what",
+     "start": 46.202,
+     "end": 46.279,
      "key": false
     },
     {
-     "text": "asks:",
-     "start": 42.635,
-     "end": 43.222,
+     "text": "is",
+     "start": 46.355,
+     "end": 46.431,
      "key": false
     },
     {
-     "text": "He",
-     "start": 43.369,
-     "end": 43.516,
+     "text": "this",
+     "start": 46.583,
+     "end": 46.621,
      "key": false
     },
     {
-     "text": "created",
-     "start": 43.736,
-     "end": 43.956,
+     "text": "Surah",
+     "start": 46.66,
+     "end": 46.964,
      "key": false
     },
     {
-     "text": "everything,",
-     "start": 44.03,
-     "end": 44.764,
+     "text": "worth?",
+     "start": 47.345,
+     "end": 47.621,
      "key": true
     },
     {
-     "text": "so",
-     "start": 44.874,
-     "end": 44.984,
+     "text": "The",
+     "start": 47.698,
+     "end": 47.774,
      "key": false
     },
     {
-     "text": "how",
-     "start": 45.204,
-     "end": 45.351,
+     "text": "Prophet,",
+     "start": 47.926,
+     "end": 48.307,
      "key": false
     },
     {
-     "text": "can",
-     "start": 45.461,
-     "end": 45.571,
-     "key": false
-    },
-    {
-     "text": "any",
-     "start": 45.644,
-     "end": 45.791,
-     "key": false
-    },
-    {
-     "text": "creature",
-     "start": 45.865,
-     "end": 46.232,
+     "text": "peace",
+     "start": 48.383,
+     "end": 48.46,
      "key": false
     },
     {
      "text": "be",
-     "start": 46.305,
-     "end": 46.378,
+     "start": 48.536,
+     "end": 48.612,
      "key": false
     },
     {
-     "text": "His",
-     "start": 46.452,
-     "end": 46.525,
+     "text": "upon",
+     "start": 48.84,
+     "end": 48.917,
      "key": false
     },
     {
-     "text": "equal?",
-     "start": 46.599,
-     "end": 47.071,
+     "text": "him,",
+     "start": 49.069,
+     "end": 49.26,
+     "key": false
+    },
+    {
+     "text": "said:",
+     "start": 49.374,
+     "end": 49.831,
+     "key": false
+    },
+    {
+     "text": "By",
+     "start": 49.983,
+     "end": 50.136,
+     "key": false
+    },
+    {
+     "text": "Him",
+     "start": 50.25,
+     "end": 50.44,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 50.517,
+     "end": 50.669,
+     "key": false
+    },
+    {
+     "text": "Whose",
+     "start": 50.745,
+     "end": 50.974,
+     "key": false
+    },
+    {
+     "text": "Hand",
+     "start": 51.202,
+     "end": 51.279,
+     "key": false
+    },
+    {
+     "text": "my",
+     "start": 51.431,
+     "end": 51.507,
+     "key": false
+    },
+    {
+     "text": "life",
+     "start": 51.736,
+     "end": 51.812,
+     "key": false
+    },
+    {
+     "text": "is,",
+     "start": 52.04,
+     "end": 52.46,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 52.574,
+     "end": 52.612,
+     "key": false
+    },
+    {
+     "text": "Surah",
+     "start": 52.65,
+     "end": 53.031,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 53.183,
+     "end": 53.26,
+     "key": false
+    },
+    {
+     "text": "equal",
+     "start": 53.488,
+     "end": 53.64,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 53.717,
+     "end": 53.869,
+     "key": false
+    },
+    {
+     "text": "one-third",
+     "start": 54.098,
+     "end": 54.555,
      "key": true
+    },
+    {
+     "text": "of",
+     "start": 54.631,
+     "end": 54.707,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 54.745,
+     "end": 54.783,
+     "key": false
+    },
+    {
+     "text": "Qur'an.",
+     "start": 54.86,
+     "end": 55.714,
+     "key": false
     }
    ],
-   "from": 41.675000000000004,
-   "to": 47.005
+   "from": 45.598000000000006,
+   "to": 55.642
   },
   {
    "id": "s12",
    "religious": true,
    "words": [
     {
-     "text": "So",
-     "start": 47.305,
-     "end": 47.525,
-     "key": false
-    },
-    {
-     "text": "what",
-     "start": 47.745,
-     "end": 47.819,
-     "key": false
-    },
-    {
-     "text": "did",
-     "start": 47.892,
-     "end": 47.966,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 48.039,
-     "end": 48.112,
-     "key": false
-    },
-    {
-     "text": "Prophet,",
-     "start": 48.186,
-     "end": 48.626,
-     "key": false
-    },
-    {
-     "text": "peace",
-     "start": 48.736,
-     "end": 48.846,
-     "key": false
-    },
-    {
-     "text": "be",
-     "start": 48.92,
-     "end": 48.993,
-     "key": false
-    },
-    {
-     "text": "upon",
-     "start": 49.14,
-     "end": 49.287,
-     "key": false
-    },
-    {
-     "text": "him,",
-     "start": 49.36,
-     "end": 49.507,
-     "key": false
-    },
-    {
-     "text": "answer?",
-     "start": 49.58,
-     "end": 50.107,
-     "key": true
-    },
-    {
-     "text": "By",
-     "start": 50.279,
-     "end": 50.426,
-     "key": false
-    },
-    {
-     "text": "Him",
-     "start": 50.573,
-     "end": 50.867,
-     "key": false
-    },
-    {
-     "text": "in",
-     "start": 50.94,
-     "end": 51.013,
-     "key": false
-    },
-    {
-     "text": "Whose",
-     "start": 51.087,
-     "end": 51.307,
-     "key": false
-    },
-    {
-     "text": "Hand",
-     "start": 51.38,
-     "end": 51.674,
-     "key": false
-    },
-    {
-     "text": "my",
-     "start": 51.747,
-     "end": 51.894,
-     "key": false
-    },
-    {
-     "text": "life",
-     "start": 51.967,
-     "end": 52.188,
-     "key": false
-    },
-    {
-     "text": "is:",
-     "start": 52.261,
-     "end": 52.853,
-     "key": false
-    },
-    {
-     "text": "this",
-     "start": 52.926,
-     "end": 53.073,
-     "key": false
-    },
-    {
-     "text": "Surah",
-     "start": 53.146,
-     "end": 53.513,
-     "key": false
-    },
-    {
-     "text": "is",
-     "start": 53.587,
-     "end": 53.733,
-     "key": false
-    },
-    {
-     "text": "equal",
-     "start": 53.807,
-     "end": 54.027,
-     "key": false
-    },
-    {
-     "text": "to",
-     "start": 54.1,
-     "end": 54.247,
-     "key": false
-    },
-    {
-     "text": "one-third",
-     "start": 54.321,
-     "end": 54.981,
-     "key": true
-    },
-    {
-     "text": "of",
-     "start": 55.018,
-     "end": 55.055,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 55.128,
-     "end": 55.201,
-     "key": false
-    },
-    {
-     "text": "Qur'an.",
-     "start": 55.275,
-     "end": 56.082,
-     "key": false
-    }
-   ],
-   "from": 47.005,
-   "to": 55.856
-  },
-  {
-   "id": "s13",
-   "religious": true,
-   "words": [
-    {
      "text": "Four",
-     "start": 56.156,
-     "end": 56.302,
+     "start": 55.942,
+     "end": 56.019,
      "key": false
     },
     {
      "text": "verses.",
-     "start": 56.449,
-     "end": 57.183,
-     "key": false
-    },
-    {
-     "text": "One",
-     "start": 57.256,
-     "end": 57.403,
-     "key": false
-    },
-    {
-     "text": "answer.",
-     "start": 57.477,
-     "end": 58.211,
+     "start": 56.323,
+     "end": 57.085,
      "key": false
     },
     {
      "text": "Nothing",
-     "start": 58.357,
-     "end": 58.724,
+     "start": 57.466,
+     "end": 57.542,
      "key": true
     },
     {
      "text": "is",
-     "start": 58.871,
-     "end": 58.944,
+     "start": 57.619,
+     "end": 57.771,
      "key": false
     },
     {
      "text": "like",
-     "start": 59.018,
-     "end": 59.165,
+     "start": 57.923,
+     "end": 58,
      "key": false
     },
     {
      "text": "Him.",
-     "start": 59.238,
-     "end": 59.731,
+     "start": 58.076,
+     "end": 58.609,
      "key": true
     },
     {
-     "text": "Now,",
-     "start": 59.841,
-     "end": 60.244,
+     "text": "One-third",
+     "start": 58.761,
+     "end": 59.219,
+     "key": true
+    },
+    {
+     "text": "of",
+     "start": 59.295,
+     "end": 59.371,
      "key": false
     },
     {
-     "text": "hear",
-     "start": 60.318,
-     "end": 60.465,
+     "text": "the",
+     "start": 59.409,
+     "end": 59.447,
      "key": false
     },
     {
-     "text": "how",
-     "start": 60.538,
-     "end": 60.611,
+     "text": "Qur'an.",
+     "start": 59.523,
+     "end": 60.287,
      "key": false
     },
     {
-     "text": "it",
-     "start": 60.685,
-     "end": 60.758,
+     "text": "And",
+     "start": 60.44,
+     "end": 60.516,
      "key": false
     },
     {
-     "text": "began.",
-     "start": 60.832,
-     "end": 61.492,
+     "text": "yet,",
+     "start": 60.744,
+     "end": 60.973,
      "key": true
     }
    ],
-   "from": 55.856,
-   "to": 61.959388
+   "from": 55.642,
+   "to": 61.186938999999995
   }
  ],
  "verses": [
@@ -1064,396 +1038,372 @@
  },
  "sfx": [
   {
-   "file": "tick",
-   "at": 0.02
+   "file": "boom",
+   "at": 0
   },
   {
    "file": "pop",
-   "at": 0.37
+   "at": 0.607
   },
   {
    "file": "pop",
-   "at": 0.425
+   "at": 2.664
   },
   {
-   "file": "tick",
-   "at": 0.533
-  },
-  {
-   "file": "tick",
-   "at": 1.333
-  },
-  {
-   "file": "tick",
-   "at": 2.133
-  },
-  {
-   "file": "tick",
-   "at": 2.933
+   "file": "swish",
+   "at": 3.3
   },
   {
    "file": "pop",
-   "at": 7.694
+   "at": 5.079
+  },
+  {
+   "file": "chime",
+   "at": 5.329
   },
   {
    "file": "whoosh",
-   "at": 7.985
+   "at": 5.464
   },
   {
-   "file": "swish",
-   "at": 8.185
+   "file": "tick",
+   "at": 5.864
   },
   {
-   "file": "pop",
-   "at": 9.125
+   "file": "tick",
+   "at": 5.939
+  },
+  {
+   "file": "tick",
+   "at": 6.014
+  },
+  {
+   "file": "tick",
+   "at": 6.089
+  },
+  {
+   "file": "tick",
+   "at": 6.164
+  },
+  {
+   "file": "tick",
+   "at": 6.239
+  },
+  {
+   "file": "tick",
+   "at": 6.314
   },
   {
    "file": "chime",
-   "at": 9.292
+   "at": 6.464
+  },
+  {
+   "file": "pop",
+   "at": 7.883
+  },
+  {
+   "file": "pop",
+   "at": 7.983
+  },
+  {
+   "file": "pop",
+   "at": 8.083
+  },
+  {
+   "file": "pop",
+   "at": 8.183
   },
   {
    "file": "whoosh",
-   "at": 11.619
+   "at": 9.833
+  },
+  {
+   "file": "tick",
+   "at": 10.083
   },
   {
    "file": "swish",
-   "at": 11.819
-  },
-  {
-   "file": "tick",
-   "at": 11.852
-  },
-  {
-   "file": "tick",
-   "at": 11.927
-  },
-  {
-   "file": "tick",
-   "at": 12.002
-  },
-  {
-   "file": "tick",
-   "at": 12.077
-  },
-  {
-   "file": "tick",
-   "at": 12.152
-  },
-  {
-   "file": "tick",
-   "at": 12.227
+   "at": 11.154
   },
   {
    "file": "chime",
-   "at": 12.269
+   "at": 11.504
   },
   {
    "file": "pop",
-   "at": 13.587
+   "at": 13.583
+  },
+  {
+   "file": "swish",
+   "at": 13.809
   },
   {
    "file": "pop",
-   "at": 13.687
+   "at": 15.996
   },
   {
    "file": "pop",
-   "at": 13.787
+   "at": 16.834
   },
   {
    "file": "pop",
-   "at": 13.887
+   "at": 17.977
+  },
+  {
+   "file": "pop",
+   "at": 19.044
   },
   {
    "file": "whoosh",
-   "at": 14.327
+   "at": 19.689
   },
   {
    "file": "tick",
-   "at": 14.577
+   "at": 19.939
   },
   {
    "file": "swish",
-   "at": 15.669
+   "at": 20.777
   },
   {
    "file": "chime",
-   "at": 16.069
+   "at": 21.127
   },
   {
    "file": "pop",
-   "at": 17.894
+   "at": 22.559
   },
   {
    "file": "swish",
-   "at": 18.119
+   "at": 23.028
   },
   {
    "file": "pop",
-   "at": 20.322
+   "at": 24.673
   },
   {
    "file": "pop",
-   "at": 21.13
+   "at": 24.806
   },
   {
    "file": "pop",
-   "at": 22.231
+   "at": 24.94
   },
   {
    "file": "pop",
-   "at": 23.258
-  },
-  {
-   "file": "whoosh",
-   "at": 23.572
-  },
-  {
-   "file": "tick",
-   "at": 23.822
-  },
-  {
-   "file": "swish",
-   "at": 24.886
+   "at": 25.073
   },
   {
    "file": "chime",
-   "at": 25.286
-  },
-  {
-   "file": "pop",
-   "at": 25.833
-  },
-  {
-   "file": "swish",
-   "at": 26.417
-  },
-  {
-   "file": "pop",
-   "at": 27.28
-  },
-  {
-   "file": "pop",
-   "at": 27.413
-  },
-  {
-   "file": "pop",
-   "at": 27.547
-  },
-  {
-   "file": "pop",
-   "at": 27.68
-  },
-  {
-   "file": "chime",
-   "at": 28.182
-  },
-  {
-   "file": "swish",
-   "at": 30.257
+   "at": 25.663
   },
   {
    "file": "tick",
-   "at": 30.257
+   "at": 28.206
   },
   {
    "file": "tick",
-   "at": 30.417
+   "at": 28.366
   },
   {
    "file": "tick",
-   "at": 30.577
+   "at": 28.526
   },
   {
    "file": "tick",
-   "at": 30.737
+   "at": 28.686
   },
   {
    "file": "tick",
-   "at": 30.897
+   "at": 28.846
   },
   {
    "file": "pop",
-   "at": 30.971
+   "at": 28.863
   },
   {
    "file": "pop",
-   "at": 32.145
+   "at": 30.082
   },
   {
    "file": "sparkle",
-   "at": 32.345
+   "at": 30.282
   },
   {
    "file": "whoosh",
-   "at": 32.432
+   "at": 30.356
   },
   {
    "file": "tick",
-   "at": 32.682
+   "at": 30.606
   },
   {
    "file": "swish",
-   "at": 33.758
+   "at": 31.533
   },
   {
    "file": "tick",
-   "at": 33.825
+   "at": 31.6
   },
   {
    "file": "tick",
-   "at": 33.945
+   "at": 31.72
   },
   {
    "file": "tick",
-   "at": 34.065
+   "at": 31.84
   },
   {
    "file": "chime",
-   "at": 34.158
+   "at": 31.883
   },
   {
    "file": "tick",
-   "at": 34.185
+   "at": 31.96
   },
   {
    "file": "thud",
-   "at": 34.472
+   "at": 32.267
   },
   {
    "file": "sparkle",
-   "at": 34.539
+   "at": 32.334
   },
   {
    "file": "thud",
-   "at": 35.587
+   "at": 33.581
+  },
+  {
+   "file": "swish",
+   "at": 33.689
   },
   {
    "file": "sparkle",
-   "at": 35.787
-  },
-  {
-   "file": "swish",
-   "at": 35.892
+   "at": 33.781
   },
   {
    "file": "pop",
-   "at": 36.462
+   "at": 34.648
   },
   {
    "file": "pop",
-   "at": 37.343
+   "at": 35.486
   },
   {
    "file": "pop",
-   "at": 38.223
+   "at": 36.096
   },
   {
    "file": "whoosh",
-   "at": 38.681
+   "at": 36.69
   },
   {
    "file": "tick",
-   "at": 38.931
+   "at": 36.94
   },
   {
    "file": "swish",
-   "at": 40.06
+   "at": 38.003
   },
   {
    "file": "chime",
-   "at": 40.46
-  },
-  {
-   "file": "swish",
-   "at": 41.625
-  },
-  {
-   "file": "swish",
-   "at": 43.603
-  },
-  {
-   "file": "tick",
-   "at": 43.736
-  },
-  {
-   "file": "tick",
-   "at": 43.903
-  },
-  {
-   "file": "tick",
-   "at": 44.069
+   "at": 38.353
   },
   {
    "file": "pop",
-   "at": 46.599
+   "at": 39.518
+  },
+  {
+   "file": "swish",
+   "at": 39.961
+  },
+  {
+   "file": "swish",
+   "at": 42.083
+  },
+  {
+   "file": "tick",
+   "at": 42.216
+  },
+  {
+   "file": "tick",
+   "at": 42.383
+  },
+  {
+   "file": "tick",
+   "at": 42.549
+  },
+  {
+   "file": "pop",
+   "at": 42.901
+  },
+  {
+   "file": "pop",
+   "at": 45.263
+  },
+  {
+   "file": "whoosh",
+   "at": 45.498
   },
   {
    "file": "thud",
-   "at": 46.866
-  },
-  {
-   "file": "whoosh",
-   "at": 46.905
+   "at": 45.53
   },
   {
    "file": "pop",
-   "at": 49.58
+   "at": 47.345
   },
   {
    "file": "swish",
-   "at": 50.179
+   "at": 49.883
   },
   {
    "file": "chime",
-   "at": 50.329
+   "at": 50.033
   },
   {
    "file": "riser",
-   "at": 53.121
-  },
-  {
-   "file": "thud",
-   "at": 54.321
-  },
-  {
-   "file": "sparkle",
-   "at": 54.621
-  },
-  {
-   "file": "whoosh",
-   "at": 55.756
-  },
-  {
-   "file": "pop",
-   "at": 56.156
-  },
-  {
-   "file": "pop",
-   "at": 57.256
-  },
-  {
-   "file": "riser",
-   "at": 57.357
+   "at": 52.368
   },
   {
    "file": "boom",
-   "at": 58.357
+   "at": 54.098
+  },
+  {
+   "file": "sparkle",
+   "at": 54.398
+  },
+  {
+   "file": "whoosh",
+   "at": 55.542
   },
   {
    "file": "pop",
-   "at": 59.238
+   "at": 55.942
   },
   {
-   "file": "swish",
-   "at": 59.841
+   "file": "pop",
+   "at": 57.466
+  },
+  {
+   "file": "pop",
+   "at": 58.076
   },
   {
    "file": "chime",
-   "at": 60.041
+   "at": 58.761
+  },
+  {
+   "file": "riser",
+   "at": 59.457
+  },
+  {
+   "file": "swish",
+   "at": 60.29
   },
   {
    "file": "pop",
-   "at": 60.832
+   "at": 60.744
   }
  ]
 }

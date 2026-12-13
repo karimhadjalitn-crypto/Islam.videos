@@ -10,7 +10,7 @@ const [tlPath, voice, out] = process.argv.slice(2);
 const tl = JSON.parse(readFileSync(tlPath, "utf8"));
 const sfxFile = (n) => join(root, "assets", "sfx", `${n}.wav`);
 // Feste Spitzenpegel je Effekt (dBFS), unabhaengig vom Pegel der Rohdatei (Feedback 2026-12-13: SFX waren unhoerbar).
-const PEAK = { whoosh: -8, swish: -10, pop: -9, tick: -9, chime: -8, riser: -9, sparkle: -10, boom: -5, thud: -6, click: -12 };
+const PEAK = { whoosh: -10, swish: -11, pop: -10, tick: -10, chime: -13, riser: -12, sparkle: -14, boom: -9, thud: -9, click: -12 }; // ElevenLabs-SFX sind voller als die synthetischen: etwas tiefer, Stimme bleibt vorn
 const peakOf = (f) => +execFileSync("bash", ["-c", `ffmpeg -hide_banner -nostats -i "${f}" -af volumedetect -f null - 2>&1 | grep max_volume`], { encoding: "utf8" }).match(/(-?[\d.]+) dB/)[1];
 const GAIN = Object.fromEntries(Object.keys(PEAK).map((k) => [k, +(PEAK[k] - peakOf(sfxFile(k))).toFixed(1)]));
 const ROOM_LUFS_GAIN = 6; // Raumton (Rohdatei ca. -52 LUFS) leise unter der Sprache

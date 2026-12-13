@@ -114,6 +114,8 @@ async function checkClaim(c) {
 }
 
 // research: { slug, topic, script:[{id,text,religious,claims:[ids]}], claims:[...] }
+const NEVER_SPEAK = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "..", "..", "config", "pronunciation.json"), "utf8")).neverSpeak ?? [];
+
 export async function verify(research) {
   const results = [];
   for (const c of research.claims) results.push(await checkClaim(c));
@@ -123,6 +125,7 @@ export async function verify(research) {
   for (const s of research.script ?? []) {
     // Harte Regel (Feedback 2026-12-13): Arabischer Quran-Text wird nie gesprochen, nur englisch. Das Skript ist der gesprochene Text.
     if (/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(s.text)) scriptProblems.push(`Satz ${s.id} enthaelt arabische Schrift im gesprochenen Text (Arabisch wird nie vorgelesen): "${s.text}"`);
+    for (const t of NEVER_SPEAK) if (new RegExp(`(^|[^A-Za-z])${t.replace(/[-]/g, "[- ]?")}([^A-Za-z]|$)`, "i").test(s.text)) scriptProblems.push(`Satz ${s.id} spricht den arabischen Begriff "${t}" aus (nie sprechen, nur im Bild zeigen)`);
     if (!s.religious) continue;
     if (!s.claims?.length) scriptProblems.push(`Satz ${s.id} traegt eine religioese Aussage, hat aber keinen Beleg: "${s.text}"`);
     for (const id of s.claims ?? []) if (!ids.has(id)) scriptProblems.push(`Satz ${s.id} verweist auf unbekannten Beleg ${id}`);
@@ -135,6 +138,8 @@ export async function verify(research) {
     const prev = hist.filter((h) => !(h.slug === research.slug && h.version === research.version)).at(-1);
     if (prev && prev.hookType === research.hookType) scriptProblems.push(`Hook-Typ "${research.hookType}" wie beim vorherigen Video (${prev.slug} ${prev.version}); bitte wechseln`);
   }
+  // Loop (Feedback v3): letzter Satz endet mit der Bruecke, die in den ersten Satz fuehrt.
+  if (research.loop && !(research.script ?? []).at(-1)?.text.trim().endsWith(research.loop.bridge)) scriptProblems.push(`Loop: letzter Satz endet nicht mit der Bruecke "${research.loop.bridge}"`);
   // Belege, die kein Satz nutzt, sind kein Fehler; Saetze ohne Beleg sind einer.
 
   const stop = scriptProblems.length > 0 || results.some((r) => r.status === "GESTOPPT");

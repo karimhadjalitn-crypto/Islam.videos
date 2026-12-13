@@ -94,3 +94,24 @@ test("arabische Schrift im gesprochenen Text stoppt hart (Arabisch wird nie vorg
   assert.equal(r.stop, true);
   assert.match(r.scriptProblems[0], /arabische Schrift/);
 });
+
+test("arabische Begriffe in Umschrift (As-Samad) werden nie gesprochen: Tor stoppt", async () => {
+  const r = await verify({ slug: "t", topic: "t", claims: [], script: [{ id: "s1", text: "Verse two. Allah, As-Samad.", religious: false, claims: [] }] });
+  assert.equal(r.stop, true);
+  assert.ok(r.scriptProblems.some((p) => /As-Samad/.test(p)));
+});
+
+test("Loop: letzter Satz muss mit der Bruecke enden", async () => {
+  const base = { slug: "t", topic: "t", claims: [], loop: { bridge: "And yet," } };
+  const bad = await verify({ ...base, script: [{ id: "s1", text: "Nothing is like Him.", religious: false }] });
+  assert.equal(bad.stop, true);
+  const good = await verify({ ...base, script: [{ id: "s1", text: "Nothing is like Him. And yet,", religious: false }] });
+  assert.equal(good.stop, false);
+});
+
+test("Hook-Rotation: gleicher Typ wie das vorherige Video stoppt", async () => {
+  const r = await verify({ slug: "neu", version: "x", hookType: "most-people-dont-know", topic: "t", claims: [], script: [] });
+  assert.equal(r.stop, true);
+  const ok = await verify({ slug: "neu", version: "x", hookType: "direct-question", topic: "t", claims: [], script: [] });
+  assert.equal(ok.stop, false);
+});

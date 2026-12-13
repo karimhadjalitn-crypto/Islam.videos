@@ -4,79 +4,73 @@
   {
    "id": "s1",
    "from": 0.1,
-   "to": 7.98,
-   "religious": true
-  },
-  {
-   "id": "s2",
-   "from": 8.18,
-   "to": 11.62,
+   "to": 5.46,
    "religious": false
   },
   {
+   "id": "s2",
+   "from": 5.66,
+   "to": 9.83,
+   "religious": true
+  },
+  {
    "id": "s3",
-   "from": 11.82,
-   "to": 14.33,
+   "from": 10.03,
+   "to": 13.76,
    "religious": true
   },
   {
    "id": "s4",
-   "from": 14.53,
-   "to": 18.07,
+   "from": 13.96,
+   "to": 19.69,
    "religious": true
   },
   {
    "id": "s5",
-   "from": 18.27,
-   "to": 23.57,
+   "from": 19.89,
+   "to": 22.98,
    "religious": true
   },
   {
    "id": "s6",
-   "from": 23.77,
-   "to": 26.37,
+   "from": 23.18,
+   "to": 30.36,
    "religious": true
   },
   {
    "id": "s7",
-   "from": 26.57,
-   "to": 32.43,
+   "from": 30.56,
+   "to": 33.64,
    "religious": true
   },
   {
    "id": "s8",
-   "from": 32.63,
-   "to": 35.84,
+   "from": 33.84,
+   "to": 36.69,
    "religious": true
   },
   {
    "id": "s9",
-   "from": 36.04,
-   "to": 38.68,
+   "from": 36.89,
+   "to": 39.91,
    "religious": true
   },
   {
    "id": "s10",
-   "from": 38.88,
-   "to": 41.58,
+   "from": 40.11,
+   "to": 45.5,
    "religious": true
   },
   {
    "id": "s11",
-   "from": 41.78,
-   "to": 46.91,
+   "from": 45.7,
+   "to": 55.54,
    "religious": true
   },
   {
    "id": "s12",
-   "from": 47.11,
-   "to": 55.76,
-   "religious": true
-  },
-  {
-   "id": "s13",
-   "from": 55.96,
-   "to": 61.86,
+   "from": 55.74,
+   "to": 60.19,
    "religious": true
   }
  ]

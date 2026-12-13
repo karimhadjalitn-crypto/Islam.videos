@@ -1,1 +1,19 @@
-{ "history": [ { "slug": "al-ikhlas", "version": "v1-v2", "hookType": "statement" }, { "slug": "al-ikhlas", "version": "v3", "hookType": "story" } ] }
+{
+ "history": [
+  {
+   "slug": "al-ikhlas",
+   "version": "v1-v2",
+   "hookType": "statement"
+  },
+  {
+   "slug": "al-ikhlas",
+   "version": "v3",
+   "hookType": "story"
+  },
+  {
+   "slug": "al-ikhlas",
+   "version": "v4",
+   "hookType": "most-people-dont-know"
+  }
+ ]
+}
