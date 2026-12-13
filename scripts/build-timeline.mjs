@@ -59,31 +59,33 @@ const at = (sid, text, nth = 0) => {
 };
 // Klangeffekte folgen den Bildereignissen in src/Video.tsx (Regel: jede Animation und jeder Szenenwechsel hat einen Klang).
 const F = 1 / 30;
+const CHANGES = ["s2", "s3", "s4", "s6", "s8", "s10", "s12", "s13"]; // Szenenwechsel
 function cues() {
   const c = [];
   const add = (file, t) => c.push({ file, at: Math.max(0, +t.toFixed(3)) });
   const W = (sid, text, nth = 0) => at(sid, text, nth);
-  // Szenenwechsel
-  for (const sid of ["s2", "s3", "s4", "s6", "s8", "s10", "s12"]) add("whoosh", id(sid).from - 0.1);
-  // Hook: Text ab Frame 0, Ring fuellt sich zu einem Drittel
-  add("tick", 0.02);
-  const third = W("s1", "one-third");
-  add("riser", third - 1.3); add("thud", third); add("sparkle", third + 0.3);
-  // Frage + Nummern
-  for (let i = 0; i < 4; i++) add("pop", W("s2", "four") + i * 4 * F);
-  // Titel: Arabisch wischt, Zaehler zaehlt, Klingeln am Ende
+  for (const sid of CHANGES) add("whoosh", id(sid).from - 0.1);
+  // Hook: Echo-Text, Wellen wiederholen sich
+  add("tick", 0.02); add("pop", W("s1", "and")); add("pop", W("s1", "over,"));
+  for (let k = 0; k < 4; k++) add("tick", 0.4 + 4 * F + k * 0.8);
+  // Frage: Ring zeichnet sich, Fragezeichen springt auf
+  add("swish", id("s2").from + 0.1); add("pop", W("s2", "answer?") - 2 * F); add("chime", W("s2", "answer?") + 0.1);
+  // Titel: Arabisch, Zaehler, vier Nummern
   add("swish", id("s3").from + 0.1);
-  for (let k = 0; k < 8; k++) add("tick", W("s3", "Chapter") + k * 0.083);
-  add("chime", W("s3", "Chapter") + 0.7);
-  // Vers-Szenen: Fortschrittsbalken, Arabisch wischt herein, Lichtreflex
+  for (let k = 0; k < 6; k++) add("tick", id("s3").from + 4 * F + k * 0.075);
+  add("chime", id("s3").from + 0.55);
+  for (let i = 0; i < 4; i++) add("pop", W("s3", "Four") + i * 3 * F);
+  // Vers-Szenen: Fortschritt, Karte mit Arabisch, Lichtreflex
   for (const sid of ["s4", "s6", "s8", "s10"]) {
-    const vAt = id(sid).words[2].start;
-    add("tick", id(sid).from + 0.15); add("swish", vAt); add("chime", vAt + 0.55);
+    const vAt = id(sid).words[2].start - 2 * F;
+    add("tick", id(sid).from + 0.15); add("swish", vAt); add("chime", vAt + 0.4);
   }
+  // Fokuswechsel zur Erklaerung: Karte ploppt auf, Vers wird unscharf
+  for (const sid of ["s5", "s7", "s9", "s11"]) add("swish", id(sid).from - 0.05);
   // Vers 1: vier Kaertchen
   for (const t of ["peer,", "assistant,", "rival,", "equal."]) add("pop", W("s5", t) - 2 * F);
   // Vers 2: Deutungen, Ibn Abbas hervorgehoben, Netz
-  for (let i = 0; i < 4; i++) add("pop", W("s7", "several") + i * 5 * F);
+  for (let i = 0; i < 4; i++) add("pop", W("s7", "differed") + i * 4 * F);
   add("chime", W("s7", "Ibn"));
   add("swish", W("s7", "creation") - 0.2);
   for (let k = 0; k < 5; k++) add("tick", W("s7", "creation") - 0.2 + k * 0.16);
@@ -92,17 +94,21 @@ function cues() {
   for (let k = 0; k < 4; k++) add("tick", W("s8", "He") + k * 0.12);
   add("thud", W("s8", "begets,") + 4 * F); add("sparkle", W("s8", "begets,") + 0.2);
   add("thud", W("s8", "born.")); add("sparkle", W("s8", "born.") + 0.2);
-  // Vers 4: Umlaufbahnen, gesuchter "Gleicher" wird durchgestrichen
+  // Vers 4: Umlaufbahnen, "Gleicher" wird durchgestrichen
   add("swish", W("s11", "created") - 4 * F);
   for (let k = 0; k < 3; k++) add("tick", W("s11", "created") + k * 5 * F);
   add("pop", W("s11", "equal?")); add("thud", W("s11", "equal?") + 8 * F);
-  // Pointe
-  const noth = W("s12", "Nothing");
-  add("riser", noth - 1.3); add("pop", W("s12", "Four")); add("pop", W("s12", "One")); add("boom", noth);
+  // Aufloesung: Hadith-Karte, Ring fuellt sich
+  add("swish", W("s12", "By") - 0.1); add("chime", W("s12", "By") + 0.05);
+  const third = W("s12", "one-third");
+  add("riser", third - 1.2); add("thud", third); add("sparkle", third + 0.3);
+  // Pointe + Loop: Ringe, Schlusssatz, Replay-Pfeil
+  const noth = W("s13", "Nothing");
+  add("riser", noth - 1.0); add("pop", W("s13", "Four")); add("pop", W("s13", "One")); add("boom", noth);
+  add("swish", W("s13", "Now,")); add("chime", W("s13", "Now,") + 0.2);
   // Abdeckung: jedes Schluesselwort braucht einen Klang in 0,2 s Naehe, sonst kommt ein Pop dazu
   for (const s of sentences) for (const w of s.words) if (w.key && !c.some((x) => Math.abs(x.at - w.start) <= 0.2)) add("pop", w.start);
-  // Pruefung: jeder Szenenwechsel hat einen Whoosh
-  for (const sid of ["s2", "s3", "s4", "s6", "s8", "s10", "s12"]) if (!c.some((x) => x.file === "whoosh" && Math.abs(x.at - (id(sid).from - 0.1)) < 0.05)) throw new Error(`Szenenwechsel ${sid} ohne Klang`);
+  for (const sid of CHANGES) if (!c.some((x) => x.file === "whoosh" && Math.abs(x.at - (id(sid).from - 0.1)) < 0.05)) throw new Error(`Szenenwechsel ${sid} ohne Klang`);
   return c.sort((a, b) => a.at - b.at);
 }
 const tl = {
@@ -115,4 +121,5 @@ const tl = {
   sfx: cues(),
 };
 writeFileSync(outPath, JSON.stringify(tl, null, 1));
+writeFileSync(outPath.replace(/timeline\.json$/, "scenes.json"), JSON.stringify({ fps, scenes: sentences.map((s) => ({ id: s.id, from: +(s.from + 0.1).toFixed(2), to: +((s.to ?? total) - 0.1).toFixed(2), religious: s.religious })) }, null, 1));
 console.log(`Timeline: ${tl.durationInFrames} Frames, ${tl.totalSeconds}s`);

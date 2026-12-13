@@ -30,7 +30,7 @@ const stills: Record<string, React.ReactNode> = {
   "Test-SourceLine": <SourceLine text="Surah al-Ikhlas · 112:1–4 · Saheeh International" accent={accent} />,
   "Test-Counter": <Box top={400}><Counter from={1} to={4} start={0} duration={30} accent={accent} label="verses" /></Box>,
   "Test-Diagram": <Box top={160}><Diagram center="One" rings={["Eternal Refuge", "Not begotten", "No equal"]} revealFrames={[0, 20, 40]} accent={accent} size={CONTENT.w} /></Box>,
-  "Test-EndCard": <EndCard line={"Say: He is Allah, the One.".split(" ").map((t, i) => ({ text: t, start: i * 0.2, end: i * 0.2 + 0.2, key: i > 3 }))} cta="Save this for later." ctaFrom={0} handle={config.channel.handle} accent={accent} />,
+  "Test-EndCard": <EndCard line={"Say: He is Allah, the One.".split(" ").map((t, i) => ({ text: t, start: i * 0.2, end: i * 0.2 + 0.2, key: i > 3 }))} loopLine={"Now hear how it began.".split(" ").map((t, i) => ({ text: t, start: 0.5 + i * 0.2, end: 0.7 + i * 0.2 }))} loopAt={10} lineTop={CONTENT.y + 300} loopTop={CONTENT.y + 600} cta="Save this for later." ctaFrom={0} handle={config.channel.handle} accent={accent} />,
 };
 
 

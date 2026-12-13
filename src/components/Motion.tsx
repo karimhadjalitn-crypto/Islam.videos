@@ -1,5 +1,5 @@
 import React from "react";
-import { Easing, interpolate, useCurrentFrame } from "remotion";
+import { Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CONTENT, W, H, colors, fonts } from "../theme";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -7,8 +7,13 @@ const ease = Easing.bezier(0.16, 1, 0.3, 1);
 
 // Ruhig drehendes geometrisches Muster (8-zackige Sterne), sehr dunkel; keine Figuren.
 const hash = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-export const Backdrop: React.FC<{ accent: string }> = ({ accent }) => {
+export const Backdrop: React.FC<{ accent: string; focus?: [number, number][] }> = ({ accent, focus = [] }) => {
   const frame = useCurrentFrame();
+  const { durationInFrames: N, fps } = useVideoConfig();
+  const t = frame / fps;
+  const ph = (frame / N) * Math.PI * 2; // alles periodisch ueber die Videolaenge: Loop ohne Sprung
+  // Fokus: waehrend Verse/Hadithe gelesen werden, wird der Hintergrund unscharf und dunkler
+  const fo = focus.reduce((m, [a, b]) => Math.max(m, interpolate(t, [a - 0.15, a + 0.1, b - 0.1, b + 0.15], [0, 1, 1, 0], clamp)), 0);
   const star = (r: number) => {
     const pts: string[] = [];
     for (let i = 0; i < 16; i++) {
@@ -19,20 +24,28 @@ export const Backdrop: React.FC<{ accent: string }> = ({ accent }) => {
     return pts.join(" ");
   };
   return (
-    <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0 }}>
+    <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0, filter: `blur(${fo * 7}px)`, opacity: 1 - fo * 0.45 }}>
       {Array.from({ length: 34 }, (_, i) => {
+        const k = 1 + Math.floor(hash(i + 9) * 3); // ganze Umlaeufe pro Video
         const x = CONTENT.x + hash(i) * CONTENT.w;
-        const y = CONTENT.y + ((hash(i + 50) * CONTENT.h - frame * (0.25 + hash(i + 9) * 0.5)) % CONTENT.h + CONTENT.h) % CONTENT.h;
-        const tw = 0.5 + 0.5 * Math.sin(frame / (14 + hash(i + 3) * 20) + i);
+        const y = CONTENT.y + ((((hash(i + 50) - (frame / N) * k) * CONTENT.h) % CONTENT.h) + CONTENT.h) % CONTENT.h;
+        const tw = 0.5 + 0.5 * Math.sin(ph * (2 + Math.floor(hash(i + 3) * 6)) + i);
         return <circle key={i} cx={x} cy={y} r={1.5 + hash(i + 20) * 2.5} fill={accent} opacity={0.05 + 0.13 * tw} />;
       })}
-      <g transform={`translate(${CONTENT.x + CONTENT.w / 2} ${CONTENT.y + CONTENT.h / 2}) rotate(${frame * 0.05}) scale(${1.04 + 0.03 * Math.sin(frame / 90) + frame * 0.00008})`}>
+      <g transform={`translate(${CONTENT.x + CONTENT.w / 2} ${CONTENT.y + CONTENT.h / 2}) rotate(${(frame / N) * 45}) scale(${1.05 + 0.03 * Math.sin(ph)})`}>
         {[180, 300, 430, 570, 720].map((r, i) => (
           <polygon key={r} points={star(r)} fill="none" stroke={accent} strokeWidth={2} opacity={0.11 - i * 0.015} transform={`rotate(${i % 2 ? 11.25 : 0})`} />
         ))}
       </g>
     </svg>
   );
+};
+
+// Alles ausser dem Fokus: ab Frame `from` (lokal) bis `to` unscharf und gedimmt.
+export const Defocus: React.FC<{ from: number; to?: number; amount?: number; children: React.ReactNode }> = ({ from, to = 1e9, amount = 1, children }) => {
+  const f = useCurrentFrame();
+  const d = interpolate(f, [from, from + 6, to - 4, to], [0, 1, 1, 0], clamp) * amount;
+  return <div style={{ filter: `blur(${d * 7}px)`, opacity: 1 - d * 0.6 }}>{children}</div>;
 };
 
 // Szenen-Rahmen: Einblendung (aufsteigen, kurz unscharf), Ausblendung am Ende.
@@ -44,9 +57,9 @@ export const SceneIn: React.FC<{ dur: number; enter?: boolean; children: React.R
       style={{
         position: "absolute",
         inset: 0,
-        opacity: interpolate(f, [0, 6], [0, 1], clamp) * interpolate(f0, [dur - 6, dur], [1, 0], clamp),
-        filter: `blur(${interpolate(f, [0, 6], [8, 0], clamp)}px)`,
-        translate: `0px ${interpolate(f, [0, 12], [40, 0], { ...clamp, easing: ease })}px`, // keine Drift: sonst wandert Text in die Sicherheitszone
+        opacity: interpolate(f, [0, 4], [0, 1], clamp) * interpolate(f0, [dur - 4, dur], [1, 0], clamp),
+        filter: `blur(${interpolate(f, [0, 4], [8, 0], clamp)}px)`,
+        translate: `0px ${interpolate(f, [0, 8], [40, 0], { ...clamp, easing: ease })}px`, // keine Drift: sonst wandert Text in die Sicherheitszone
       }}
     >
       {children}

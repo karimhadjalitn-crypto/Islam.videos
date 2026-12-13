@@ -35,3 +35,8 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Sound: jede Animation und jeder Szenenwechsel hat einen Klang (Cue-Liste in `scripts/build-timeline.mjs`, Abdeckung wird geprueft). Effekte sind klar hoerbar, Stimme bleibt vorn. SFX-Bibliothek: `scripts/make-sfx.mjs` (synthetisch) + ElevenLabs-Rohdateien (`prepare-sfx.mjs`).
 - Arabischer Quran-Text wird nie gesprochen, nur englisch; Arabisch steht nur als Schrift im Bild (Tor prueft das).
 - Wort-Einblendung: nach hoechstens ca. 0,1 s scharf und lesbar.
+- Hooks rotieren (Typen: story, open-question, direct-question, most-people-dont-know, most-people-mistake, number); nie derselbe Typ wie das Video davor (`config/hook-history.json`, `hookType` in research.mjs).
+- Ende = Loop: letzter Satz leitet in den ersten Satz zurueck; erste Sekunde zeigt sofort Text; Hintergrund periodisch (Gesamtdauer = ganze Perioden).
+- Stimme erzaehlerisch (Storytelling-Stil im Skript), Tempo hoch: Pausen <= ca. 0,3 s, Sprechtempo ueber atempo (ca. 1,1), kurze Animationen.
+- Verse, Hadithe und Kernaussagen werden hervorgehoben (groesser, dicker, Rahmen) und alles andere waehrend des Lesens unscharf/gedimmt (`Defocus`, Backdrop-Fokus).
+- Layout meist zentriert; Hook-Text mittig.

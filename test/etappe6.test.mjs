@@ -84,7 +84,7 @@ test("Klangkonzept: jeder Szenenwechsel hat einen Whoosh, jedes Schluesselwort e
   const f = new URL("../content/ikhlas/timeline.json", import.meta.url);
   if (!existsSync(f)) return;
   const tl = JSON.parse(readFileSync(f, "utf8"));
-  for (const sid of ["s2", "s3", "s4", "s6", "s8", "s10", "s12"]) {
+  for (const sid of ["s2", "s3", "s4", "s6", "s8", "s10", "s12", "s13"]) {
     const s = tl.sentences.find((x) => x.id === sid);
     assert.ok(tl.sfx.some((x) => x.file === "whoosh" && Math.abs(x.at - (s.from - 0.1)) < 0.06), `kein Whoosh bei ${sid}`);
   }

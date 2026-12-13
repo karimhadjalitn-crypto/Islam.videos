@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import { getVerse, getTafsir, getTafsirText } from "../sources/quran.mjs";
 import { getHadith, acceptableGrade, quoteInHadith } from "../sources/hadith.mjs";
 import { findQuote } from "../sources/util.mjs";
@@ -123,6 +126,14 @@ export async function verify(research) {
     if (!s.religious) continue;
     if (!s.claims?.length) scriptProblems.push(`Satz ${s.id} traegt eine religioese Aussage, hat aber keinen Beleg: "${s.text}"`);
     for (const id of s.claims ?? []) if (!ids.has(id)) scriptProblems.push(`Satz ${s.id} verweist auf unbekannten Beleg ${id}`);
+  }
+  // Hook-Rotation (Feedback v3): Typ muss gesetzt sein und sich vom vorherigen Video unterscheiden.
+  const TYPES = ["story", "open-question", "direct-question", "most-people-dont-know", "most-people-mistake", "number"];
+  if (research.hookType !== undefined && !TYPES.includes(research.hookType)) scriptProblems.push(`hookType unbekannt (${TYPES.join(", ")})`);
+  else if (research.hookType !== undefined) {
+    const hist = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "..", "..", "config", "hook-history.json"), "utf8")).history;
+    const prev = hist.filter((h) => !(h.slug === research.slug && h.version === research.version)).at(-1);
+    if (prev && prev.hookType === research.hookType) scriptProblems.push(`Hook-Typ "${research.hookType}" wie beim vorherigen Video (${prev.slug} ${prev.version}); bitte wechseln`);
   }
   // Belege, die kein Satz nutzt, sind kein Fehler; Saetze ohne Beleg sind einer.
 

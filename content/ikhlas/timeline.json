@@ -2,10 +2,10 @@
  "slug": "al-ikhlas",
  "fps": 30,
  "lead": 0.15,
- "tail": 1.5,
- "voiceSeconds": 61.048163,
- "totalSeconds": 62.698,
- "durationInFrames": 1881,
+ "tail": 0.5,
+ "voiceSeconds": 61.309388,
+ "totalSeconds": 61.959,
+ "durationInFrames": 1859,
  "handle": "@HANDLE",
  "accent": "#C9A24B",
  "sentences": [
@@ -14,220 +14,226 @@
    "religious": true,
    "words": [
     {
-     "text": "Four",
+     "text": "Over",
      "start": 0,
-     "end": 0.55,
+     "end": 0.37,
      "key": true
     },
     {
-     "text": "short",
-     "start": 0.71,
-     "end": 0.95,
+     "text": "and",
+     "start": 0.37,
+     "end": 0.425,
      "key": false
     },
     {
-     "text": "verses.",
-     "start": 1.03,
-     "end": 1.946,
+     "text": "over,",
+     "start": 0.425,
+     "end": 1.031,
+     "key": true
+    },
+    {
+     "text": "a",
+     "start": 1.104,
+     "end": 1.178,
      "key": false
     },
     {
-     "text": "Yet",
-     "start": 2.151,
-     "end": 2.311,
+     "text": "man",
+     "start": 1.251,
+     "end": 1.618,
+     "key": false
+    },
+    {
+     "text": "heard",
+     "start": 1.691,
+     "end": 2.044,
+     "key": false
+    },
+    {
+     "text": "someone",
+     "start": 2.066,
+     "end": 2.331,
+     "key": false
+    },
+    {
+     "text": "repeat",
+     "start": 2.373,
+     "end": 2.694,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 2.756,
+     "end": 2.939,
+     "key": false
+    },
+    {
+     "text": "Surah.",
+     "start": 3.086,
+     "end": 3.624,
+     "key": false
+    },
+    {
+     "text": "Next",
+     "start": 3.648,
+     "end": 4.098,
+     "key": false
+    },
+    {
+     "text": "morning,",
+     "start": 4.153,
+     "end": 4.52,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 4.575,
+     "end": 4.685,
+     "key": false
+    },
+    {
+     "text": "told",
+     "start": 4.832,
+     "end": 5.199,
      "key": false
     },
     {
      "text": "the",
-     "start": 2.391,
-     "end": 2.471,
+     "start": 5.235,
+     "end": 5.272,
      "key": false
     },
     {
      "text": "Prophet,",
-     "start": 2.551,
-     "end": 3.031,
+     "start": 5.345,
+     "end": 5.859,
      "key": false
     },
     {
      "text": "peace",
-     "start": 3.151,
-     "end": 3.271,
+     "start": 5.969,
+     "end": 6.079,
      "key": false
     },
     {
      "text": "be",
-     "start": 3.311,
-     "end": 3.351,
+     "start": 6.153,
+     "end": 6.189,
      "key": false
     },
     {
      "text": "upon",
-     "start": 3.431,
-     "end": 3.671,
+     "start": 6.226,
+     "end": 6.446,
      "key": false
     },
     {
      "text": "him,",
-     "start": 3.751,
-     "end": 4.071,
+     "start": 6.52,
+     "end": 6.887,
      "key": false
     },
     {
-     "text": "said:",
-     "start": 4.151,
-     "end": 4.791,
+     "text": "as",
+     "start": 6.96,
+     "end": 7.033,
      "key": false
     },
     {
-     "text": "this",
-     "start": 4.911,
-     "end": 5.031,
+     "text": "if",
+     "start": 7.107,
+     "end": 7.18,
      "key": false
     },
     {
-     "text": "Surah",
-     "start": 5.071,
-     "end": 5.431,
+     "text": "it",
+     "start": 7.217,
+     "end": 7.254,
      "key": false
     },
     {
-     "text": "is",
-     "start": 5.511,
-     "end": 5.671,
+     "text": "was",
+     "start": 7.327,
+     "end": 7.4,
      "key": false
     },
     {
-     "text": "equal",
-     "start": 5.751,
-     "end": 5.991,
+     "text": "not",
+     "start": 7.474,
+     "end": 7.621,
      "key": false
     },
     {
-     "text": "to",
-     "start": 6.071,
-     "end": 6.151,
-     "key": false
-    },
-    {
-     "text": "one-third",
-     "start": 6.311,
-     "end": 7.031,
+     "text": "enough.",
+     "start": 7.694,
+     "end": 8.244,
      "key": true
-    },
-    {
-     "text": "of",
-     "start": 7.071,
-     "end": 7.111,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 7.191,
-     "end": 7.231,
-     "key": false
-    },
-    {
-     "text": "Qur'an.",
-     "start": 7.271,
-     "end": 8.311,
-     "key": false
     }
    ],
    "from": 0,
-   "to": 8.130999999999998
+   "to": 8.084999999999999
   },
   {
    "id": "s2",
    "religious": false,
    "words": [
     {
-     "text": "So",
-     "start": 8.431,
-     "end": 8.551,
+     "text": "What",
+     "start": 8.385,
+     "end": 8.458,
      "key": false
     },
     {
-     "text": "what",
-     "start": 8.791,
-     "end": 8.951,
+     "text": "did",
+     "start": 8.532,
+     "end": 8.605,
      "key": false
     },
     {
-     "text": "could",
-     "start": 9.031,
-     "end": 9.191,
+     "text": "the",
+     "start": 8.678,
+     "end": 8.752,
      "key": false
     },
     {
-     "text": "four",
-     "start": 9.351,
-     "end": 9.591,
+     "text": "Prophet",
+     "start": 8.825,
+     "end": 9.119,
      "key": false
     },
     {
-     "text": "short",
-     "start": 9.671,
-     "end": 9.911,
-     "key": false
-    },
-    {
-     "text": "lines",
-     "start": 9.991,
-     "end": 10.391,
-     "key": false
-    },
-    {
-     "text": "possibly",
-     "start": 10.471,
-     "end": 10.871,
-     "key": false
-    },
-    {
-     "text": "hold?",
-     "start": 10.951,
-     "end": 11.69,
+     "text": "answer?",
+     "start": 9.192,
+     "end": 9.633,
      "key": true
     },
     {
-     "text": "Let's",
-     "start": 11.77,
-     "end": 11.97,
+     "text": "First,",
+     "start": 9.951,
+     "end": 10.538,
      "key": false
     },
     {
-     "text": "read",
-     "start": 12.01,
-     "end": 12.17,
+     "text": "the",
+     "start": 10.611,
+     "end": 10.685,
      "key": false
     },
     {
-     "text": "them,",
-     "start": 12.25,
-     "end": 12.65,
+     "text": "Surah",
+     "start": 10.758,
+     "end": 11.052,
      "key": false
     },
     {
-     "text": "one",
-     "start": 12.73,
-     "end": 12.89,
-     "key": false
-    },
-    {
-     "text": "by",
-     "start": 12.97,
-     "end": 13.13,
-     "key": false
-    },
-    {
-     "text": "one.",
-     "start": 13.21,
-     "end": 13.45,
+     "text": "itself.",
+     "start": 11.162,
+     "end": 11.795,
      "key": false
     }
    ],
-   "from": 8.130999999999998,
-   "to": 13.79
+   "from": 8.084999999999999,
+   "to": 11.719
   },
   {
    "id": "s3",
@@ -235,49 +241,31 @@
    "words": [
     {
      "text": "Surah",
-     "start": 14.09,
-     "end": 14.73,
+     "start": 12.019,
+     "end": 12.312,
      "key": false
     },
     {
      "text": "al-Ikhlas.",
-     "start": 14.75,
-     "end": 15.85,
+     "start": 12.386,
+     "end": 13.267,
      "key": true
     },
     {
-     "text": "Chapter",
-     "start": 16.17,
-     "end": 16.33,
-     "key": false
+     "text": "Four",
+     "start": 13.587,
+     "end": 13.807,
+     "key": true
     },
     {
-     "text": "one",
-     "start": 16.41,
-     "end": 16.49,
-     "key": false
-    },
-    {
-     "text": "hundred",
-     "start": 16.57,
-     "end": 16.81,
-     "key": false
-    },
-    {
-     "text": "and",
-     "start": 16.97,
-     "end": 17.05,
-     "key": false
-    },
-    {
-     "text": "twelve.",
-     "start": 17.13,
-     "end": 17.93,
+     "text": "verses.",
+     "start": 13.88,
+     "end": 14.467,
      "key": false
     }
    ],
-   "from": 13.79,
-   "to": 17.79
+   "from": 11.719,
+   "to": 14.427
   },
   {
    "id": "s4",
@@ -285,49 +273,49 @@
    "words": [
     {
      "text": "Verse",
-     "start": 18.09,
-     "end": 18.25,
+     "start": 14.727,
+     "end": 15.021,
      "key": false
     },
     {
      "text": "one.",
-     "start": 18.49,
-     "end": 19.061,
+     "start": 15.094,
+     "end": 15.388,
      "key": false
     },
     {
      "text": "Say:",
-     "start": 19.381,
-     "end": 19.861,
+     "start": 15.736,
+     "end": 16.103,
      "key": false
     },
     {
      "text": "He",
-     "start": 20.101,
-     "end": 20.261,
+     "start": 16.42,
+     "end": 16.64,
      "key": false
     },
     {
      "text": "is",
-     "start": 20.341,
-     "end": 20.501,
+     "start": 16.787,
+     "end": 16.86,
      "key": false
     },
     {
      "text": "Allah,",
-     "start": 20.554,
-     "end": 21.461,
+     "start": 17.007,
+     "end": 17.594,
      "key": false
     },
     {
      "text": "One.",
-     "start": 21.781,
-     "end": 22.204,
+     "start": 17.894,
+     "end": 18.313,
      "key": true
     }
    ],
-   "from": 17.79,
-   "to": 21.983999999999998
+   "from": 14.427,
+   "to": 18.169
   },
   {
    "id": "s5",
@@ -335,103 +323,73 @@
    "words": [
     {
      "text": "Ibn",
-     "start": 22.284,
-     "end": 22.524,
+     "start": 18.469,
+     "end": 18.616,
      "key": false
     },
     {
      "text": "Kathir",
-     "start": 22.564,
-     "end": 22.924,
+     "start": 18.689,
+     "end": 19.056,
      "key": false
     },
     {
      "text": "explains:",
-     "start": 23.164,
-     "end": 23.964,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 24.044,
-     "end": 24.204,
-     "key": false
-    },
-    {
-     "text": "One,",
-     "start": 24.524,
-     "end": 24.924,
-     "key": false
-    },
-    {
-     "text": "the",
-     "start": 25.004,
-     "end": 25.084,
-     "key": false
-    },
-    {
-     "text": "Singular,",
-     "start": 25.324,
-     "end": 25.884,
-     "key": true
-    },
-    {
-     "text": "with",
-     "start": 25.964,
-     "end": 26.124,
+     "start": 19.13,
+     "end": 19.79,
      "key": false
     },
     {
      "text": "no",
-     "start": 26.284,
-     "end": 26.364,
+     "start": 20.096,
+     "end": 20.243,
      "key": false
     },
     {
      "text": "peer,",
-     "start": 26.764,
-     "end": 27.084,
-     "key": false
+     "start": 20.389,
+     "end": 20.977,
+     "key": true
     },
     {
      "text": "no",
-     "start": 27.164,
-     "end": 27.244,
+     "start": 21.05,
+     "end": 21.123,
      "key": false
     },
     {
      "text": "assistant,",
-     "start": 27.804,
-     "end": 28.124,
+     "start": 21.197,
+     "end": 22.004,
      "key": false
     },
     {
      "text": "no",
-     "start": 28.284,
-     "end": 28.364,
+     "start": 22.078,
+     "end": 22.224,
      "key": false
     },
     {
      "text": "rival,",
-     "start": 28.444,
-     "end": 29.164,
+     "start": 22.298,
+     "end": 23.032,
      "key": false
     },
     {
      "text": "no",
-     "start": 29.324,
-     "end": 29.404,
+     "start": 23.105,
+     "end": 23.178,
      "key": false
     },
     {
      "text": "equal.",
-     "start": 29.804,
-     "end": 30.302,
+     "start": 23.325,
+     "end": 23.831,
      "key": true
     }
    ],
-   "from": 21.983999999999998,
-   "to": 30.322
+   "from": 18.169,
+   "to": 23.672
   },
   {
    "id": "s6",
@@ -439,147 +397,135 @@
    "words": [
     {
      "text": "Verse",
-     "start": 30.622,
-     "end": 30.702,
+     "start": 23.972,
+     "end": 24.266,
      "key": false
     },
     {
      "text": "two.",
-     "start": 31.022,
-     "end": 31.491,
+     "start": 24.339,
+     "end": 24.798,
      "key": false
     },
     {
      "text": "Allah,",
-     "start": 31.571,
-     "end": 32.451,
+     "start": 24.953,
+     "end": 25.613,
      "key": false
     },
     {
      "text": "As-Samad.",
-     "start": 32.531,
-     "end": 33.712,
+     "start": 25.833,
+     "end": 26.494,
      "key": true
     }
    ],
-   "from": 30.322,
-   "to": 33.652
+   "from": 23.672,
+   "to": 26.467
   },
   {
    "id": "s7",
    "religious": true,
    "words": [
     {
-     "text": "Early",
-     "start": 33.952,
-     "end": 34.032,
+     "text": "Scholars",
+     "start": 26.767,
+     "end": 27.207,
      "key": false
     },
     {
-     "text": "scholars",
-     "start": 34.192,
-     "end": 34.592,
-     "key": false
-    },
-    {
-     "text": "gave",
-     "start": 34.672,
-     "end": 34.832,
-     "key": false
-    },
-    {
-     "text": "several",
-     "start": 34.992,
-     "end": 35.232,
+     "text": "differed",
+     "start": 27.28,
+     "end": 27.574,
      "key": true
     },
     {
-     "text": "meanings.",
-     "start": 35.392,
-     "end": 36.032,
+     "text": "here.",
+     "start": 27.647,
+     "end": 28.033,
      "key": false
     },
     {
      "text": "Ibn",
-     "start": 36.112,
-     "end": 36.272,
+     "start": 28.182,
+     "end": 28.329,
      "key": false
     },
     {
      "text": "Abbas",
-     "start": 36.352,
-     "end": 36.912,
+     "start": 28.402,
+     "end": 28.843,
      "key": false
     },
     {
      "text": "said:",
-     "start": 37.072,
-     "end": 37.392,
+     "start": 28.989,
+     "end": 29.32,
      "key": false
     },
     {
      "text": "the",
-     "start": 37.552,
-     "end": 37.632,
+     "start": 29.503,
+     "end": 29.577,
      "key": false
     },
     {
      "text": "One",
-     "start": 37.872,
-     "end": 38.112,
+     "start": 29.65,
+     "end": 29.87,
      "key": false
     },
     {
      "text": "all",
-     "start": 38.272,
-     "end": 38.352,
+     "start": 30.017,
+     "end": 30.237,
      "key": false
     },
     {
      "text": "of",
-     "start": 38.432,
-     "end": 38.512,
+     "start": 30.311,
+     "end": 30.384,
      "key": false
     },
     {
      "text": "creation",
-     "start": 38.992,
-     "end": 39.072,
+     "start": 30.457,
+     "end": 30.898,
      "key": false
     },
     {
      "text": "depends",
-     "start": 39.392,
-     "end": 39.472,
+     "start": 30.971,
+     "end": 31.338,
      "key": true
     },
     {
      "text": "upon",
-     "start": 39.792,
-     "end": 39.872,
+     "start": 31.522,
+     "end": 31.705,
      "key": false
     },
     {
      "text": "for",
-     "start": 39.952,
-     "end": 40.032,
+     "start": 31.778,
+     "end": 31.852,
      "key": false
     },
     {
      "text": "their",
-     "start": 40.192,
-     "end": 40.272,
+     "start": 31.925,
+     "end": 32.072,
      "key": false
     },
     {
      "text": "needs.",
-     "start": 40.672,
-     "end": 41.235,
+     "start": 32.145,
+     "end": 32.7,
      "key": false
     }
    ],
-   "from": 33.652,
-   "to": 41.175000000000004
+   "from": 26.467,
+   "to": 32.532000000000004
   },
   {
    "id": "s8",
@@ -587,55 +533,55 @@
    "words": [
     {
      "text": "Verse",
-     "start": 41.475,
-     "end": 41.635,
+     "start": 32.832,
+     "end": 33.125,
      "key": false
     },
     {
      "text": "three.",
-     "start": 41.875,
-     "end": 42.355,
+     "start": 33.199,
+     "end": 33.66,
      "key": false
     },
     {
      "text": "He",
-     "start": 42.435,
-     "end": 42.515,
+     "start": 33.825,
+     "end": 33.899,
      "key": false
     },
     {
      "text": "neither",
-     "start": 42.595,
-     "end": 42.835,
+     "start": 33.972,
+     "end": 34.266,
      "key": false
     },
     {
      "text": "begets,",
-     "start": 42.995,
-     "end": 43.635,
+     "start": 34.339,
+     "end": 35,
      "key": true
     },
     {
      "text": "nor",
-     "start": 43.795,
-     "end": 43.875,
+     "start": 35.073,
+     "end": 35.293,
      "key": false
     },
     {
      "text": "is",
-     "start": 43.955,
-     "end": 44.035,
+     "start": 35.367,
+     "end": 35.513,
      "key": false
     },
     {
      "text": "born.",
-     "start": 44.435,
-     "end": 44.835,
+     "start": 35.587,
+     "end": 36.168,
      "key": true
     }
    ],
-   "from": 41.175000000000004,
-   "to": 44.615
+   "from": 32.532000000000004,
+   "to": 35.942
   },
   {
    "id": "s9",
@@ -643,43 +589,43 @@
    "words": [
     {
      "text": "No",
-     "start": 44.915,
-     "end": 45.075,
+     "start": 36.242,
+     "end": 36.389,
      "key": false
     },
     {
      "text": "child.",
-     "start": 45.475,
-     "end": 45.795,
+     "start": 36.462,
+     "end": 37.122,
      "key": true
     },
     {
      "text": "No",
-     "start": 45.875,
-     "end": 45.955,
+     "start": 37.159,
+     "end": 37.196,
      "key": false
     },
     {
      "text": "parent.",
-     "start": 46.435,
-     "end": 46.755,
+     "start": 37.343,
+     "end": 38.003,
      "key": true
     },
     {
      "text": "No",
-     "start": 46.835,
-     "end": 46.915,
+     "start": 38.077,
+     "end": 38.15,
      "key": false
     },
     {
      "text": "spouse.",
-     "start": 47.075,
-     "end": 47.986,
+     "start": 38.223,
+     "end": 38.811,
      "key": true
     }
    ],
-   "from": 44.615,
-   "to": 47.926
+   "from": 35.942,
+   "to": 38.781000000000006
   },
   {
    "id": "s10",
@@ -687,55 +633,49 @@
    "words": [
     {
      "text": "Verse",
-     "start": 48.226,
-     "end": 48.386,
+     "start": 39.081,
+     "end": 39.301,
      "key": false
     },
     {
      "text": "four.",
-     "start": 48.706,
-     "end": 49.106,
+     "start": 39.448,
+     "end": 39.91,
      "key": false
     },
     {
-     "text": "And",
-     "start": 49.266,
-     "end": 49.426,
-     "key": false
-    },
-    {
-     "text": "nothing",
-     "start": 49.826,
-     "end": 49.906,
+     "text": "Nothing",
+     "start": 40.127,
+     "end": 40.567,
      "key": true
     },
     {
      "text": "is",
-     "start": 50.066,
-     "end": 50.146,
+     "start": 40.641,
+     "end": 40.714,
      "key": false
     },
     {
      "text": "comparable",
-     "start": 50.226,
-     "end": 50.706,
+     "start": 40.788,
+     "end": 41.301,
      "key": false
     },
     {
      "text": "to",
-     "start": 50.786,
-     "end": 50.826,
+     "start": 41.375,
+     "end": 41.448,
      "key": false
     },
     {
      "text": "Him.",
-     "start": 50.866,
-     "end": 51.493,
+     "start": 41.522,
+     "end": 41.742,
      "key": false
     }
    ],
-   "from": 47.926,
-   "to": 51.273
+   "from": 38.781000000000006,
+   "to": 41.675000000000004
   },
   {
    "id": "s11",
@@ -743,147 +683,347 @@
    "words": [
     {
      "text": "Ibn",
-     "start": 51.573,
-     "end": 51.733,
+     "start": 41.975,
+     "end": 42.122,
      "key": false
     },
     {
      "text": "Kathir",
-     "start": 51.813,
-     "end": 52.213,
+     "start": 42.268,
+     "end": 42.562,
      "key": false
     },
     {
      "text": "asks:",
-     "start": 52.613,
-     "end": 52.933,
+     "start": 42.635,
+     "end": 43.222,
      "key": false
     },
     {
      "text": "He",
-     "start": 53.013,
-     "end": 53.093,
+     "start": 43.369,
+     "end": 43.516,
      "key": false
     },
     {
      "text": "created",
-     "start": 53.493,
-     "end": 53.653,
+     "start": 43.736,
+     "end": 43.956,
      "key": false
     },
     {
      "text": "everything,",
-     "start": 54.133,
-     "end": 54.453,
+     "start": 44.03,
+     "end": 44.764,
      "key": true
     },
     {
      "text": "so",
-     "start": 54.693,
-     "end": 54.853,
+     "start": 44.874,
+     "end": 44.984,
      "key": false
     },
     {
      "text": "how",
-     "start": 54.933,
-     "end": 55.013,
+     "start": 45.204,
+     "end": 45.351,
      "key": false
     },
     {
      "text": "can",
-     "start": 55.253,
-     "end": 55.333,
+     "start": 45.461,
+     "end": 45.571,
      "key": false
     },
     {
      "text": "any",
-     "start": 55.493,
-     "end": 55.573,
+     "start": 45.644,
+     "end": 45.791,
      "key": false
     },
     {
      "text": "creature",
-     "start": 55.973,
-     "end": 56.013,
+     "start": 45.865,
+     "end": 46.232,
      "key": false
     },
     {
      "text": "be",
-     "start": 56.053,
-     "end": 56.133,
+     "start": 46.305,
+     "end": 46.378,
      "key": false
     },
     {
      "text": "His",
-     "start": 56.293,
-     "end": 56.493,
+     "start": 46.452,
+     "end": 46.525,
      "key": false
     },
     {
      "text": "equal?",
-     "start": 56.693,
-     "end": 57.353,
+     "start": 46.599,
+     "end": 47.071,
      "key": true
     }
    ],
-   "from": 51.273,
-   "to": 57.173
+   "from": 41.675000000000004,
+   "to": 47.005
   },
   {
    "id": "s12",
    "religious": true,
    "words": [
     {
+     "text": "So",
+     "start": 47.305,
+     "end": 47.525,
+     "key": false
+    },
+    {
+     "text": "what",
+     "start": 47.745,
+     "end": 47.819,
+     "key": false
+    },
+    {
+     "text": "did",
+     "start": 47.892,
+     "end": 47.966,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 48.039,
+     "end": 48.112,
+     "key": false
+    },
+    {
+     "text": "Prophet,",
+     "start": 48.186,
+     "end": 48.626,
+     "key": false
+    },
+    {
+     "text": "peace",
+     "start": 48.736,
+     "end": 48.846,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 48.92,
+     "end": 48.993,
+     "key": false
+    },
+    {
+     "text": "upon",
+     "start": 49.14,
+     "end": 49.287,
+     "key": false
+    },
+    {
+     "text": "him,",
+     "start": 49.36,
+     "end": 49.507,
+     "key": false
+    },
+    {
+     "text": "answer?",
+     "start": 49.58,
+     "end": 50.107,
+     "key": true
+    },
+    {
+     "text": "By",
+     "start": 50.279,
+     "end": 50.426,
+     "key": false
+    },
+    {
+     "text": "Him",
+     "start": 50.573,
+     "end": 50.867,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 50.94,
+     "end": 51.013,
+     "key": false
+    },
+    {
+     "text": "Whose",
+     "start": 51.087,
+     "end": 51.307,
+     "key": false
+    },
+    {
+     "text": "Hand",
+     "start": 51.38,
+     "end": 51.674,
+     "key": false
+    },
+    {
+     "text": "my",
+     "start": 51.747,
+     "end": 51.894,
+     "key": false
+    },
+    {
+     "text": "life",
+     "start": 51.967,
+     "end": 52.188,
+     "key": false
+    },
+    {
+     "text": "is:",
+     "start": 52.261,
+     "end": 52.853,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 52.926,
+     "end": 53.073,
+     "key": false
+    },
+    {
+     "text": "Surah",
+     "start": 53.146,
+     "end": 53.513,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 53.587,
+     "end": 53.733,
+     "key": false
+    },
+    {
+     "text": "equal",
+     "start": 53.807,
+     "end": 54.027,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 54.1,
+     "end": 54.247,
+     "key": false
+    },
+    {
+     "text": "one-third",
+     "start": 54.321,
+     "end": 54.981,
+     "key": true
+    },
+    {
+     "text": "of",
+     "start": 55.018,
+     "end": 55.055,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 55.128,
+     "end": 55.201,
+     "key": false
+    },
+    {
+     "text": "Qur'an.",
+     "start": 55.275,
+     "end": 56.082,
+     "key": false
+    }
+   ],
+   "from": 47.005,
+   "to": 55.856
+  },
+  {
+   "id": "s13",
+   "religious": true,
+   "words": [
+    {
      "text": "Four",
-     "start": 57.473,
-     "end": 57.553,
+     "start": 56.156,
+     "end": 56.302,
      "key": false
     },
     {
      "text": "verses.",
-     "start": 57.793,
-     "end": 58.513,
+     "start": 56.449,
+     "end": 57.183,
      "key": false
     },
     {
      "text": "One",
-     "start": 58.673,
-     "end": 58.753,
+     "start": 57.256,
+     "end": 57.403,
      "key": false
     },
     {
      "text": "answer.",
-     "start": 59.153,
-     "end": 59.793,
+     "start": 57.477,
+     "end": 58.211,
      "key": false
     },
     {
      "text": "Nothing",
-     "start": 60.193,
-     "end": 60.273,
+     "start": 58.357,
+     "end": 58.724,
      "key": true
     },
     {
      "text": "is",
-     "start": 60.433,
-     "end": 60.513,
+     "start": 58.871,
+     "end": 58.944,
      "key": false
     },
     {
      "text": "like",
-     "start": 60.673,
-     "end": 60.713,
+     "start": 59.018,
+     "end": 59.165,
      "key": false
     },
     {
      "text": "Him.",
-     "start": 60.753,
-     "end": 61.233,
+     "start": 59.238,
+     "end": 59.731,
+     "key": true
+    },
+    {
+     "text": "Now,",
+     "start": 59.841,
+     "end": 60.244,
+     "key": false
+    },
+    {
+     "text": "hear",
+     "start": 60.318,
+     "end": 60.465,
+     "key": false
+    },
+    {
+     "text": "how",
+     "start": 60.538,
+     "end": 60.611,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 60.685,
+     "end": 60.758,
+     "key": false
+    },
+    {
+     "text": "began.",
+     "start": 60.832,
+     "end": 61.492,
      "key": true
     }
    ],
-   "from": 57.173,
-   "to": 62.698163
+   "from": 55.856,
+   "to": 61.959388
   }
  ],
  "verses": [
@@ -928,332 +1068,392 @@
    "at": 0.02
   },
   {
+   "file": "pop",
+   "at": 0.37
+  },
+  {
+   "file": "pop",
+   "at": 0.425
+  },
+  {
+   "file": "tick",
+   "at": 0.533
+  },
+  {
+   "file": "tick",
+   "at": 1.333
+  },
+  {
+   "file": "tick",
+   "at": 2.133
+  },
+  {
+   "file": "tick",
+   "at": 2.933
+  },
+  {
+   "file": "pop",
+   "at": 7.694
+  },
+  {
+   "file": "whoosh",
+   "at": 7.985
+  },
+  {
+   "file": "swish",
+   "at": 8.185
+  },
+  {
+   "file": "pop",
+   "at": 9.125
+  },
+  {
+   "file": "chime",
+   "at": 9.292
+  },
+  {
+   "file": "whoosh",
+   "at": 11.619
+  },
+  {
+   "file": "swish",
+   "at": 11.819
+  },
+  {
+   "file": "tick",
+   "at": 11.852
+  },
+  {
+   "file": "tick",
+   "at": 11.927
+  },
+  {
+   "file": "tick",
+   "at": 12.002
+  },
+  {
+   "file": "tick",
+   "at": 12.077
+  },
+  {
+   "file": "tick",
+   "at": 12.152
+  },
+  {
+   "file": "tick",
+   "at": 12.227
+  },
+  {
+   "file": "chime",
+   "at": 12.269
+  },
+  {
+   "file": "pop",
+   "at": 13.587
+  },
+  {
+   "file": "pop",
+   "at": 13.687
+  },
+  {
+   "file": "pop",
+   "at": 13.787
+  },
+  {
+   "file": "pop",
+   "at": 13.887
+  },
+  {
+   "file": "whoosh",
+   "at": 14.327
+  },
+  {
+   "file": "tick",
+   "at": 14.577
+  },
+  {
+   "file": "swish",
+   "at": 15.669
+  },
+  {
+   "file": "chime",
+   "at": 16.069
+  },
+  {
+   "file": "pop",
+   "at": 17.894
+  },
+  {
+   "file": "swish",
+   "at": 18.119
+  },
+  {
+   "file": "pop",
+   "at": 20.322
+  },
+  {
+   "file": "pop",
+   "at": 21.13
+  },
+  {
+   "file": "pop",
+   "at": 22.231
+  },
+  {
+   "file": "pop",
+   "at": 23.258
+  },
+  {
+   "file": "whoosh",
+   "at": 23.572
+  },
+  {
+   "file": "tick",
+   "at": 23.822
+  },
+  {
+   "file": "swish",
+   "at": 24.886
+  },
+  {
+   "file": "chime",
+   "at": 25.286
+  },
+  {
+   "file": "pop",
+   "at": 25.833
+  },
+  {
+   "file": "swish",
+   "at": 26.417
+  },
+  {
+   "file": "pop",
+   "at": 27.28
+  },
+  {
+   "file": "pop",
+   "at": 27.413
+  },
+  {
+   "file": "pop",
+   "at": 27.547
+  },
+  {
+   "file": "pop",
+   "at": 27.68
+  },
+  {
+   "file": "chime",
+   "at": 28.182
+  },
+  {
+   "file": "swish",
+   "at": 30.257
+  },
+  {
+   "file": "tick",
+   "at": 30.257
+  },
+  {
+   "file": "tick",
+   "at": 30.417
+  },
+  {
+   "file": "tick",
+   "at": 30.577
+  },
+  {
+   "file": "tick",
+   "at": 30.737
+  },
+  {
+   "file": "tick",
+   "at": 30.897
+  },
+  {
+   "file": "pop",
+   "at": 30.971
+  },
+  {
+   "file": "pop",
+   "at": 32.145
+  },
+  {
+   "file": "sparkle",
+   "at": 32.345
+  },
+  {
+   "file": "whoosh",
+   "at": 32.432
+  },
+  {
+   "file": "tick",
+   "at": 32.682
+  },
+  {
+   "file": "swish",
+   "at": 33.758
+  },
+  {
+   "file": "tick",
+   "at": 33.825
+  },
+  {
+   "file": "tick",
+   "at": 33.945
+  },
+  {
+   "file": "tick",
+   "at": 34.065
+  },
+  {
+   "file": "chime",
+   "at": 34.158
+  },
+  {
+   "file": "tick",
+   "at": 34.185
+  },
+  {
+   "file": "thud",
+   "at": 34.472
+  },
+  {
+   "file": "sparkle",
+   "at": 34.539
+  },
+  {
+   "file": "thud",
+   "at": 35.587
+  },
+  {
+   "file": "sparkle",
+   "at": 35.787
+  },
+  {
+   "file": "swish",
+   "at": 35.892
+  },
+  {
+   "file": "pop",
+   "at": 36.462
+  },
+  {
+   "file": "pop",
+   "at": 37.343
+  },
+  {
+   "file": "pop",
+   "at": 38.223
+  },
+  {
+   "file": "whoosh",
+   "at": 38.681
+  },
+  {
+   "file": "tick",
+   "at": 38.931
+  },
+  {
+   "file": "swish",
+   "at": 40.06
+  },
+  {
+   "file": "chime",
+   "at": 40.46
+  },
+  {
+   "file": "swish",
+   "at": 41.625
+  },
+  {
+   "file": "swish",
+   "at": 43.603
+  },
+  {
+   "file": "tick",
+   "at": 43.736
+  },
+  {
+   "file": "tick",
+   "at": 43.903
+  },
+  {
+   "file": "tick",
+   "at": 44.069
+  },
+  {
+   "file": "pop",
+   "at": 46.599
+  },
+  {
+   "file": "thud",
+   "at": 46.866
+  },
+  {
+   "file": "whoosh",
+   "at": 46.905
+  },
+  {
+   "file": "pop",
+   "at": 49.58
+  },
+  {
+   "file": "swish",
+   "at": 50.179
+  },
+  {
+   "file": "chime",
+   "at": 50.329
+  },
+  {
    "file": "riser",
-   "at": 5.011
+   "at": 53.121
   },
   {
    "file": "thud",
-   "at": 6.311
+   "at": 54.321
   },
   {
    "file": "sparkle",
-   "at": 6.611
+   "at": 54.621
   },
   {
    "file": "whoosh",
-   "at": 8.031
+   "at": 55.756
   },
   {
    "file": "pop",
-   "at": 9.351
+   "at": 56.156
   },
   {
    "file": "pop",
-   "at": 9.484
-  },
-  {
-   "file": "pop",
-   "at": 9.618
-  },
-  {
-   "file": "pop",
-   "at": 9.751
-  },
-  {
-   "file": "pop",
-   "at": 10.951
-  },
-  {
-   "file": "whoosh",
-   "at": 13.69
-  },
-  {
-   "file": "swish",
-   "at": 13.89
-  },
-  {
-   "file": "pop",
-   "at": 14.75
-  },
-  {
-   "file": "tick",
-   "at": 16.17
-  },
-  {
-   "file": "tick",
-   "at": 16.253
-  },
-  {
-   "file": "tick",
-   "at": 16.336
-  },
-  {
-   "file": "tick",
-   "at": 16.419
-  },
-  {
-   "file": "tick",
-   "at": 16.502
-  },
-  {
-   "file": "tick",
-   "at": 16.585
-  },
-  {
-   "file": "tick",
-   "at": 16.668
-  },
-  {
-   "file": "tick",
-   "at": 16.751
-  },
-  {
-   "file": "chime",
-   "at": 16.87
-  },
-  {
-   "file": "whoosh",
-   "at": 17.69
-  },
-  {
-   "file": "tick",
-   "at": 17.94
-  },
-  {
-   "file": "swish",
-   "at": 19.381
-  },
-  {
-   "file": "chime",
-   "at": 19.931
-  },
-  {
-   "file": "pop",
-   "at": 21.781
-  },
-  {
-   "file": "pop",
-   "at": 25.324
-  },
-  {
-   "file": "pop",
-   "at": 26.697
-  },
-  {
-   "file": "pop",
-   "at": 27.737
-  },
-  {
-   "file": "pop",
-   "at": 28.377
-  },
-  {
-   "file": "pop",
-   "at": 29.737
-  },
-  {
-   "file": "whoosh",
-   "at": 30.222
-  },
-  {
-   "file": "tick",
-   "at": 30.472
-  },
-  {
-   "file": "swish",
-   "at": 31.571
-  },
-  {
-   "file": "chime",
-   "at": 32.121
-  },
-  {
-   "file": "pop",
-   "at": 32.531
-  },
-  {
-   "file": "pop",
-   "at": 34.992
-  },
-  {
-   "file": "pop",
-   "at": 35.159
-  },
-  {
-   "file": "pop",
-   "at": 35.325
-  },
-  {
-   "file": "pop",
-   "at": 35.492
-  },
-  {
-   "file": "chime",
-   "at": 36.112
-  },
-  {
-   "file": "swish",
-   "at": 38.792
-  },
-  {
-   "file": "tick",
-   "at": 38.792
-  },
-  {
-   "file": "tick",
-   "at": 38.952
-  },
-  {
-   "file": "tick",
-   "at": 39.112
-  },
-  {
-   "file": "tick",
-   "at": 39.272
-  },
-  {
-   "file": "pop",
-   "at": 39.392
-  },
-  {
-   "file": "tick",
-   "at": 39.432
-  },
-  {
-   "file": "pop",
-   "at": 40.672
-  },
-  {
-   "file": "sparkle",
-   "at": 40.872
-  },
-  {
-   "file": "whoosh",
-   "at": 41.075
-  },
-  {
-   "file": "tick",
-   "at": 41.325
-  },
-  {
-   "file": "swish",
-   "at": 42.435
-  },
-  {
-   "file": "tick",
-   "at": 42.435
-  },
-  {
-   "file": "tick",
-   "at": 42.555
-  },
-  {
-   "file": "tick",
-   "at": 42.675
-  },
-  {
-   "file": "tick",
-   "at": 42.795
-  },
-  {
-   "file": "chime",
-   "at": 42.985
-  },
-  {
-   "file": "thud",
-   "at": 43.128
-  },
-  {
-   "file": "sparkle",
-   "at": 43.195
-  },
-  {
-   "file": "thud",
-   "at": 44.435
-  },
-  {
-   "file": "sparkle",
-   "at": 44.635
-  },
-  {
-   "file": "pop",
-   "at": 45.475
-  },
-  {
-   "file": "pop",
-   "at": 46.435
-  },
-  {
-   "file": "pop",
-   "at": 47.075
-  },
-  {
-   "file": "whoosh",
-   "at": 47.826
-  },
-  {
-   "file": "tick",
-   "at": 48.076
-  },
-  {
-   "file": "swish",
-   "at": 49.266
-  },
-  {
-   "file": "chime",
-   "at": 49.816
-  },
-  {
-   "file": "swish",
-   "at": 53.36
-  },
-  {
-   "file": "tick",
-   "at": 53.493
-  },
-  {
-   "file": "tick",
-   "at": 53.66
-  },
-  {
-   "file": "tick",
-   "at": 53.826
-  },
-  {
-   "file": "pop",
-   "at": 54.133
-  },
-  {
-   "file": "pop",
-   "at": 56.693
-  },
-  {
-   "file": "thud",
-   "at": 56.96
-  },
-  {
-   "file": "whoosh",
-   "at": 57.073
-  },
-  {
-   "file": "pop",
-   "at": 57.473
-  },
-  {
-   "file": "pop",
-   "at": 58.673
+   "at": 57.256
   },
   {
    "file": "riser",
-   "at": 58.893
+   "at": 57.357
   },
   {
    "file": "boom",
-   "at": 60.193
+   "at": 58.357
   },
   {
    "file": "pop",
-   "at": 60.753
+   "at": 59.238
+  },
+  {
+   "file": "swish",
+   "at": 59.841
+  },
+  {
+   "file": "chime",
+   "at": 60.041
+  },
+  {
+   "file": "pop",
+   "at": 60.832
   }
  ]
 }
