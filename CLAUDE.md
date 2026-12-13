@@ -52,3 +52,13 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Kein Tick-/Rassel-SFX (Feedback v4). Karten (Vers/Hadith/Tafsir) haben einen deckenden Hintergrund; der Hintergrund funkelt nicht (kein kosmisches Flackern durch die Karten).
 - SFX-Sperrliste: chime, sparkle, thud, tick (klingen wie Rasseln). Neue SFX vor Einsatz mit Spektrum pruefen (nicht fast nur > 4 kHz).
 - Nie `filter: blur(0px)` stehen lassen: Filter nur setzen, solange der Wert > 0 ist (sonst Render-Aussetzer/Flackern). check-video muss "Flacker-Test: 0 Ausreisser" melden.
+
+## Neues Video: Ablauf (Format A)
+1. `node --use-env-proxy scripts/new-topic.mjs <slug> <sure-nr> [--hadith sammlung:nr]` legt `content/<slug>/research.mjs` an (Verse bereits eingetragen, Tafsir/Hadith-Texte in `content/<slug>/quellen/`, Hook-Typ nach Rotation vorgeschlagen).
+2. Recherche ausfuellen (alle TODO ersetzen): Tafsir-Zitate woertlich, Ikhtilaf-Befund, Hadith-Grad. Skript in Rollen (hook, title, je Vers verse+explain, hadith, close), 142-160 gesprochene Woerter, Loop-Bruecke am Ende. Beispiel: `content/al-ikhlas-a/research.mjs`.
+3. `node --use-env-proxy scripts/make-video.mjs <slug>`: Tor (Recherche + Skriptlaenge) -> Sprechtext schreiben und anhalten (Exit 3).
+4. Stimme ueber den ElevenLabs-Connector erzeugen (Text aus `content/<slug>/voice-script.txt`, ein Take, Valerius/eleven_v4), Audio + Wortzeiten mit `scripts/import-voice.mjs <slug> <audio> <words.json>` ablegen.
+5. `make-video.mjs <slug> --from anpassen`: Pausen kuerzen, Tempo automatisch (Ziel 62 s), Zeitplan, Mix, Render (ca. 10 Min.), Mux, Pruefung (Technik, Layout, Loop-Naht, Flackern), Hook-Typ in die Historie.
+6. Von Hand: Aussprache und Klang anhoeren, Video ansehen, Karim abnehmen lassen.
+- Zahlen des Formats stehen in `config/config.json` (wordBudget, voiceTempo, duration). Das Video al-Ikhlas v4 ist das aeltere Sonderformat (`src/Video.tsx`, `scripts/build-timeline.mjs`); neue Themen nutzen `src/VideoGeneric.tsx` und `scripts/build-timeline-a.mjs`.
+- Format A hat keine Themen-Sondergrafiken (wie Hub/Kette/Orbit bei al-Ikhlas). Wenn ein Thema eine eigene Erklaergrafik braucht, ist das eine Erweiterung von `VideoGeneric.tsx`.

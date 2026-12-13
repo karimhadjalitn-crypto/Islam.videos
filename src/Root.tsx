@@ -13,6 +13,8 @@ import testdata from "./testdata.json";
 import config from "../config/config.json";
 import { Video } from "./Video";
 import ikhlas from "../content/ikhlas/timeline.json";
+import fixtureA from "../content/al-ikhlas-a/timeline.json";
+import { VideoGeneric, TimelineA } from "./VideoGeneric";
 
 void fontsReady;
 const accent = accents.gold;
@@ -63,6 +65,17 @@ const FixBad: React.FC = () => (
 export const Root: React.FC = () => (
   <>
     <Composition id="Video-ikhlas" width={W} height={H} fps={FPS} durationInFrames={ikhlas.durationInFrames} component={() => <Video tl={ikhlas as never} />} />
+    {/* Format A: beliebiges Thema; Zeitplan kommt per --props (scripts/make-video.mjs), Standard ist das Testbeispiel */}
+    <Composition
+      id="Video-topic"
+      width={W}
+      height={H}
+      fps={FPS}
+      durationInFrames={fixtureA.durationInFrames}
+      defaultProps={{ tl: fixtureA as unknown as TimelineA }}
+      calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineA }).tl.durationInFrames })}
+      component={({ tl }: { tl: TimelineA }) => <VideoGeneric tl={tl} />}
+    />
     <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
     <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />
     {Object.entries(stills).map(([id, node]) => (

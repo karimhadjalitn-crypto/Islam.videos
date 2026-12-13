@@ -1,5 +1,5 @@
 // Technische Pruefung (kein inhaltliches/aesthetisches Urteil).
-//   node scripts/check-video.mjs --video out/x.mp4 [--composition Id --scenes scenes.json] [--no-pixels]
+//   node scripts/check-video.mjs --video out/x.mp4 [--composition Id --scenes scenes.json [--props props.json]] [--no-pixels]
 import { readFileSync, mkdtempSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -42,7 +42,7 @@ export function flickerFrames(video) {
   return bad;
 }
 
-export async function checkVideo({ video, composition, scenes, pixels = true }) {
+export async function checkVideo({ video, composition, scenes, pixels = true, inputProps = {} }) {
   const report = { media: checkMedia(video), pixels: [], layout: [], glyphs: [] };
   if (pixels) {
     const dir = mkdtempSync(join(tmpdir(), "px-"));
@@ -54,7 +54,7 @@ export async function checkVideo({ video, composition, scenes, pixels = true }) 
   }
   if (composition && scenes) {
     const sc = JSON.parse(readFileSync(scenes, "utf8"));
-    const samples = await sampleLayout({ compositionId: composition, frames: sceneFrames(sc.scenes, sc.fps) });
+    const samples = await sampleLayout({ compositionId: composition, frames: sceneFrames(sc.scenes, sc.fps), inputProps });
     report.layout = analyzeLayout(samples, sc.scenes, sc.fps);
     report.glyphs = glyphIssues(samples);
   }
@@ -67,7 +67,7 @@ export async function checkVideo({ video, composition, scenes, pixels = true }) 
 }
 
 if (process.argv[1]?.endsWith("check-video.mjs")) {
-  const r = await checkVideo({ video: arg("video"), composition: arg("composition"), scenes: arg("scenes"), pixels: !flag("no-pixels") });
+  const r = await checkVideo({ video: arg("video"), composition: arg("composition"), scenes: arg("scenes"), pixels: !flag("no-pixels"), inputProps: arg("props") ? JSON.parse(readFileSync(arg("props"), "utf8")) : {} });
   console.log(`Dauer: ${r.media.seconds} s | ${r.media.width}x${r.media.height} | Lautheit: ${r.media.loudness ? `${r.media.loudness.lufs} LUFS, True Peak ${r.media.loudness.truePeak} dBTP` : "–"}`);
   for (const n of r.media.notes) console.log("Hinweis:", n);
   console.log(`Loop-Naht: Bilddifferenz ${r.loop.diff} (max ${LOOP_MAX_DIFF}), Ton Anfang ${r.loop.head} dB / Ende ${r.loop.tail} dB`);

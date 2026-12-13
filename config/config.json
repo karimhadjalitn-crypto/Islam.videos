@@ -20,5 +20,15 @@
     "modelId": "eleven_v4"
   },
   "defaultAccent": "#C9A24B",
-  "tailSeconds": 0.25
+  "tailSeconds": 0.25,
+  "wordBudget": {
+    "min": 142,
+    "max": 160,
+    "_note": "Gesprochene Woerter im Skript (nach Aussprache-Ersetzung). Passt zu 61-63 s: ca. 0,43 s/Wort nach Pausenkuerzung, Tempo 1.0-1.12."
+  },
+  "voiceTempo": {
+    "min": 1.0,
+    "max": 1.12
+  },
+  "voiceMaxPause": 0.3
 }

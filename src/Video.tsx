@@ -14,7 +14,7 @@ import { Hub, ChainBreak, Orbit } from "./components/Explain";
 
 void fontsReady;
 
-type Sentence = { id: string; from: number; to: number; words: Word[] };
+export type Sentence = { id: string; from: number; to: number; words: Word[] };
 export type Timeline = {
   durationInFrames: number;
   handle: string;
@@ -25,32 +25,32 @@ export type Timeline = {
   hadith: { arabic: string; source: string };
 };
 
-const fr = (sec: number) => Math.round(sec * FPS);
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.16, 1, 0.3, 1);
+export const fr = (sec: number) => Math.round(sec * FPS);
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const ease = Easing.bezier(0.16, 1, 0.3, 1);
 
 // Position relativ zum Inhaltsbereich (8 px Luft zum linken Rand wegen kursiver Ueberhaenge).
-const Box: React.FC<{ top: number; children: React.ReactNode; center?: boolean }> = ({ top, children, center }) => (
+export const Box: React.FC<{ top: number; children: React.ReactNode; center?: boolean }> = ({ top, children, center }) => (
   <div style={{ position: "absolute", left: CONTENT.x + 8, top: CONTENT.y + top, width: CONTENT.w - 16, display: center ? "flex" : "block", justifyContent: "center" }}>{children}</div>
 );
 
 // Zeitspanne [from,to] in Sekunden; Kinder sehen Frames ab Spannenbeginn.
-const Span: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => (
+export const Span: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => (
   <Sequence from={fr(from)} durationInFrames={Math.max(1, fr(to) - fr(from))}>{children}</Sequence>
 );
-const Scene: React.FC<{ from: number; to: number; enter?: boolean; exit?: boolean; children: React.ReactNode }> = ({ from, to, enter, exit, children }) => (
+export const Scene: React.FC<{ from: number; to: number; enter?: boolean; exit?: boolean; children: React.ReactNode }> = ({ from, to, enter, exit, children }) => (
   <Span from={from} to={to}><SceneIn dur={fr(to) - fr(from)} enter={enter} exit={exit}>{children}</SceneIn></Span>
 );
-const rel = (words: Word[], from: number): Word[] => words.map((w) => ({ ...w, start: w.start - from, end: w.end - from }));
-const pick = (s: Sentence, text: string, nth = 0) => {
+export const rel = (words: Word[], from: number): Word[] => words.map((w) => ({ ...w, start: w.start - from, end: w.end - from }));
+export const pick = (s: Sentence, text: string, nth = 0) => {
   const w = s.words.filter((x) => x.text === text)[nth];
   if (!w) throw new Error(`Wort "${text}" fehlt in ${s.id}`);
   return w;
 };
-const idx = (s: Sentence, text: string) => s.words.findIndex((x) => x.text === text);
+export const idx = (s: Sentence, text: string) => s.words.findIndex((x) => x.text === text);
 
 // Vers in hervorgehobener Karte: Arabisch wischt schnell herein (danach kein Beschnitt mehr), Uebersetzung dick, Wort fuer Wort.
-const VerseBlock: React.FC<{ verse: Verse; at: number; accent: string }> = ({ verse, at, accent }) => {
+export const VerseBlock: React.FC<{ verse: Verse; at: number; accent: string }> = ({ verse, at, accent }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [at, at + 10], [0, 1], { ...clamp, easing: ease });
   // Anfuehrungszeichen der Uebersetzung laufen ueber mehrere Verse; einzeln gezeigt wirken sie wie Fehler: weglassen (Hinweis im Pruefbericht).
@@ -77,28 +77,28 @@ const VerseBlock: React.FC<{ verse: Verse; at: number; accent: string }> = ({ ve
 
 // Arabischer Surennname oben im Hook. Steht im ersten und im letzten Bild identisch: Naht des Loops.
 const HOOK_TITLE_TOP = 100;
-const HookTitle: React.FC<{ name: string; accent: string; opacity?: number }> = ({ name, accent, opacity = 1 }) => (
+export const HookTitle: React.FC<{ name: string; accent: string; opacity?: number }> = ({ name, accent, opacity = 1 }) => (
   <Box top={HOOK_TITLE_TOP} center>
     <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 140, lineHeight: 1.4, color: accent, textAlign: "center", opacity }}>{name}</div>
   </Box>
 );
-const HOOK_LINE_TOP = 395;
-const HOOK_LINE_SIZE = 86;
+export const HOOK_LINE_TOP = 395;
+export const HOOK_LINE_SIZE = 86;
 
 // Vers liest sich gross in der Mitte; sobald die Erklaerung kommt, ruecken die Karte nach oben und der Vers wird unscharf.
-const Mover: React.FC<{ swap: number; dy?: number; children: React.ReactNode }> = ({ swap, dy = 330, children }) => {
+export const Mover: React.FC<{ swap: number; dy?: number; children: React.ReactNode }> = ({ swap, dy = 330, children }) => {
   const f = useCurrentFrame();
   const k = interpolate(f, [swap - 2, swap + 10], [1, 0], { ...clamp, easing: ease });
   return <div style={{ translate: `0px ${k * dy}px`, scale: 1 + 0.06 * k }}>{children}</div>;
 };
 
 // Ausblenden ab Frame `at` (lokal), fuer den Uebergang in die Loop-Naht.
-const FadeOut: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
+export const FadeOut: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
   const f = useCurrentFrame();
   const k = interpolate(f, [at, at + 8], [0, 1], clamp);
   return <div style={{ position: "absolute", inset: 0, opacity: 1 - k, filter: k > 0.01 ? `blur(${k * 10}px)` : "none" }}>{children}</div>;
 };
-const FadeIn: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
+export const FadeIn: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
   const f = useCurrentFrame();
   return <div style={{ position: "absolute", inset: 0, opacity: interpolate(f, [at, at + 8], [0, 1], clamp) }}>{children}</div>;
 };
