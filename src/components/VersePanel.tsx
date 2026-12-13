@@ -41,7 +41,7 @@ export const VersePanel: React.FC<{ verses: Verse[]; activeFrames: number[]; acc
               <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 66, lineHeight: 1.6, color: colors.text, textAlign: "right" }}>
                 {v.arabic}
               </div>
-              <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 500, fontStyle: "italic", fontSize: 42, lineHeight: 1.2, color: colors.text, marginTop: 6 }}>
+              <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 500, fontStyle: "italic", fontSize: 42, lineHeight: 1.2, color: colors.text, marginTop: 32 }}>
                 {v.english}
               </div>
             </div>

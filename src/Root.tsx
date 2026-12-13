@@ -11,6 +11,8 @@ import { Diagram } from "./components/Diagram";
 import { EndCard } from "./components/EndCard";
 import testdata from "./testdata.json";
 import config from "../config/config.json";
+import { Video } from "./Video";
+import ikhlas from "../content/ikhlas/timeline.json";
 
 void fontsReady;
 const accent = accents.gold;
@@ -60,6 +62,7 @@ const FixBad: React.FC = () => (
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="Video-ikhlas" width={W} height={H} fps={FPS} durationInFrames={ikhlas.durationInFrames} component={() => <Video tl={ikhlas as never} />} />
     <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
     <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />
     {Object.entries(stills).map(([id, node]) => (

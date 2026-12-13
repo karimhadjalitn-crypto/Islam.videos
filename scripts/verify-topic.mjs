@@ -7,6 +7,7 @@ import { writeReport } from "../src/verify/report.mjs";
 
 const { research } = await import(pathToFileURL(resolve(process.argv[2])).href);
 const result = await verify(research);
+result.notes = research.notes;
 console.log("Pruefbericht:", writeReport(result));
 console.log(result.stop ? "VERIFIKATIONS-TOR: HARTER STOPP" : "VERIFIKATIONS-TOR: BESTANDEN");
 for (const p of result.scriptProblems) console.log(" -", p);

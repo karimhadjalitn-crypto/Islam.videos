@@ -66,6 +66,16 @@ export const research = {
     { id: "h1", sentence: "The Prophet, peace be upon him, said of this surah: By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an.", kind: "hadith", hadith: { collection: "bukhari", number: 5013, quote: "this Surah is equal to one-third of the Qur'an" } },
     { id: "p1", sentence: "Nothing is like Him.", kind: "quran-quote", verse: { surah: 112, ayah: 4, quote: "Nor is there to Him any equivalent" } },
   ],
+  // Ehrliche Hinweise fuer den Pruefbericht (nicht maschinell belegbar).
+  notes: [
+    "Die englische Ibn-Kathir-Ausgabe auf Quran.com ist die gekuerzte Fassung (Abridged), nicht der volle Tafsir. Die Zitate sind woertlich aus dieser Ausgabe.",
+    "Die Ibn-Kathir-Zitate stehen in der Quelle unter 112:1 (zusammengefasster Text der ganzen Sure); im Video wird der jeweils erklaerte Vers genannt.",
+    "Die Aussprache der IPA-Begriffe (Allah, Surah, Ikhlas, As-Samad, Ibn Kathir, Ibn Abbas, Qur'an) konnte ich nicht hoeren. Bitte die Sprachspur anhoeren.",
+    "Der arabische Text (Uthmani) kommt von Quran.com; ein Abgleich mit Tanzil wurde nicht gemacht.",
+    "Hadith-Text und -Nummer stammen aus dem Datensatz fawazahmed0/hadith-api; sunnah.com war aus der Umgebung nicht erreichbar. Sahih gilt hier wegen Sahih al-Bukhari (Sammlungs-Ebene).",
+    "Der Ikhtilaf-Negativbefund zu 112:1 beruht auf meiner Lektuere von at-Tabari und Ibn Kathir und sind nicht maschinell nachpruefbar.",
+    "Im Video wird kein Grund der Offenbarung genannt, weil dieser strittig ist.",
+  ],
   // Skript: genau diese Saetze werden gesprochen und eingeblendet. religious/claims: Belegpflicht fuer das Tor.
   script: [
     { id: "s1", text: "If someone asked you to describe Allah, in just four verses, what would you say?", religious: false, claims: [], keys: ["describe", "four"] },

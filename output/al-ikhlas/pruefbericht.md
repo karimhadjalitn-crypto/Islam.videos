@@ -27,3 +27,10 @@ Nichts.
 ## Markiert, bitte selbst prüfen
 
 - l1 („Ibn Kathir explains: the One, the Singular, with no peer, no assistant, no rival, no equal.“): Ikhtilaf-Befund "keiner" beruht auf Lektuere von: Tafsir at-Tabari 112:1; Tafsir Ibn Kathir (Abridged) 112:1 (Negativbefund, nicht maschinell pruefbar)
+- Hinweis: Die englische Ibn-Kathir-Ausgabe auf Quran.com ist die gekuerzte Fassung (Abridged), nicht der volle Tafsir. Die Zitate sind woertlich aus dieser Ausgabe.
+- Hinweis: Die Ibn-Kathir-Zitate stehen in der Quelle unter 112:1 (zusammengefasster Text der ganzen Sure); im Video wird der jeweils erklaerte Vers genannt.
+- Hinweis: Die Aussprache der IPA-Begriffe (Allah, Surah, Ikhlas, As-Samad, Ibn Kathir, Ibn Abbas, Qur'an) konnte ich nicht hoeren. Bitte die Sprachspur anhoeren.
+- Hinweis: Der arabische Text (Uthmani) kommt von Quran.com; ein Abgleich mit Tanzil wurde nicht gemacht.
+- Hinweis: Hadith-Text und -Nummer stammen aus dem Datensatz fawazahmed0/hadith-api; sunnah.com war aus der Umgebung nicht erreichbar. Sahih gilt hier wegen Sahih al-Bukhari (Sammlungs-Ebene).
+- Hinweis: Der Ikhtilaf-Negativbefund zu 112:1 beruht auf meiner Lektuere von at-Tabari und Ibn Kathir und sind nicht maschinell nachpruefbar.
+- Hinweis: Im Video wird kein Grund der Offenbarung genannt, weil dieser strittig ist.

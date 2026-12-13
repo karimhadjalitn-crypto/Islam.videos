@@ -35,6 +35,7 @@ export function renderReport(result) {
   const flagged = result.results.filter((r) => r.status === "markiert" || (r.marks.length && r.status !== "GESTOPPT"));
   L.push("", "## Markiert, bitte selbst prüfen", "");
   L.push(...(flagged.length ? flagged.flatMap((r) => [...r.marks, ...r.problems].map((m) => `- ${r.id} („${r.sentence}“): ${m}`)) : ["Nichts."]));
+  for (const n of result.notes ?? []) L.push(`- Hinweis: ${n}`);
   L.push("");
   return L.join("\n");
 }
