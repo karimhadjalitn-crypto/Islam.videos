@@ -1,5 +1,5 @@
 import { execFileSync, spawnSync } from "node:child_process";
-import { checkWindow } from "../audio/duration.mjs";
+import { checkWindow, formatOf } from "../audio/duration.mjs";
 
 const LOUD_MIN = -18; // LUFS: darunter "zu leise" (Plattform-Ziel ca. -14)
 const LOUD_MAX = -10; // darueber "zu laut"
@@ -13,7 +13,7 @@ export function loudness(file) {
   return i && p ? { lufs: parseFloat(i[1]), truePeak: parseFloat(p[1]) } : null;
 }
 
-export function checkMedia(file) {
+export function checkMedia(file, format) {
   const j = JSON.parse(execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", file], { encoding: "utf8" }));
   const issues = [];
   const notes = [];
@@ -21,7 +21,7 @@ export function checkMedia(file) {
   const a = j.streams.find((s) => s.codec_type === "audio");
   const seconds = parseFloat(j.format.duration);
 
-  const win = checkWindow(seconds);
+  const win = checkWindow(seconds, formatOf(format).duration);
   if (win.state === "ZU KURZ" || win.state === "ZU LANG") issues.push(`Dauer ${win.seconds} s ist ${win.state} (hartes Fenster ${win.hard[0]}–${win.hard[1]} s)`);
   else if (win.state !== "im Ziel") notes.push(`Dauer ${win.seconds} s liegt im harten Fenster, aber ausserhalb des Ziels ${win.target[0]}–${win.target[1]} s`);
 

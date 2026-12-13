@@ -15,6 +15,8 @@ import { Video } from "./Video";
 import ikhlas from "../content/ikhlas/timeline.json";
 import fixtureA from "../content/al-ikhlas-a/timeline.json";
 import { VideoGeneric, TimelineA } from "./VideoGeneric";
+import { VideoB, TimelineB } from "./VideoB";
+import fixtureB from "../content/al-asr/timeline.json";
 
 void fontsReady;
 const accent = accents.gold;
@@ -75,6 +77,17 @@ export const Root: React.FC = () => (
       defaultProps={{ tl: fixtureA as unknown as TimelineA }}
       calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineA }).tl.durationInFrames })}
       component={({ tl }: { tl: TimelineA }) => <VideoGeneric tl={tl} />}
+    />
+    {/* Format B: Kurzformat; Zeitplan per --props, Standard ist das Testbeispiel (al-Asr) */}
+    <Composition
+      id="Video-topic-b"
+      width={W}
+      height={H}
+      fps={FPS}
+      durationInFrames={fixtureB.durationInFrames}
+      defaultProps={{ tl: fixtureB as unknown as TimelineB }}
+      calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineB }).tl.durationInFrames })}
+      component={({ tl }: { tl: TimelineB }) => <VideoB tl={tl} />}
     />
     <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
     <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />

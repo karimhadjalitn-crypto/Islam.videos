@@ -1,0 +1,53 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "from": 0.1,
+   "to": 5.43,
+   "religious": true
+  },
+  {
+   "id": "s2",
+   "from": 5.63,
+   "to": 8.84,
+   "religious": true
+  },
+  {
+   "id": "s3",
+   "from": 9.04,
+   "to": 12.18,
+   "religious": true
+  },
+  {
+   "id": "s4",
+   "from": 12.38,
+   "to": 18.05,
+   "religious": true
+  },
+  {
+   "id": "s5",
+   "from": 18.25,
+   "to": 21.94,
+   "religious": true
+  },
+  {
+   "id": "s6",
+   "from": 22.14,
+   "to": 27.69,
+   "religious": true
+  },
+  {
+   "id": "s7",
+   "from": 27.89,
+   "to": 34.33,
+   "religious": true
+  },
+  {
+   "id": "s8",
+   "from": 34.53,
+   "to": 38.94,
+   "religious": true
+  }
+ ]
+}

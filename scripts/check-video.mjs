@@ -1,5 +1,5 @@
 // Technische Pruefung (kein inhaltliches/aesthetisches Urteil).
-//   node scripts/check-video.mjs --video out/x.mp4 [--composition Id --scenes scenes.json [--props props.json]] [--no-pixels]
+//   node scripts/check-video.mjs --video out/x.mp4 [--composition Id --scenes scenes.json [--props props.json]] [--format A|B] [--no-pixels]
 import { readFileSync, mkdtempSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -42,8 +42,8 @@ export function flickerFrames(video) {
   return bad;
 }
 
-export async function checkVideo({ video, composition, scenes, pixels = true, inputProps = {} }) {
-  const report = { media: checkMedia(video), pixels: [], layout: [], glyphs: [] };
+export async function checkVideo({ video, composition, scenes, pixels = true, inputProps = {}, format }) {
+  const report = { media: checkMedia(video, format), pixels: [], layout: [], glyphs: [] };
   if (pixels) {
     const dir = mkdtempSync(join(tmpdir(), "px-"));
     for (let t = 1; t < report.media.seconds - 0.5; t += 2) {
@@ -67,7 +67,7 @@ export async function checkVideo({ video, composition, scenes, pixels = true, in
 }
 
 if (process.argv[1]?.endsWith("check-video.mjs")) {
-  const r = await checkVideo({ video: arg("video"), composition: arg("composition"), scenes: arg("scenes"), pixels: !flag("no-pixels"), inputProps: arg("props") ? JSON.parse(readFileSync(arg("props"), "utf8")) : {} });
+  const r = await checkVideo({ video: arg("video"), composition: arg("composition"), scenes: arg("scenes"), pixels: !flag("no-pixels"), format: arg("format"), inputProps: arg("props") ? JSON.parse(readFileSync(arg("props"), "utf8")) : {} });
   console.log(`Dauer: ${r.media.seconds} s | ${r.media.width}x${r.media.height} | Lautheit: ${r.media.loudness ? `${r.media.loudness.lufs} LUFS, True Peak ${r.media.loudness.truePeak} dBTP` : "–"}`);
   for (const n of r.media.notes) console.log("Hinweis:", n);
   console.log(`Loop-Naht: Bilddifferenz ${r.loop.diff} (max ${LOOP_MAX_DIFF}), Ton Anfang ${r.loop.head} dB / Ende ${r.loop.tail} dB`);

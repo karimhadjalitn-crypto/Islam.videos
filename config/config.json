@@ -30,5 +30,33 @@
     "min": 1.0,
     "max": 1.12
   },
-  "voiceMaxPause": 0.3
+  "voiceMaxPause": 0.3,
+  "formats": {
+    "A": {
+      "label": "lang (ca. 62 s, alle Verse mit Erklaerung)",
+      "duration": {
+        "targetMin": 61,
+        "targetMax": 63,
+        "hardMin": 60.5,
+        "hardMax": 65
+      },
+      "wordBudget": {
+        "min": 142,
+        "max": 160
+      }
+    },
+    "B": {
+      "label": "kurz (30-50 s, eine Kernfrage, Hook zuerst)",
+      "duration": {
+        "targetMin": 38,
+        "targetMax": 46,
+        "hardMin": 30,
+        "hardMax": 50
+      },
+      "wordBudget": {
+        "min": 80,
+        "max": 112
+      }
+    }
+  }
 }

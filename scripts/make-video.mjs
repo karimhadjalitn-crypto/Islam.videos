@@ -24,7 +24,9 @@ const content = join(root, "content", slug);
 const researchFile = join(content, "research.mjs");
 if (!existsSync(researchFile)) { console.error(`content/${slug}/research.mjs fehlt (node scripts/new-topic.mjs ${slug} <sure>)`); process.exit(2); }
 const { research } = await import(pathToFileURL(researchFile).href);
-if (!research.format) { console.error("Diese Recherche hat kein Format A (research.format). Aeltere Videos (al-ikhlas v4) werden nicht ueber make-video gebaut."); process.exit(2); }
+if (!research.format) { console.error("Diese Recherche hat kein Format (research.format). Aeltere Videos (al-ikhlas v4) werden nicht ueber make-video gebaut."); process.exit(2); }
+const B = research.format.type === "B"; // Format B: Kurzformat 30-50 s, sonst Format A (ca. 62 s)
+const COMP = B ? "Video-topic-b" : "Video-topic";
 
 const voiceRaw = join(root, "assets", "voice", `${slug}-raw.mp3`);
 const voiceRawWords = join(root, "assets", "voice", `${slug}-raw.words.json`);
@@ -60,17 +62,17 @@ const stages = {
     console.log("Sprachspur vorhanden.");
   },
   anpassen: () => node("fit-voice.mjs", [slug]),
-  zeitplan: () => node("build-timeline-a.mjs", [researchFile, voiceWords, voice, timeline]),
+  zeitplan: () => node(B ? "build-timeline-b.mjs" : "build-timeline-a.mjs", [researchFile, voiceWords, voice, timeline]),
   mix: () => node("mix-audio.mjs", [timeline, voice, mix]),
   render: () => {
     writeFileSync(props, JSON.stringify({ tl: JSON.parse(readFileSync(timeline, "utf8")) }));
-    run("npx", ["remotion", "render", "src/index.ts", "Video-topic", silent, `--props=${props}`, "--muted", "--browser-executable=/opt/pw-browsers/chromium", "--chrome-mode=chrome-for-testing", "--log=error"], "remotion render Video-topic (dauert ca. 10 Minuten)");
+    run("npx", ["remotion", "render", "src/index.ts", COMP, silent, `--props=${props}`, "--muted", "--browser-executable=/opt/pw-browsers/chromium", "--chrome-mode=chrome-for-testing", "--log=error"], `remotion render ${COMP} (dauert 5-10 Minuten)`);
   },
   mux: () => {
     const total = JSON.parse(readFileSync(timeline, "utf8")).totalSeconds;
     run("ffmpeg", ["-y", "-v", "error", "-i", silent, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "apad", "-t", String(total), final], "ffmpeg mux");
   },
-  pruefen: () => run("node", ["scripts/check-video.mjs", "--video", final, "--composition", "Video-topic", "--scenes", join(content, "scenes.json"), "--props", props], "check-video (Technik, Layout, Loop-Naht, Flackern)"),
+  pruefen: () => run("node", ["scripts/check-video.mjs", "--video", final, "--composition", COMP, "--scenes", join(content, "scenes.json"), "--props", props, "--format", B ? "B" : "A"], "check-video (Technik, Layout, Loop-Naht, Flackern)"),
   abschluss: () => {
     const hf = join(root, "config", "hook-history.json");
     const h = JSON.parse(readFileSync(hf, "utf8"));

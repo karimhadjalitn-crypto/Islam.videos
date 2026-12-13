@@ -139,7 +139,7 @@ export async function verify(research) {
     if (prev && prev.hookType === research.hookType) scriptProblems.push(`Hook-Typ "${research.hookType}" wie beim vorherigen Video (${prev.slug} ${prev.version}); bitte wechseln`);
   }
   // Loop (Feedback v3): letzter Satz endet mit der Bruecke, die in den ersten Satz fuehrt.
-  if (research.loop && !(research.script ?? []).at(-1)?.text.trim().endsWith(research.loop.bridge)) scriptProblems.push(`Loop: letzter Satz endet nicht mit der Bruecke "${research.loop.bridge}"`);
+  if (research.loop?.bridge && !(research.script ?? []).at(-1)?.text.trim().endsWith(research.loop.bridge)) scriptProblems.push(`Loop: letzter Satz endet nicht mit der Bruecke "${research.loop.bridge}"`);
   // Belege, die kein Satz nutzt, sind kein Fehler; Saetze ohne Beleg sind einer.
 
   const stop = scriptProblems.length > 0 || results.some((r) => r.status === "GESTOPPT");

@@ -62,3 +62,8 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 6. Von Hand: Aussprache und Klang anhoeren, Video ansehen, Karim abnehmen lassen.
 - Zahlen des Formats stehen in `config/config.json` (wordBudget, voiceTempo, duration). Das Video al-Ikhlas v4 ist das aeltere Sonderformat (`src/Video.tsx`, `scripts/build-timeline.mjs`); neue Themen nutzen `src/VideoGeneric.tsx` und `scripts/build-timeline-a.mjs`.
 - Format A hat keine Themen-Sondergrafiken (wie Hub/Kette/Orbit bei al-Ikhlas). Wenn ein Thema eine eigene Erklaergrafik braucht, ist das eine Erweiterung von `VideoGeneric.tsx`.
+
+## Format B (Kurzformat, 30-50 s)
+- Recherche mit `format.type: "B"`, `loop: { mode: "echo" }`; Skript-Rollen: hook (1+), reveal (genau 1), dann scholar/verses/insight/list nach Bedarf, close. `marks` (word + verse) leuchten Verse im Dokument auf, `focus` leuchtet einen Vers waehrend einer Erklaerung, `format.list` (at + label) baut die nummerierte Liste. Vorlage: `content/al-asr/research.mjs`.
+- Wortbudget und Zeitfenster stehen in `config.formats.B` (80-112 Woerter, Ziel 38-46 s, hart 30-50 s). `make-video` waehlt Builder (`build-timeline-b.mjs`), Komposition (`Video-topic-b`, `src/VideoB.tsx`, `src/components/Cinema.tsx`) und Laengenfenster nach `research.format.type`.
+- Bild: Hook-Zeile ab Frame 0 komplett lesbar, kein blur(0px), keine Karten. Arabische Textboxen sind in der Layoutpruefung hoeher als das sichtbare Glyph (ca. 2,4 x Schriftgroesse): Abstand dafuer einplanen.

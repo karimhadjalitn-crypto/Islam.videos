@@ -14,6 +14,11 @@
    "slug": "al-ikhlas",
    "version": "v4",
    "hookType": "most-people-dont-know"
+  },
+  {
+   "slug": "al-asr",
+   "version": "v1",
+   "hookType": "open-question"
   }
  ]
 }

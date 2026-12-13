@@ -10,8 +10,10 @@ export const audioSeconds = (file) =>
   parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" }));
 
 // Laenge gegen das Zielfenster (Video = Voiceover + Auslauf, siehe tailSeconds).
-export function checkWindow(seconds) {
-  const d = config.duration;
+export const formatOf = (type = "A") => config.formats?.[type] ?? { duration: config.duration, wordBudget: config.wordBudget };
+
+export function checkWindow(seconds, duration = config.duration) {
+  const d = duration;
   const state = seconds < d.hardMin ? "ZU KURZ" : seconds > d.hardMax ? "ZU LANG" : seconds < d.targetMin || seconds > d.targetMax ? "innerhalb hart, ausserhalb Ziel" : "im Ziel";
   return { seconds: +seconds.toFixed(2), state, target: [d.targetMin, d.targetMax], hard: [d.hardMin, d.hardMax] };
 }

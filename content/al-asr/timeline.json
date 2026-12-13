@@ -1,0 +1,835 @@
+{
+ "slug": "al-asr",
+ "fps": 30,
+ "lead": 0.15,
+ "tail": 0.6,
+ "voiceSeconds": 38.791837,
+ "totalSeconds": 39.542,
+ "durationInFrames": 1187,
+ "handle": "@HANDLE",
+ "accent": "#C9A24B",
+ "sentences": [
+  {
+   "id": "s1",
+   "role": "hook",
+   "religious": true,
+   "words": [
+    {
+     "text": "Allah",
+     "start": 0,
+     "end": 0.63,
+     "key": false
+    },
+    {
+     "text": "swears",
+     "start": 0.79,
+     "end": 1.27,
+     "key": true
+    },
+    {
+     "text": "by",
+     "start": 1.35,
+     "end": 1.43,
+     "key": false
+    },
+    {
+     "text": "something.",
+     "start": 1.51,
+     "end": 2.07,
+     "key": false
+    },
+    {
+     "text": "Then",
+     "start": 2.368,
+     "end": 2.528,
+     "key": false
+    },
+    {
+     "text": "He",
+     "start": 2.608,
+     "end": 2.688,
+     "key": false
+    },
+    {
+     "text": "says:",
+     "start": 2.768,
+     "end": 3.168,
+     "key": false
+    },
+    {
+     "text": "every",
+     "start": 3.568,
+     "end": 3.888,
+     "key": false
+    },
+    {
+     "text": "human",
+     "start": 4.048,
+     "end": 4.448,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 4.608,
+     "end": 4.688,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 4.768,
+     "end": 4.848,
+     "key": false
+    },
+    {
+     "text": "loss.",
+     "start": 4.928,
+     "end": 5.488,
+     "key": true
+    }
+   ],
+   "from": 0,
+   "to": 5.53
+  },
+  {
+   "id": "s2",
+   "role": "hook",
+   "religious": true,
+   "words": [
+    {
+     "text": "Everyone.",
+     "start": 5.83,
+     "end": 6.616,
+     "key": true
+    },
+    {
+     "text": "Unless",
+     "start": 6.776,
+     "end": 7.176,
+     "key": false
+    },
+    {
+     "text": "four",
+     "start": 7.336,
+     "end": 7.576,
+     "key": true
+    },
+    {
+     "text": "things",
+     "start": 7.656,
+     "end": 7.976,
+     "key": false
+    },
+    {
+     "text": "are",
+     "start": 8.056,
+     "end": 8.136,
+     "key": false
+    },
+    {
+     "text": "true",
+     "start": 8.296,
+     "end": 8.456,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 8.536,
+     "end": 8.616,
+     "key": false
+    },
+    {
+     "text": "you.",
+     "start": 8.696,
+     "end": 8.936,
+     "key": false
+    }
+   ],
+   "from": 5.53,
+   "to": 8.936
+  },
+  {
+   "id": "s3",
+   "role": "reveal",
+   "religious": true,
+   "words": [
+    {
+     "text": "Chapter",
+     "start": 9.236,
+     "end": 9.556,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 9.716,
+     "end": 9.876,
+     "key": false
+    },
+    {
+     "text": "hundred",
+     "start": 9.956,
+     "end": 10.196,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 10.316,
+     "end": 10.436,
+     "key": false
+    },
+    {
+     "text": "three.",
+     "start": 10.556,
+     "end": 11.094,
+     "key": true
+    },
+    {
+     "text": "Three",
+     "start": 11.214,
+     "end": 11.334,
+     "key": false
+    },
+    {
+     "text": "short",
+     "start": 11.494,
+     "end": 11.734,
+     "key": false
+    },
+    {
+     "text": "lines.",
+     "start": 11.814,
+     "end": 12.485,
+     "key": false
+    }
+   ],
+   "from": 8.936,
+   "to": 12.283
+  },
+  {
+   "id": "s4",
+   "role": "scholar",
+   "religious": true,
+   "words": [
+    {
+     "text": "Imam",
+     "start": 12.583,
+     "end": 12.903,
+     "key": false
+    },
+    {
+     "text": "ash-Shafi'i",
+     "start": 12.943,
+     "end": 13.543,
+     "key": false
+    },
+    {
+     "text": "said:",
+     "start": 13.703,
+     "end": 14.063,
+     "key": false
+    },
+    {
+     "text": "if",
+     "start": 14.263,
+     "end": 14.343,
+     "key": false
+    },
+    {
+     "text": "people",
+     "start": 14.423,
+     "end": 14.743,
+     "key": false
+    },
+    {
+     "text": "were",
+     "start": 14.823,
+     "end": 14.903,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 14.983,
+     "end": 15.143,
+     "key": false
+    },
+    {
+     "text": "ponder",
+     "start": 15.343,
+     "end": 15.543,
+     "key": false
+    },
+    {
+     "text": "on",
+     "start": 15.623,
+     "end": 15.703,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 15.823,
+     "end": 15.943,
+     "key": false
+    },
+    {
+     "text": "Surah,",
+     "start": 15.983,
+     "end": 16.583,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 16.663,
+     "end": 16.743,
+     "key": false
+    },
+    {
+     "text": "would",
+     "start": 16.823,
+     "end": 16.903,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 16.943,
+     "end": 16.983,
+     "key": false
+    },
+    {
+     "text": "sufficient",
+     "start": 17.063,
+     "end": 17.623,
+     "key": true
+    },
+    {
+     "text": "for",
+     "start": 17.703,
+     "end": 17.783,
+     "key": false
+    },
+    {
+     "text": "them.",
+     "start": 17.863,
+     "end": 18.26,
+     "key": false
+    }
+   ],
+   "from": 12.283,
+   "to": 18.148
+  },
+  {
+   "id": "s5",
+   "role": "verses",
+   "religious": true,
+   "words": [
+    {
+     "text": "By",
+     "start": 18.448,
+     "end": 18.608,
+     "key": false
+    },
+    {
+     "text": "time.",
+     "start": 18.688,
+     "end": 19.325,
+     "key": true
+    },
+    {
+     "text": "Indeed,",
+     "start": 19.478,
+     "end": 20.278,
+     "key": false
+    },
+    {
+     "text": "mankind",
+     "start": 20.358,
+     "end": 21.078,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 21.158,
+     "end": 21.238,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 21.318,
+     "end": 21.398,
+     "key": false
+    },
+    {
+     "text": "loss.",
+     "start": 21.478,
+     "end": 22.038,
+     "key": true
+    }
+   ],
+   "from": 18.148,
+   "to": 22.035999999999998
+  },
+  {
+   "id": "s6",
+   "role": "insight",
+   "religious": true,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.336,
+     "end": 22.416,
+     "key": false
+    },
+    {
+     "text": "popular",
+     "start": 22.496,
+     "end": 22.896,
+     "key": true
+    },
+    {
+     "text": "view:",
+     "start": 22.976,
+     "end": 23.533,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 23.613,
+     "end": 23.693,
+     "key": false
+    },
+    {
+     "text": "time",
+     "start": 23.853,
+     "end": 24.013,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 24.093,
+     "end": 24.173,
+     "key": false
+    },
+    {
+     "text": "which",
+     "start": 24.253,
+     "end": 24.493,
+     "key": false
+    },
+    {
+     "text": "every",
+     "start": 24.573,
+     "end": 24.813,
+     "key": false
+    },
+    {
+     "text": "move",
+     "start": 24.893,
+     "end": 25.133,
+     "key": true
+    },
+    {
+     "text": "you",
+     "start": 25.213,
+     "end": 25.293,
+     "key": false
+    },
+    {
+     "text": "make,",
+     "start": 25.453,
+     "end": 25.853,
+     "key": false
+    },
+    {
+     "text": "good",
+     "start": 25.933,
+     "end": 26.173,
+     "key": false
+    },
+    {
+     "text": "or",
+     "start": 26.253,
+     "end": 26.413,
+     "key": false
+    },
+    {
+     "text": "evil,",
+     "start": 26.573,
+     "end": 27.053,
+     "key": false
+    },
+    {
+     "text": "happens.",
+     "start": 27.133,
+     "end": 27.893,
+     "key": false
+    }
+   ],
+   "from": 22.035999999999998,
+   "focus": 1,
+   "to": 27.793
+  },
+  {
+   "id": "s7",
+   "role": "list",
+   "religious": true,
+   "words": [
+    {
+     "text": "Except",
+     "start": 28.093,
+     "end": 28.573,
+     "key": false
+    },
+    {
+     "text": "those",
+     "start": 28.653,
+     "end": 28.973,
+     "key": false
+    },
+    {
+     "text": "who",
+     "start": 29.053,
+     "end": 29.133,
+     "key": false
+    },
+    {
+     "text": "believe.",
+     "start": 29.213,
+     "end": 30.093,
+     "key": true
+    },
+    {
+     "text": "Who",
+     "start": 30.133,
+     "end": 30.173,
+     "key": false
+    },
+    {
+     "text": "do",
+     "start": 30.253,
+     "end": 30.413,
+     "key": false
+    },
+    {
+     "text": "good.",
+     "start": 30.493,
+     "end": 31.213,
+     "key": true
+    },
+    {
+     "text": "Who",
+     "start": 31.253,
+     "end": 31.293,
+     "key": false
+    },
+    {
+     "text": "call",
+     "start": 31.453,
+     "end": 31.693,
+     "key": false
+    },
+    {
+     "text": "each",
+     "start": 31.773,
+     "end": 31.853,
+     "key": false
+    },
+    {
+     "text": "other",
+     "start": 31.933,
+     "end": 32.093,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 32.173,
+     "end": 32.253,
+     "key": false
+    },
+    {
+     "text": "truth.",
+     "start": 32.413,
+     "end": 33.133,
+     "key": true
+    },
+    {
+     "text": "And",
+     "start": 33.253,
+     "end": 33.373,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 33.453,
+     "end": 33.533,
+     "key": false
+    },
+    {
+     "text": "patience.",
+     "start": 33.613,
+     "end": 34.533,
+     "key": true
+    }
+   ],
+   "from": 27.793,
+   "to": 34.433
+  },
+  {
+   "id": "s8",
+   "role": "close",
+   "religious": true,
+   "words": [
+    {
+     "text": "Four",
+     "start": 34.733,
+     "end": 34.893,
+     "key": false
+    },
+    {
+     "text": "things.",
+     "start": 35.053,
+     "end": 35.693,
+     "key": false
+    },
+    {
+     "text": "That's",
+     "start": 35.853,
+     "end": 36.093,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 36.133,
+     "end": 36.173,
+     "key": false
+    },
+    {
+     "text": "exception.",
+     "start": 36.253,
+     "end": 37.15,
+     "key": true
+    },
+    {
+     "text": "So",
+     "start": 37.27,
+     "end": 37.39,
+     "key": false
+    },
+    {
+     "text": "which",
+     "start": 37.63,
+     "end": 37.79,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 37.87,
+     "end": 37.95,
+     "key": false
+    },
+    {
+     "text": "are",
+     "start": 38.03,
+     "end": 38.11,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 38.15,
+     "end": 38.19,
+     "key": false
+    },
+    {
+     "text": "missing?",
+     "start": 38.27,
+     "end": 38.99,
+     "key": true
+    }
+   ],
+   "from": 34.433,
+   "to": 39.541837
+  }
+ ],
+ "verses": [
+  {
+   "n": 1,
+   "arabic": "وَٱلْعَصْرِ",
+   "english": "By time,",
+   "ref": "103:1"
+  },
+  {
+   "n": 2,
+   "arabic": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+   "english": "Indeed, mankind is in loss,",
+   "ref": "103:2"
+  },
+  {
+   "n": 3,
+   "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+   "english": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+   "ref": "103:3"
+  }
+ ],
+ "chapter": {
+  "id": 103,
+  "name": "Al-'Asr",
+  "nameArabic": "العصر",
+  "verses": 3
+ },
+ "steps": [
+  {
+   "at": 18.398,
+   "verse": 1
+  },
+  {
+   "at": 19.428,
+   "verse": 2
+  },
+  {
+   "at": 22.136,
+   "verse": 1
+  },
+  {
+   "at": 28.043,
+   "verse": 3
+  }
+ ],
+ "list": [
+  {
+   "label": "BELIEVE",
+   "at": 29.183
+  },
+  {
+   "label": "DO GOOD",
+   "at": 30.463
+  },
+  {
+   "label": "TRUTH",
+   "at": 32.383
+  },
+  {
+   "label": "PATIENCE",
+   "at": 33.583
+  }
+ ],
+ "format": {
+  "type": "B",
+  "surah": 103,
+  "scholar": {
+   "name": "IMAM ASH-SHAFI'I",
+   "source": "Tafsir Ibn Kathir (Abridged) · 103:1"
+  },
+  "sources": {
+   "insight": "Tafsir Ibn Kathir (Abridged) · 103:1",
+   "list": "Quran · 103:3 · Saheeh International"
+  },
+  "cta": "COMMENT YOUR NUMBER · 1–4"
+ },
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0
+  },
+  {
+   "file": "pop",
+   "at": 0.79
+  },
+  {
+   "file": "pop",
+   "at": 4.928
+  },
+  {
+   "file": "swish",
+   "at": 5.58
+  },
+  {
+   "file": "boom",
+   "at": 5.81
+  },
+  {
+   "file": "riser",
+   "at": 7.506
+  },
+  {
+   "file": "boom",
+   "at": 9.236
+  },
+  {
+   "file": "pop",
+   "at": 10.556
+  },
+  {
+   "file": "swish",
+   "at": 12.333
+  },
+  {
+   "file": "pop",
+   "at": 17.063
+  },
+  {
+   "file": "swish",
+   "at": 18.398
+  },
+  {
+   "file": "pop",
+   "at": 18.688
+  },
+  {
+   "file": "swish",
+   "at": 19.428
+  },
+  {
+   "file": "pop",
+   "at": 21.478
+  },
+  {
+   "file": "swish",
+   "at": 22.136
+  },
+  {
+   "file": "pop",
+   "at": 22.496
+  },
+  {
+   "file": "pop",
+   "at": 24.893
+  },
+  {
+   "file": "swish",
+   "at": 28.043
+  },
+  {
+   "file": "pop",
+   "at": 29.183
+  },
+  {
+   "file": "pop",
+   "at": 30.463
+  },
+  {
+   "file": "pop",
+   "at": 32.383
+  },
+  {
+   "file": "pop",
+   "at": 33.583
+  },
+  {
+   "file": "whoosh",
+   "at": 34.333
+  },
+  {
+   "file": "pop",
+   "at": 36.253
+  },
+  {
+   "file": "riser",
+   "at": 37.812
+  },
+  {
+   "file": "pop",
+   "at": 38.27
+  }
+ ]
+}

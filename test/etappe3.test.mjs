@@ -110,8 +110,11 @@ test("Loop: letzter Satz muss mit der Bruecke enden", async () => {
 });
 
 test("Hook-Rotation: gleicher Typ wie das vorherige Video stoppt", async () => {
-  const r = await verify({ slug: "neu", version: "x", hookType: "most-people-dont-know", topic: "t", claims: [], script: [] });
+  const { history } = JSON.parse((await import("node:fs")).readFileSync(new URL("../config/hook-history.json", import.meta.url), "utf8"));
+  const lastType = history.at(-1).hookType;
+  const otherType = lastType === "direct-question" ? "most-people-dont-know" : "direct-question";
+  const r = await verify({ slug: "neu", version: "x", hookType: lastType, topic: "t", claims: [], script: [] });
   assert.equal(r.stop, true);
-  const ok = await verify({ slug: "neu", version: "x", hookType: "direct-question", topic: "t", claims: [], script: [] });
+  const ok = await verify({ slug: "neu", version: "x", hookType: otherType, topic: "t", claims: [], script: [] });
   assert.equal(ok.stop, false);
 });
