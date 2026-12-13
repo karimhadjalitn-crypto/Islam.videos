@@ -5,7 +5,7 @@ import { LayoutReporter } from "./LayoutReporter";
 
 // Fester Rahmen: dunkler Grund, ein weicher Akzent-Schimmer nur im Inhaltsbereich (nicht in den Sicherheitszonen).
 export const Frame: React.FC<{ accent: string; children?: React.ReactNode }> = ({ accent, children }) => (
-  <AbsoluteFill style={{ backgroundColor: colors.bg }}>
+  <AbsoluteFill style={{ backgroundColor: colors.bg, fontVariantNumeric: "lining-nums" }}>
     <div
       style={{
         position: "absolute",

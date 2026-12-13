@@ -33,23 +33,31 @@ export const WordReveal: React.FC<{
           key={i}
           style={{
             display: "inline-block",
+            transformOrigin: align === "center" ? "center bottom" : "left bottom",
             marginRight: "0.28em",
             color: w.key ? accent : colors.text,
             fontStyle: w.key && font === "serif" ? "italic" : "normal",
-            opacity: interpolate(frame, [w.start * fps, w.start * fps + 0.2 * fps], [0, 1], {
+            // Schnell lesbar: nach 3 Frames voll sichtbar, Unschaerfe nur kurz und schwach (Feedback 2026-12-13).
+            opacity: interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 3], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
-              easing: Easing.bezier(0.16, 1, 0.3, 1),
             }),
-            filter: `blur(${interpolate(frame, [w.start * fps, w.start * fps + 0.25 * fps], [14, 0], {
+            filter: `blur(${interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 4], [5, 0], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             })}px)`,
-            translate: interpolate(frame, [w.start * fps, w.start * fps + 0.25 * fps], ["0px 14px", "0px 0px"], {
+            translate: interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 6], ["0px 12px", "0px 0px"], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
               easing: Easing.bezier(0.16, 1, 0.3, 1),
             }),
+            scale: w.key
+              ? interpolate(frame, [(w.start - 0.05) * fps, (w.start - 0.05) * fps + 8], [1.06, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                  easing: Easing.bezier(0.16, 1, 0.3, 1),
+                })
+              : 1,
           }}
         >
           {w.text}

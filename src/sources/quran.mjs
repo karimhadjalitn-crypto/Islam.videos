@@ -55,7 +55,7 @@ export async function getTafsir(surah, ayah) {
 export async function getChapter(surah) {
   const c = await chapterInfo(surah);
   if (!c) throw new Error(`Sure ${surah} existiert nicht`);
-  return { id: c.id, name: c.name_simple, verses: c.verses_count };
+  return { id: c.id, name: c.name_simple, nameArabic: c.name_arabic, verses: c.verses_count };
 }
 
 // Beliebiger Tafsir der Quelle (Quran.com-Ressourcen-ID), z. B. 15 = at-Tabari (Arabisch), 169 = Ibn Kathir (Abridged).
