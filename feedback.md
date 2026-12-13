@@ -41,3 +41,7 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 3. **Hook muss halten:** Die erste Sekunde ist der staerkste Moment des Videos. Text ist ab Frame 0 sichtbar, keine leere Einleitung. Ueberraschende, belegte Aussage zuerst.
 4. **Soundeffekte muessen hoerbar sein:** SFX werden auf feste Spitzenpegel normiert (nicht relativ zu leisen Rohdateien) und nach dem Mix gemessen.
 5. **Wort-Einblendung schnell lesbar:** Woerter sind nach hoechstens ca. 0,1 s scharf und lesbar (kurze, schwache Unschaerfe).
+
+## al-ikhlas (v4, Rueckmeldung: "Sehr gut gemacht", nur 2 Aenderungen)
+28. **Kein Rassel-Sound:** Der Tick-/Rassel-Effekt (u. a. beim Einblenden der Verse, beim Zaehler) ist schlecht. Tick-SFX werden nicht mehr verwendet.
+29. **Kein kosmisches Flackern in den Vers-Kaesten:** Hintergrund-Sterne funkelten durch die durchscheinenden Karten. Karten sind jetzt deckend, Sterne funkeln nicht mehr (ruhiger Hintergrund).

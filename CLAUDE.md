@@ -49,3 +49,4 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Keine Deko ohne Aussage (kein Ripple/pochende Kreise).
 - Auch einzelne arabische Begriffe (As-Samad, Ikhlas usw.) werden nicht gesprochen, nur englisch umschrieben; Arabisch steht nur im Bild. Jeder Vers muss im Bild komplett sichtbar sein (einzeln in Vollbreite pruefen).
 - Vers-Anzeige (Uebersetzung): Anfuehrungszeichen der Saheeh-International-Fassung weglassen, ein Komma am Versende als Punkt zeigen (wirkt sonst wie ein Tippfehler); Wortlaut sonst unveraendert, Hinweis im Pruefbericht. Lange Verse (> 26 Zeichen) mit kleinerer arabischer Schrift, damit nichts aus der Karte ragt.
+- Kein Tick-/Rassel-SFX (Feedback v4). Karten (Vers/Hadith/Tafsir) haben einen deckenden Hintergrund; der Hintergrund funkelt nicht (kein kosmisches Flackern durch die Karten).

@@ -72,7 +72,7 @@ export const Card: React.FC<{ at: number; accent: string; label?: string; childr
       style={{
         opacity: interpolate(f, [at, at + 4], [0, 1], clamp),
         scale: interpolate(f, [at, at + 9], [0.93, 1], { ...clamp, easing: ease }),
-        border: `3px solid ${accent}`, borderRadius: 30, padding: pad, background: `${accent}14`,
+        border: `3px solid ${accent}`, borderRadius: 30, padding: pad, background: `linear-gradient(${accent}14, ${accent}14), ${colors.bg}`,
         boxShadow: `0 0 46px ${accent}40, inset 0 0 30px ${accent}18`, display: "flex", flexDirection: "column", alignItems: "center", gap, maxWidth: maxW, marginLeft: maxW ? "auto" : undefined, marginRight: maxW ? "auto" : undefined,
       }}
     >

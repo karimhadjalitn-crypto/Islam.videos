@@ -29,7 +29,7 @@ export const Backdrop: React.FC<{ accent: string; focus?: [number, number][] }> 
         const k = 1 + Math.floor(hash(i + 9) * 3); // ganze Umlaeufe pro Video
         const x = CONTENT.x + hash(i) * CONTENT.w;
         const y = CONTENT.y + ((((hash(i + 50) - (frame / N) * k) * CONTENT.h) % CONTENT.h) + CONTENT.h) % CONTENT.h;
-        const tw = 0.5 + 0.5 * Math.sin(ph * (2 + Math.floor(hash(i + 3) * 6)) + i);
+        const tw = 0.5; // kein Funkeln: ruhiger Hintergrund (Feedback v4)
         return <circle key={i} cx={x} cy={y} r={1.5 + hash(i + 20) * 2.5} fill={accent} opacity={0.05 + 0.13 * tw} />;
       })}
       <g transform={`translate(${CONTENT.x + CONTENT.w / 2} ${CONTENT.y + CONTENT.h / 2}) rotate(${(frame / N) * 45}) scale(${1.05 + 0.03 * Math.sin(ph)})`}>

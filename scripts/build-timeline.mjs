@@ -69,26 +69,22 @@ function cues() {
   add("boom", 0); add("swish", W("s1", "But") - 0.05);
   add("pop", W("s1", "worth.") - 3 * F); add("chime", W("s1", "worth.") + 0.15);
   // Titel: Zaehler 1 -> 112, vier Nummern
-  for (let k = 0; k < 7; k++) add("tick", W("s2", "Chapter") + k * 0.075);
   add("chime", W("s2", "Chapter") + 0.6);
   for (let i = 0; i < 4; i++) add("pop", W("s2", "Four") + i * 3 * F);
   // Vers-Szenen: Fortschritt, Karte mit Arabisch
   for (const sid of ["s3", "s5", "s7", "s9"]) {
     const vAt = id(sid).words[2].start - 2 * F;
-    add("tick", id(sid).from + 0.15); add("swish", vAt); add("chime", vAt + 0.35);
+    add("swish", vAt); add("chime", vAt + 0.35);
   }
   // Fokuswechsel zur Erklaerung: Karte rueckt hoch, Vers wird unscharf
   for (const sid of ["s4", "s6", "s8", "s10"]) add("swish", id(sid).from - 0.05);
   for (const t of ["peer,", "assistant,", "rival,", "equal."]) add("pop", W("s4", t) - 2 * F);
   for (let i = 0; i < 4; i++) add("pop", W("s6", "several") + i * 4 * F);
   add("chime", W("s6", "Ibn"));
-  for (let k = 0; k < 5; k++) add("tick", W("s6", "creation") - 0.2 + k * 0.16);
   add("pop", W("s6", "depends")); add("pop", W("s6", "needs.")); add("sparkle", W("s6", "needs.") + 0.2);
-  for (let k = 0; k < 4; k++) add("tick", W("s7", "He") + k * 0.12);
   add("thud", W("s7", "begets,") + 4 * F); add("sparkle", W("s7", "begets,") + 0.2);
   add("thud", W("s7", "born.")); add("sparkle", W("s7", "born.") + 0.2);
   add("swish", W("s10", "created") - 4 * F);
-  for (let k = 0; k < 3; k++) add("tick", W("s10", "created") + k * 5 * F);
   add("pop", W("s10", "equal?")); add("thud", W("s10", "equal?") + 8 * F);
   // Aufloesung: Hadith-Karte, Ring wird zu 1/3
   add("swish", W("s11", "By") - 0.1); add("chime", W("s11", "By") + 0.05);
