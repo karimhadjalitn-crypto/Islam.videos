@@ -1,0 +1,91 @@
+{
+ "source": "ElevenLabs eleven_v4, Stimme Valerius, 1 Take, Wort-Timestamps aus der Sprachausgabe",
+ "displayText": "This is a pronunciation check. Allah, Quran, Surah al-Ikhlas, Hadith, Sahih al-Bukhari, Ibn Kathir, Muhammad.",
+ "words": [
+  {
+   "text": "This",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "is",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "a",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "text": "pronunciation",
+   "start": 0.64,
+   "end": 1.44
+  },
+  {
+   "text": "check.",
+   "start": 1.52,
+   "end": 1.92
+  },
+  {
+   "text": "/ɑːlˈlɑːh/,",
+   "start": 2.48,
+   "end": 3.2
+  },
+  {
+   "text": "/kʊrˈɑːn/,",
+   "start": 3.68,
+   "end": 4.96
+  },
+  {
+   "text": "/ˈsuːrɑ/",
+   "start": 5.04,
+   "end": 5.413
+  },
+  {
+   "text": "/æl",
+   "start": 5.44,
+   "end": 5.5
+  },
+  {
+   "text": "ɪxˈlɑːs/,",
+   "start": 5.52,
+   "end": 6.72
+  },
+  {
+   "text": "/ħaˈdiːθ/,",
+   "start": 6.8,
+   "end": 8
+  },
+  {
+   "text": "/sɑˈħiːħ/",
+   "start": 8.08,
+   "end": 8.52
+  },
+  {
+   "text": "/æl",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "text": "buːˈxɑːriː/,",
+   "start": 8.72,
+   "end": 9.76
+  },
+  {
+   "text": "/ɪbn",
+   "start": 9.8,
+   "end": 10
+  },
+  {
+   "text": "kæˈθiːr/,",
+   "start": 10.16,
+   "end": 11.2
+  },
+  {
+   "text": "/mʊˈħæmmæd/.",
+   "start": 11.28,
+   "end": 12.24
+  }
+ ]
+}
