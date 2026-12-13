@@ -6,7 +6,7 @@
   "description": "Pipeline fuer authentische islamische Lehr-Videos (9:16, Englisch)",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "test": "node --test"
+    "test": "node --use-env-proxy --test"
   },
   "engines": {
     "node": ">=20"
