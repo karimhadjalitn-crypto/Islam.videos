@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+*.key
+out/
+.remotion/
+cache/
+.DS_Store

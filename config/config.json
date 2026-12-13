@@ -1,0 +1,7 @@
+{
+  "channel": { "handle": "@HANDLE" },
+  "video": { "width": 1080, "height": 1920, "fps": 30 },
+  "duration": { "targetMin": 61, "targetMax": 63, "hardMin": 60.5, "hardMax": 65 },
+  "voice": { "voiceId": null, "name": null, "reason": null, "modelId": null },
+  "defaultAccent": "#C9A24B"
+}
