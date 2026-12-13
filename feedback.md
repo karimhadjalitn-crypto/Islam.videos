@@ -4,6 +4,9 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 
 ## 2026-12-13 · al-ikhlas (v3, Rueckmeldung)
 
+26. **Ayah im Bild ist abgehackt** (nicht komplett sichtbar). Jeder Vers muss vollstaendig lesbar sein; vor dem Render jeden Vers in voller Breite einzeln pruefen (Schrift darf nicht abgeschnitten werden, auch nicht durch Karte/Beschnitt/Glanz-Effekt).
+27. **"Allah, As-Samad" wurde auf Arabisch vorgelesen, und falsch.** Genau wie Verse: Arabisches (auch einzelne arabische Begriffe wie As-Samad) wird nicht gesprochen. Stattdessen englisch umschreiben (z. B. "the Eternal Refuge") und das arabische Wort nur im Bild zeigen.
+
 19. **Hook war richtig schlecht, unverstaendlich.** Die Geschichte ("Over and over, a man heard ...") zieht nicht. Neuer Hook im Stil "Fast jeder kennt diese Surah, aber fast keiner kennt ihren Wert" (Typ most-people-dont-know), nur besser formuliert. Hook muss in 2 Sekunden sofort klar und neugierig machen, ohne Vorwissen.
 20. **Arabisch wird nicht vorgelesen.** Karim hoert trotzdem Arabisches in der Sprachspur. Verdacht: die IPA-Aussprachen (Surah, al-Ikhlas, Allah, As-Samad, Qur'an) klingen fuer ihn arabisch. Vor dem naechsten Video klaeren/aendern: nur englische Woerter, Eigennamen wie im Englischen ausgesprochen, keine arabisch klingenden Passagen. Nichts vorlesen, was im Bild arabisch steht.
 21. **Eine Ayah war falsch geschrieben (vermutlich Vers 1).** Der Text kommt unveraendert von Quran.com (Codepunkte geprueft, stimmt), also vermutlich ein Darstellungsfehler der Schrift (Zeichen wie Sukun/Zeichen sieht im Bild wie Komma aus). Vor dem naechsten Video: Schrift/Rendering pruefen, Vers in Grossaufnahme ansehen, ggf. andere Schrift; Abgleich mit zweiter Quelle (Tanzil).

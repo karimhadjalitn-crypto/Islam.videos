@@ -47,3 +47,4 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Loop echt nahtlos: letzter Satz setzt den ersten fort, kein Replay-Hinweis, kein Fade-to-Black, kein Stille-Ende.
 - Kein @HANDLE/CTA im Bild, solange kein echter Kanalname vorliegt.
 - Keine Deko ohne Aussage (kein Ripple/pochende Kreise).
+- Auch einzelne arabische Begriffe (As-Samad, Ikhlas usw.) werden nicht gesprochen, nur englisch umschrieben; Arabisch steht nur im Bild. Jeder Vers muss im Bild komplett sichtbar sein (einzeln in Vollbreite pruefen).
