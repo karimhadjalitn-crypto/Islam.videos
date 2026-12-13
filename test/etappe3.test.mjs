@@ -22,7 +22,8 @@ test("gruener Fall: belegte Quran-/Hadith-/Lehr-Aussagen bestehen das Tor", asyn
     [{ id: "s1", text: "x", religious: true, claims: ["c1"] }, { id: "s2", text: "y", religious: false, claims: [] }],
   ));
   assert.equal(r.stop, false, JSON.stringify(r.results.map((x) => x.problems)));
-  assert.deepEqual(r.results.map((x) => x.status), ["belegt", "belegt", "belegt"]);
+  // Die Lehre mit Ikhtilaf-"keiner" bleibt als Negativbefund markiert (nicht maschinell pruefbar).
+  assert.deepEqual(r.results.map((x) => x.status), ["belegt", "markiert", "belegt"]);
 });
 
 test("unbelegte Hadith-Aussage stoppt hart", async () => {
@@ -77,4 +78,13 @@ test("Prüfbericht: Stopp und Markiert werden ausgewiesen, Datei wird geschriebe
   assert.match(md, /## Markiert, bitte selbst prüfen[\s\S]*Calm intro line/);
   const dir = mkdtempSync(join(tmpdir(), "pb-"));
   assert.match(readFileSync(writeReport(r, dir), "utf8"), /Prüfbericht: Test/);
+});
+
+test("Ikhtilaf-Position mit tafsirId wird woertlich geprueft: echtes Zitat ok, erfundenes stoppt", async () => {
+  const mk = (quote) => ({ id: "q", sentence: "s", kind: "quran-lesson", verse: { surah: 112, ayah: 2 }, tafsir: { surah: 112, ayah: 1, edition: "en", quote: "the One Who all of the creation depends upon for their needs and their requests" },
+    ikhtilaf: { checked: true, status: "present", positions: [{ name: "Tabari", tafsirId: 15, surah: 112, ayah: 2, quote }, { name: "Ibn Abbas", tafsirId: 169, surah: 112, ayah: 2, quote: "the One Who all of the creation depends upon" }] } });
+  const ok = await verify(base([mk("واختلف أهل التأويل في معنى الصمد")]));
+  assert.equal(ok.stop, false, JSON.stringify(ok.results[0].problems));
+  const bad = await verify(base([mk("واتفق أهل التأويل على معنى واحد")]));
+  assert.equal(bad.stop, true);
 });

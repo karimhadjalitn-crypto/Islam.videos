@@ -1,0 +1,93 @@
+// Recherche und Skript: Surah al-Ikhlas (112). Alle Zitate werden vom Verifikations-Tor woertlich gegen die Quellen geprueft.
+import { getChapter } from "../../src/sources/quran.mjs";
+
+const ch = await getChapter(112);
+const IK = { ikhtilaf: null };
+
+// Ikhtilaf-Befunde nach der Lektuere von at-Tabari (Quran.com-Ressource 15) zu 112:1-4 und Ibn Kathir (169).
+const ikNone = (summary, checkedSources) => ({ checked: true, status: "none", summary, checkedSources });
+
+export const research = {
+  slug: "al-ikhlas",
+  topic: "Surah al-Ikhlas (112)",
+  claims: [
+    { id: "c-name", sentence: "Surah al-Ikhlas. Chapter one hundred and twelve.", kind: "numeric", computed: { what: "Name der Sure 112 laut Quelle", expected: "Al-Ikhlas", actual: ch.name } },
+    { id: "c-count", sentence: "Exactly four verses.", kind: "numeric", computed: { what: "Verse in Sure 112 laut Quelle", expected: 4, actual: ch.verses } },
+    { id: "v1", sentence: "He is Allah, One.", kind: "quran-quote", verse: { surah: 112, ayah: 1, quote: "He is Allāh, [who is] One" } },
+    { id: "v2", sentence: "Allah, As-Samad.", kind: "quran-quote", verse: { surah: 112, ayah: 2, quote: "Allāh, the Eternal Refuge" } },
+    { id: "v3", sentence: "He neither begets, nor is born.", kind: "quran-quote", verse: { surah: 112, ayah: 3, quote: "He neither begets nor is born" } },
+    { id: "v4", sentence: "And nothing is comparable to Him.", kind: "quran-quote", verse: { surah: 112, ayah: 4, quote: "Nor is there to Him any equivalent" } },
+    {
+      id: "l1",
+      sentence: "Ibn Kathir explains: the One, the Singular, with no peer, no assistant, no rival, no equal.",
+      kind: "quran-lesson",
+      verse: { surah: 112, ayah: 1 },
+      tafsir: { surah: 112, ayah: 1, edition: "en", quote: "the One, the Singular, Who has no peer, no assistant, no rival, no equal" },
+      ikhtilaf: ikNone("Keine abweichende Deutung der Bedeutung von 'Ahad'; at-Tabari nennt Meinungsverschiedenheit nur zur Grammatik (i'rab) und zu Lesarten sowie zum Offenbarungsanlass (Goetzendiener oder Juden) - beides kommt im Video nicht vor.", ["Tafsir at-Tabari 112:1", "Tafsir Ibn Kathir (Abridged) 112:1"]),
+    },
+    {
+      id: "l2",
+      sentence: "Early scholars gave several meanings for this word. Ibn Abbas said: the One all of creation depends upon for their needs.",
+      kind: "quran-lesson",
+      verse: { surah: 112, ayah: 2 },
+      tafsir: { surah: 112, ayah: 1, edition: "en", quote: "the One Who all of the creation depends upon for their needs and their requests" },
+      ikhtilaf: {
+        checked: true,
+        status: "present",
+        presentedAsOnlyPosition: false,
+        summary: "at-Tabari zu 112:2: 'Die Gelehrten der Auslegung waren uneins ueber die Bedeutung von as-Samad.' Das Video nennt die Deutung von Ibn Abbas als eine von mehreren und sagt das ausdruecklich.",
+        positions: [
+          { name: "at-Tabari: Gelehrte waren uneins (Einleitung)", tafsirId: 15, surah: 112, ayah: 2, quote: "واختلف أهل التأويل في معنى الصمد" },
+          { name: "Ibn Abbas: der, auf den die ganze Schoepfung in ihren Beduerfnissen angewiesen ist", tafsirId: 169, surah: 112, ayah: 2, quote: "the One Who all of the creation depends upon for their needs and their requests" },
+          { name: "Abu Wa'il: der Herr, dessen Herrschaft vollendet ist", tafsirId: 169, surah: 112, ayah: 2, quote: "is the Master Whose control is complete" },
+          { name: "Mudschahid u. a.: der ohne Hohlraum", tafsirId: 15, surah: 112, ayah: 2, quote: "الذي لا جوف له" },
+          { name: "at-Tabari (bevorzugt): der Herr, zu dem man sich wendet, ueber dem niemand steht", tafsirId: 15, surah: 112, ayah: 2, quote: "الصمد عند العرب: هو السيد الذي يُصمد إليه, الذي لا أحد فوقه" },
+        ],
+      },
+    },
+    {
+      id: "l3",
+      sentence: "No child, no parent, no spouse.",
+      kind: "quran-lesson",
+      verse: { surah: 112, ayah: 3 },
+      tafsir: { surah: 112, ayah: 1, edition: "en", quote: "He does not have any child, parent or spouse" },
+      ikhtilaf: ikNone("at-Tabari zu 112:3 nennt keine abweichenden Deutungen (kein 'ikhtilaf' im Text); Ibn Kathir stimmt sinngemaess ueberein.", ["Tafsir at-Tabari 112:3", "Tafsir Ibn Kathir (Abridged) 112:1"]),
+    },
+    {
+      id: "l4",
+      sentence: "Ibn Kathir asks: He created everything, so how can any creature be His equal?",
+      kind: "quran-lesson",
+      verse: { surah: 112, ayah: 4 },
+      tafsir: { surah: 112, ayah: 1, edition: "en", quote: "He owns everything and He created everything. So how can He have a peer among His creatures who can be equal to Him" },
+      ikhtilaf: {
+        checked: true,
+        status: "present",
+        presentedAsOnlyPosition: false,
+        summary: "at-Tabari zu 112:4: zwei Deutungen von 'kufuwan' ('Aehnliches/Gleiches' bzw. 'Gefaehrtin'); beide stehen auch bei Ibn Kathir und widersprechen sich nicht. Das Video zitiert Ibn Kathir woertlich und gibt keine als einzige aus.",
+        positions: [
+          { name: "Abu al-Aliyah / Ibn Abbas: nichts Aehnliches, nichts Gleiches", tafsirId: 15, surah: 112, ayah: 4, quote: "لم يكن له شبيه, ولا عِدْل, وليس كمثله شيء" },
+          { name: "Mudschahid: keine Gefaehrtin", tafsirId: 15, surah: 112, ayah: 4, quote: "معنى ذلك, أنه لم يكن له صاحبة" },
+          { name: "Mudschahid bei Ibn Kathir", tafsirId: 169, surah: 112, ayah: 1, quote: "This means He does not have a spouse" },
+        ],
+      },
+    },
+    { id: "h1", sentence: "The Prophet, peace be upon him, said of this surah: By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an.", kind: "hadith", hadith: { collection: "bukhari", number: 5013, quote: "this Surah is equal to one-third of the Qur'an" } },
+    { id: "p1", sentence: "Nothing is like Him.", kind: "quran-quote", verse: { surah: 112, ayah: 4, quote: "Nor is there to Him any equivalent" } },
+  ],
+  // Skript: genau diese Saetze werden gesprochen und eingeblendet. religious/claims: Belegpflicht fuer das Tor.
+  script: [
+    { id: "s1", text: "If someone asked you to describe Allah, in just four verses, what would you say?", religious: false, claims: [], keys: ["describe", "four"] },
+    { id: "s2", text: "Surah al-Ikhlas. Chapter one hundred and twelve. Exactly four verses.", religious: true, claims: ["c-name", "c-count"], keys: ["four"] },
+    { id: "s3", text: "It begins with one word: Say. He is Allah, One.", religious: true, claims: ["v1"], keys: ["Say.", "One."] },
+    { id: "s4", text: "Ibn Kathir explains: the One, the Singular, with no peer, no assistant, no rival, no equal.", religious: true, claims: ["l1"], keys: ["Singular,"] },
+    { id: "s5", text: "Allah, As-Samad.", religious: true, claims: ["v2"], keys: ["As-Samad."] },
+    { id: "s6", text: "Early scholars gave several meanings for this word. Ibn Abbas said: the One all of creation depends upon for their needs.", religious: true, claims: ["l2"], keys: ["several", "depends"] },
+    { id: "s7", text: "He neither begets, nor is born.", religious: true, claims: ["v3"], keys: ["neither"] },
+    { id: "s8", text: "No child, no parent, no spouse.", religious: true, claims: ["l3"], keys: ["child,", "parent,", "spouse."] },
+    { id: "s9", text: "And nothing is comparable to Him.", religious: true, claims: ["v4"], keys: ["nothing"] },
+    { id: "s10", text: "Ibn Kathir asks: He created everything, so how can any creature be His equal?", religious: true, claims: ["l4"], keys: ["everything,", "equal?"] },
+    { id: "s11", text: "The Prophet, peace be upon him, said of this surah: By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an.", religious: true, claims: ["h1"], keys: ["one-third"] },
+    { id: "s12", text: "Four verses. One answer. Nothing is like Him.", religious: true, claims: ["p1", "c-count"], keys: ["Nothing", "Him."] },
+  ],
+};
+void IK;

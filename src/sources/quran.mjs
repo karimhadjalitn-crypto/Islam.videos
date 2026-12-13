@@ -51,3 +51,12 @@ export async function getTafsir(surah, ayah) {
     url: `https://quran.com/${surah}:${ayah}/tafsirs/en-tafisr-ibn-kathir`,
   };
 }
+
+export async function getChapter(surah) {
+  const c = await chapterInfo(surah);
+  if (!c) throw new Error(`Sure ${surah} existiert nicht`);
+  return { id: c.id, name: c.name_simple, verses: c.verses_count };
+}
+
+// Beliebiger Tafsir der Quelle (Quran.com-Ressourcen-ID), z. B. 15 = at-Tabari (Arabisch), 169 = Ibn Kathir (Abridged).
+export const getTafsirText = (id, surah, ayah) => tafsir(id, surah, ayah);

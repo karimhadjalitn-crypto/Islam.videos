@@ -1,4 +1,4 @@
-import { getVerse, getTafsir } from "../sources/quran.mjs";
+import { getVerse, getTafsir, getTafsirText } from "../sources/quran.mjs";
 import { getHadith, acceptableGrade, quoteInHadith } from "../sources/hadith.mjs";
 import { findQuote } from "../sources/util.mjs";
 
@@ -13,15 +13,29 @@ import { findQuote } from "../sources/util.mjs";
 const HARD = new Set(["quran-lesson", "hadith", "hadith-explanation", "academic", "numeric"]);
 const NEEDS_IKHTILAF = new Set(["quran-lesson", "hadith-explanation"]);
 
-function checkIkhtilaf(c, problems, ev) {
+// Positionen mit tafsirId werden woertlich gegen die Quelle geprueft; die uebrigen bleiben als "markiert" stehen.
+async function checkIkhtilaf(c, problems, marks, ev) {
   const k = c.ikhtilaf;
   if (!k || k.checked !== true) return problems.push("Ikhtilaf-Pruefung fehlt (Pflicht bei Lehren aus Vers/Hadith)");
   ev.ikhtilaf = k;
   if (k.status === "none") {
     if (!k.summary || !(k.checkedSources?.length > 0)) problems.push("Ikhtilaf 'keiner gefunden' ohne Angabe, welche Quellen geprueft wurden");
+    else marks.push(`Ikhtilaf-Befund "keiner" beruht auf Lektuere von: ${k.checkedSources.join("; ")} (Negativbefund, nicht maschinell pruefbar)`);
   } else if (k.status === "present") {
     if (!(k.positions?.length >= 2)) problems.push("Ikhtilaf vorhanden, aber weniger als zwei Positionen mit Quelle angegeben");
     if (k.presentedAsOnlyPosition) problems.push("Video stellt eine Position als einzige dar, obwohl legitimer Ikhtilaf besteht");
+    for (const p of k.positions ?? []) {
+      if (!p.tafsirId) {
+        marks.push(`Position "${p.name}" ohne maschinell pruefbare Quelle`);
+        continue;
+      }
+      try {
+        const text = await getTafsirText(p.tafsirId, p.surah, p.ayah);
+        if (!findQuote(text, p.quote)) problems.push(`Ikhtilaf-Zitat von "${p.name}" steht nicht woertlich in Tafsir ${p.tafsirId} zu ${p.surah}:${p.ayah}`);
+      } catch (e) {
+        problems.push(`Ikhtilaf-Quelle von "${p.name}" nicht abrufbar: ${e.message}`);
+      }
+    }
   } else problems.push("Ikhtilaf-Status unklar (muss 'none' oder 'present' sein)");
 }
 
@@ -86,7 +100,7 @@ async function checkClaim(c) {
     else ev.computed = c.computed;
   }
 
-  if (NEEDS_IKHTILAF.has(c.kind)) checkIkhtilaf(c, problems, ev);
+  if (NEEDS_IKHTILAF.has(c.kind)) await checkIkhtilaf(c, problems, marks, ev);
 
   if (c.kind === "other") marks.push("Nebensache ohne Quelle: nur markiert");
   if (!["quran-quote", "quran-lesson", "hadith", "hadith-explanation", "academic", "numeric", "other"].includes(c.kind)) problems.push(`Unbekannter Typ: ${c.kind}`);

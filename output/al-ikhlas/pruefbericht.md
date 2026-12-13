@@ -1,0 +1,31 @@
+# Prüfbericht: Surah al-Ikhlas (112)
+
+Video: `al-ikhlas`
+
+**Status: Verifikations-Tor bestanden.** Markierte Punkte stehen unten.
+
+## Aussagen
+
+| Aussage | Quelle · Referenz/Link | Grad | Tafsir-Zitat | Ikhtilaf | Status |
+|---|---|---|---|---|---|
+| Surah al-Ikhlas. Chapter one hundred and twelve. | Nachgerechnet: Name der Sure 112 laut Quelle = Al-Ikhlas | – | – | – | belegt |
+| Exactly four verses. | Nachgerechnet: Verse in Sure 112 laut Quelle = 4 | – | – | – | belegt |
+| He is Allah, One. | Quran 112:1 (Saheeh International) · https://quran.com/112/1 | – | – | – | belegt |
+| Allah, As-Samad. | Quran 112:2 (Saheeh International) · https://quran.com/112/2 | – | – | – | belegt |
+| He neither begets, nor is born. | Quran 112:3 (Saheeh International) · https://quran.com/112/3 | – | – | – | belegt |
+| And nothing is comparable to Him. | Quran 112:4 (Saheeh International) · https://quran.com/112/4 | – | – | – | belegt |
+| Ibn Kathir explains: the One, the Singular, with no peer, no assistant, no rival, no equal. | Quran 112:1 (Saheeh International) · https://quran.com/112/1 | – | „the One, the Singular, Who has no peer, no assistant, no rival, no equal“ (Ibn Kathir (Abridged), 112:1) | keiner gefunden (Tafsir at-Tabari 112:1, Tafsir Ibn Kathir (Abridged) 112:1) | markiert |
+| Early scholars gave several meanings for this word. Ibn Abbas said: the One all of creation depends upon for their needs. | Quran 112:2 (Saheeh International) · https://quran.com/112/2 | – | „the One Who all of the creation depends upon for their needs and their requests“ (Ibn Kathir (Abridged), 112:1) | vorhanden: at-Tabari: Gelehrte waren uneins (Einleitung) / Ibn Abbas: der, auf den die ganze Schoepfung in ihren Beduerfnissen angewiesen ist / Abu Wa'il: der Herr, dessen Herrschaft vollendet ist / Mudschahid u. a.: der ohne Hohlraum / at-Tabari (bevorzugt): der Herr, zu dem man sich wendet, ueber dem niemand steht | belegt |
+| No child, no parent, no spouse. | Quran 112:3 (Saheeh International) · https://quran.com/112/3 | – | „He does not have any child, parent or spouse“ (Ibn Kathir (Abridged), 112:1) | keiner gefunden (Tafsir at-Tabari 112:3, Tafsir Ibn Kathir (Abridged) 112:1) | markiert |
+| Ibn Kathir asks: He created everything, so how can any creature be His equal? | Quran 112:4 (Saheeh International) · https://quran.com/112/4 | – | „He owns everything and He created everything. So how can He have a peer among His creatures who can be equal to Him“ (Ibn Kathir (Abridged), 112:1) | vorhanden: Abu al-Aliyah / Ibn Abbas: nichts Aehnliches, nichts Gleiches / Mudschahid: keine Gefaehrtin / Mudschahid bei Ibn Kathir | belegt |
+| The Prophet, peace be upon him, said of this surah: By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an. | Sahih al-Bukhari Nr. 5013 · https://sunnah.com/bukhari:5013 | Sahih (Sahih al-Bukhari (Sammlung gilt als Sahih)) | – | – | belegt |
+| Nothing is like Him. | Quran 112:4 (Saheeh International) · https://quran.com/112/4 | – | – | – | belegt |
+
+## Blockiert
+
+Nichts.
+
+## Markiert, bitte selbst prüfen
+
+- l1 („Ibn Kathir explains: the One, the Singular, with no peer, no assistant, no rival, no equal.“): Ikhtilaf-Befund "keiner" beruht auf Lektuere von: Tafsir at-Tabari 112:1; Tafsir Ibn Kathir (Abridged) 112:1 (Negativbefund, nicht maschinell pruefbar)
+- l3 („No child, no parent, no spouse.“): Ikhtilaf-Befund "keiner" beruht auf Lektuere von: Tafsir at-Tabari 112:3; Tafsir Ibn Kathir (Abridged) 112:1 (Negativbefund, nicht maschinell pruefbar)

@@ -12,11 +12,11 @@ const files = { good: join(dir, "good.mp4"), bad: join(dir, "bad.mp4"), loud: jo
 const here = (p) => new URL(`../${p}`, import.meta.url).pathname;
 
 // Test-Videos: 1080x1920 schwarz, H.264 + AAC; nur Dauer und Audio unterscheiden sich.
-function make(out, seconds, audioFilter, audioSrc = "anoisesrc=color=pink:amplitude=0.5") {
+function make(out, seconds, audioFilter, audioSrc = "anoisesrc=color=pink:amplitude=0.5:seed=7") {
   execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "lavfi", "-i", `color=c=black:s=1080x1920:r=30:d=${seconds}`, "-f", "lavfi", "-i", `${audioSrc}:d=${seconds}`, "-af", audioFilter, "-c:v", "libx264", "-preset", "ultrafast", "-crf", "40", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", out]);
 }
 before(() => {
-  make(files.good, 62, "loudnorm=I=-15:TP=-3:LRA=11"); // Reserve fuer die AAC-Kodierung
+  make(files.good, 62, "loudnorm=I=-16:TP=-4:LRA=11"); // Reserve fuer die AAC-Kodierung
   make(files.bad, 20, "volume=-40dB"); // zu kurz + zu leise
   make(files.loud, 62, "volume=14dB,alimiter=limit=1:level=disabled", "sine=f=220"); // uebersteuert
 });
