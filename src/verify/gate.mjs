@@ -118,6 +118,8 @@ export async function verify(research) {
   const ids = new Set(research.claims.map((c) => c.id));
   const scriptProblems = [];
   for (const s of research.script ?? []) {
+    // Harte Regel (Feedback 2026-12-13): Arabischer Quran-Text wird nie gesprochen, nur englisch. Das Skript ist der gesprochene Text.
+    if (/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(s.text)) scriptProblems.push(`Satz ${s.id} enthaelt arabische Schrift im gesprochenen Text (Arabisch wird nie vorgelesen): "${s.text}"`);
     if (!s.religious) continue;
     if (!s.claims?.length) scriptProblems.push(`Satz ${s.id} traegt eine religioese Aussage, hat aber keinen Beleg: "${s.text}"`);
     for (const id of s.claims ?? []) if (!ids.has(id)) scriptProblems.push(`Satz ${s.id} verweist auf unbekannten Beleg ${id}`);

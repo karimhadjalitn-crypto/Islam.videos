@@ -924,124 +924,336 @@
  },
  "sfx": [
   {
-   "file": "click",
+   "file": "tick",
    "at": 0.02
+  },
+  {
+   "file": "riser",
+   "at": 5.011
   },
   {
    "file": "thud",
    "at": 6.311
   },
   {
-   "file": "whoosh",
-   "at": 7.980999999999998
+   "file": "sparkle",
+   "at": 6.611
   },
   {
-   "file": "click",
+   "file": "whoosh",
+   "at": 8.031
+  },
+  {
+   "file": "pop",
    "at": 9.351
   },
   {
-   "file": "click",
-   "at": 9.501000000000001
+   "file": "pop",
+   "at": 9.484
   },
   {
-   "file": "click",
-   "at": 9.651000000000002
+   "file": "pop",
+   "at": 9.618
   },
   {
-   "file": "click",
-   "at": 9.801
+   "file": "pop",
+   "at": 9.751
+  },
+  {
+   "file": "pop",
+   "at": 10.951
   },
   {
    "file": "whoosh",
-   "at": 13.639999999999999
+   "at": 13.69
   },
   {
-   "file": "click",
+   "file": "swish",
+   "at": 13.89
+  },
+  {
+   "file": "pop",
+   "at": 14.75
+  },
+  {
+   "file": "tick",
+   "at": 16.17
+  },
+  {
+   "file": "tick",
+   "at": 16.253
+  },
+  {
+   "file": "tick",
+   "at": 16.336
+  },
+  {
+   "file": "tick",
+   "at": 16.419
+  },
+  {
+   "file": "tick",
+   "at": 16.502
+  },
+  {
+   "file": "tick",
+   "at": 16.585
+  },
+  {
+   "file": "tick",
+   "at": 16.668
+  },
+  {
+   "file": "tick",
+   "at": 16.751
+  },
+  {
+   "file": "chime",
    "at": 16.87
   },
   {
    "file": "whoosh",
-   "at": 17.64
+   "at": 17.69
   },
   {
-   "file": "click",
-   "at": 26.714
+   "file": "tick",
+   "at": 17.94
   },
   {
-   "file": "click",
-   "at": 27.753999999999998
+   "file": "swish",
+   "at": 19.381
   },
   {
-   "file": "click",
-   "at": 28.394
+   "file": "chime",
+   "at": 19.931
   },
   {
-   "file": "click",
-   "at": 29.753999999999998
+   "file": "pop",
+   "at": 21.781
+  },
+  {
+   "file": "pop",
+   "at": 25.324
+  },
+  {
+   "file": "pop",
+   "at": 26.697
+  },
+  {
+   "file": "pop",
+   "at": 27.737
+  },
+  {
+   "file": "pop",
+   "at": 28.377
+  },
+  {
+   "file": "pop",
+   "at": 29.737
   },
   {
    "file": "whoosh",
-   "at": 30.172
+   "at": 30.222
   },
   {
-   "file": "click",
+   "file": "tick",
+   "at": 30.472
+  },
+  {
+   "file": "swish",
+   "at": 31.571
+  },
+  {
+   "file": "chime",
+   "at": 32.121
+  },
+  {
+   "file": "pop",
+   "at": 32.531
+  },
+  {
+   "file": "pop",
    "at": 34.992
   },
   {
-   "file": "click",
-   "at": 35.172
+   "file": "pop",
+   "at": 35.159
   },
   {
-   "file": "click",
-   "at": 35.352
+   "file": "pop",
+   "at": 35.325
   },
   {
-   "file": "click",
-   "at": 35.532
+   "file": "pop",
+   "at": 35.492
   },
   {
-   "file": "click",
+   "file": "chime",
    "at": 36.112
   },
   {
+   "file": "swish",
+   "at": 38.792
+  },
+  {
+   "file": "tick",
+   "at": 38.792
+  },
+  {
+   "file": "tick",
+   "at": 38.952
+  },
+  {
+   "file": "tick",
+   "at": 39.112
+  },
+  {
+   "file": "tick",
+   "at": 39.272
+  },
+  {
+   "file": "pop",
+   "at": 39.392
+  },
+  {
+   "file": "tick",
+   "at": 39.432
+  },
+  {
+   "file": "pop",
+   "at": 40.672
+  },
+  {
+   "file": "sparkle",
+   "at": 40.872
+  },
+  {
    "file": "whoosh",
-   "at": 41.025000000000006
+   "at": 41.075
   },
   {
-   "file": "click",
-   "at": 45.425000000000004
+   "file": "tick",
+   "at": 41.325
   },
   {
-   "file": "click",
-   "at": 46.385000000000005
+   "file": "swish",
+   "at": 42.435
   },
   {
-   "file": "click",
-   "at": 47.025000000000006
+   "file": "tick",
+   "at": 42.435
   },
   {
-   "file": "whoosh",
-   "at": 47.776
+   "file": "tick",
+   "at": 42.555
+  },
+  {
+   "file": "tick",
+   "at": 42.675
+  },
+  {
+   "file": "tick",
+   "at": 42.795
+  },
+  {
+   "file": "chime",
+   "at": 42.985
   },
   {
    "file": "thud",
+   "at": 43.128
+  },
+  {
+   "file": "sparkle",
+   "at": 43.195
+  },
+  {
+   "file": "thud",
+   "at": 44.435
+  },
+  {
+   "file": "sparkle",
+   "at": 44.635
+  },
+  {
+   "file": "pop",
+   "at": 45.475
+  },
+  {
+   "file": "pop",
+   "at": 46.435
+  },
+  {
+   "file": "pop",
+   "at": 47.075
+  },
+  {
+   "file": "whoosh",
+   "at": 47.826
+  },
+  {
+   "file": "tick",
+   "at": 48.076
+  },
+  {
+   "file": "swish",
+   "at": 49.266
+  },
+  {
+   "file": "chime",
+   "at": 49.816
+  },
+  {
+   "file": "swish",
+   "at": 53.36
+  },
+  {
+   "file": "tick",
+   "at": 53.493
+  },
+  {
+   "file": "tick",
+   "at": 53.66
+  },
+  {
+   "file": "tick",
+   "at": 53.826
+  },
+  {
+   "file": "pop",
+   "at": 54.133
+  },
+  {
+   "file": "pop",
    "at": 56.693
   },
   {
-   "file": "whoosh",
-   "at": 57.023
+   "file": "thud",
+   "at": 56.96
   },
   {
-   "file": "click",
+   "file": "whoosh",
+   "at": 57.073
+  },
+  {
+   "file": "pop",
    "at": 57.473
   },
   {
-   "file": "click",
+   "file": "pop",
    "at": 58.673
   },
   {
-   "file": "thud",
+   "file": "riser",
+   "at": 58.893
+  },
+  {
+   "file": "boom",
    "at": 60.193
+  },
+  {
+   "file": "pop",
+   "at": 60.753
   }
  ]
 }

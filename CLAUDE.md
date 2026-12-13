@@ -26,3 +26,12 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - 1080x1920, MP4 H.264+AAC, 61–63 s Ziel (hart 60,5–65 s), Laenge ueber das Skript steuern. Keine Musik. Voiceover vorn, Pegel normalisiert.
 - Stimme: einmal in `config/config.json` festgelegt, nicht pro Video neu waehlen. Ein Take pro Video.
 - `feedback.md` bei jedem Video anwenden.
+
+## Qualitaet (aus Karims Feedback, gilt fuer jedes Video)
+- Hook: Text ab Frame 0, staerkster Moment zuerst, belegte Ueberraschung/Geschichte statt Faktenaufzaehlung.
+- Skript als Infotainment: kurze Saetze, offene Fragen, Wendungen, Tempo; lehrreich, aber nie traege. Jede Aussage bleibt belegt.
+- Animationen hochwertig und erklaerend (Grafik zeigt den Inhalt: Netz, Kette, Umlaufbahnen, Vergleiche), keine reinen Text-Einblendungen. Keine Figuren, Propheten, Sahaba, Engel.
+- Text auf Kreisen/Ringen folgt der Kruemmung (`ArcText`), nie waagerecht ueber dem Ring.
+- Sound: jede Animation und jeder Szenenwechsel hat einen Klang (Cue-Liste in `scripts/build-timeline.mjs`, Abdeckung wird geprueft). Effekte sind klar hoerbar, Stimme bleibt vorn. SFX-Bibliothek: `scripts/make-sfx.mjs` (synthetisch) + ElevenLabs-Rohdateien (`prepare-sfx.mjs`).
+- Arabischer Quran-Text wird nie gesprochen, nur englisch; Arabisch steht nur als Schrift im Bild (Tor prueft das).
+- Wort-Einblendung: nach hoechstens ca. 0,1 s scharf und lesbar.

@@ -88,3 +88,9 @@ test("Ikhtilaf-Position mit tafsirId wird woertlich geprueft: echtes Zitat ok, e
   const bad = await verify(base([mk("واتفق أهل التأويل على معنى واحد")]));
   assert.equal(bad.stop, true);
 });
+
+test("arabische Schrift im gesprochenen Text stoppt hart (Arabisch wird nie vorgelesen)", async () => {
+  const r = await verify({ slug: "t", topic: "t", claims: [], script: [{ id: "s1", text: "Say: قُلْ هُوَ ٱللَّهُ أَحَدٌ", religious: false, claims: [] }] });
+  assert.equal(r.stop, true);
+  assert.match(r.scriptProblems[0], /arabische Schrift/);
+});

@@ -6,6 +6,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
 
 // Ruhig drehendes geometrisches Muster (8-zackige Sterne), sehr dunkel; keine Figuren.
+const hash = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 export const Backdrop: React.FC<{ accent: string }> = ({ accent }) => {
   const frame = useCurrentFrame();
   const star = (r: number) => {
@@ -19,7 +20,13 @@ export const Backdrop: React.FC<{ accent: string }> = ({ accent }) => {
   };
   return (
     <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0 }}>
-      <g transform={`translate(${CONTENT.x + CONTENT.w / 2} ${CONTENT.y + CONTENT.h / 2}) rotate(${frame * 0.05}) scale(${1 + 0.03 * Math.sin(frame / 90)})`}>
+      {Array.from({ length: 34 }, (_, i) => {
+        const x = CONTENT.x + hash(i) * CONTENT.w;
+        const y = CONTENT.y + ((hash(i + 50) * CONTENT.h - frame * (0.25 + hash(i + 9) * 0.5)) % CONTENT.h + CONTENT.h) % CONTENT.h;
+        const tw = 0.5 + 0.5 * Math.sin(frame / (14 + hash(i + 3) * 20) + i);
+        return <circle key={i} cx={x} cy={y} r={1.5 + hash(i + 20) * 2.5} fill={accent} opacity={0.05 + 0.13 * tw} />;
+      })}
+      <g transform={`translate(${CONTENT.x + CONTENT.w / 2} ${CONTENT.y + CONTENT.h / 2}) rotate(${frame * 0.05}) scale(${1.04 + 0.03 * Math.sin(frame / 90) + frame * 0.00008})`}>
         {[180, 300, 430, 570, 720].map((r, i) => (
           <polygon key={r} points={star(r)} fill="none" stroke={accent} strokeWidth={2} opacity={0.11 - i * 0.015} transform={`rotate(${i % 2 ? 11.25 : 0})`} />
         ))}
@@ -69,7 +76,7 @@ export const Progress: React.FC<{ current: number; total: number; accent: string
 };
 
 // Kaertchen, das zum Zeitpunkt `at` (Frames) einspringt; `on` hebt es hervor, `dim` blendet es zurueck.
-export const Chip: React.FC<{ at: number; accent: string; text: string; note?: string; on?: number; dim?: number; size?: number }> = ({ at, accent, text, note, on, dim, size = 40 }) => {
+export const Chip: React.FC<{ at: number; accent: string; text: string; note?: string; on?: number; dim?: number; size?: number; row?: boolean }> = ({ at, accent, text, note, on, dim, size = 40, row }) => {
   const f = useCurrentFrame();
   const hi = on === undefined ? 0 : interpolate(f, [on, on + 8], [0, 1], clamp);
   const lo = dim === undefined ? 1 : interpolate(f, [dim, dim + 8], [1, 0.4], clamp);
@@ -81,10 +88,12 @@ export const Chip: React.FC<{ at: number; accent: string; text: string; note?: s
         border: `2px solid ${accent}`,
         background: `${accent}${hi > 0.5 ? "30" : "10"}`,
         borderRadius: 18,
-        padding: "16px 24px",
+        padding: row ? "8px 20px" : "16px 24px",
         display: "flex",
-        flexDirection: "column",
-        gap: 6,
+        flexDirection: row ? "row" : "column",
+        alignItems: row ? "center" : undefined,
+        justifyContent: row ? "space-between" : undefined,
+        gap: row ? 16 : 6,
       }}
     >
       <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 600, fontSize: size, lineHeight: 1.1, color: colors.text }}>{text}</div>

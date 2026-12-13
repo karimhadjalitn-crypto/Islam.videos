@@ -78,3 +78,16 @@ test("CLI: fehlerhaftes Video -> Exit-Code 1 und Auflistung", () => {
   assert.equal(g.status, 0, g.stdout);
   assert.match(g.stdout, /GRUEN/);
 });
+
+test("Klangkonzept: jeder Szenenwechsel hat einen Whoosh, jedes Schluesselwort einen Klang, Pegel hoerbar (Feedback 2026-12-13)", async () => {
+  const { readFileSync, existsSync } = await import("node:fs");
+  const f = new URL("../content/ikhlas/timeline.json", import.meta.url);
+  if (!existsSync(f)) return;
+  const tl = JSON.parse(readFileSync(f, "utf8"));
+  for (const sid of ["s2", "s3", "s4", "s6", "s8", "s10", "s12"]) {
+    const s = tl.sentences.find((x) => x.id === sid);
+    assert.ok(tl.sfx.some((x) => x.file === "whoosh" && Math.abs(x.at - (s.from - 0.1)) < 0.06), `kein Whoosh bei ${sid}`);
+  }
+  for (const s of tl.sentences) for (const w of s.words) if (w.key) assert.ok(tl.sfx.some((x) => Math.abs(x.at - w.start) <= 0.25), `Schluesselwort "${w.text}" ohne Klang`);
+  assert.ok(tl.sfx.length >= 60, `nur ${tl.sfx.length} Effekte`);
+});

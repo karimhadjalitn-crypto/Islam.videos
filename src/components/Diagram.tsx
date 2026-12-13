@@ -1,4 +1,5 @@
 import React from "react";
+import { ArcText } from "./Explain";
 import { Easing, interpolate, useCurrentFrame } from "remotion";
 import { colors, fonts } from "../theme";
 
@@ -22,9 +23,7 @@ export const Diagram: React.FC<{ center: string; rings: string[]; revealFrames: 
         return (
           <g key={i}>
             <circle cx={c} cy={c} r={r} fill="none" stroke={accent} strokeWidth={3} strokeDasharray={len} strokeDashoffset={len * (1 - p)} transform={`rotate(-90 ${c} ${c})`} opacity={0.9} />
-            <text data-tb="text" x={c} y={c - r - 14} textAnchor="middle" opacity={p} fill={colors.text} fontFamily={fonts.sans} fontWeight={500} fontSize={30} letterSpacing={2}>
-              {label}
-            </text>
+            <ArcText id={`ring-${i}`} cx={c} cy={c} r={r + 8} text={label.toUpperCase()} size={22} fill={colors.text} opacity={p} letterSpacing={3} />
           </g>
         );
       })}
