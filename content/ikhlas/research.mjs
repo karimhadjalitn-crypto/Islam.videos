@@ -46,14 +46,6 @@ export const research = {
       },
     },
     {
-      id: "l3",
-      sentence: "No child, no parent, no spouse.",
-      kind: "quran-lesson",
-      verse: { surah: 112, ayah: 3 },
-      tafsir: { surah: 112, ayah: 1, edition: "en", quote: "He does not have any child, parent or spouse" },
-      ikhtilaf: ikNone("at-Tabari zu 112:3 nennt keine abweichenden Deutungen (kein 'ikhtilaf' im Text); Ibn Kathir stimmt sinngemaess ueberein.", ["Tafsir at-Tabari 112:3", "Tafsir Ibn Kathir (Abridged) 112:1"]),
-    },
-    {
       id: "l4",
       sentence: "Ibn Kathir asks: He created everything, so how can any creature be His equal?",
       kind: "quran-lesson",
@@ -83,7 +75,6 @@ export const research = {
     { id: "s5", text: "Allah, As-Samad.", religious: true, claims: ["v2"], keys: ["As-Samad."] },
     { id: "s6", text: "Early scholars gave several meanings for this word. Ibn Abbas said: the One all of creation depends upon for their needs.", religious: true, claims: ["l2"], keys: ["several", "depends"] },
     { id: "s7", text: "He neither begets, nor is born.", religious: true, claims: ["v3"], keys: ["neither"] },
-    { id: "s8", text: "No child, no parent, no spouse.", religious: true, claims: ["l3"], keys: ["child,", "parent,", "spouse."] },
     { id: "s9", text: "And nothing is comparable to Him.", religious: true, claims: ["v4"], keys: ["nothing"] },
     { id: "s10", text: "Ibn Kathir asks: He created everything, so how can any creature be His equal?", religious: true, claims: ["l4"], keys: ["everything,", "equal?"] },
     { id: "s11", text: "The Prophet, peace be upon him, said of this surah: By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an.", religious: true, claims: ["h1"], keys: ["one-third"] },
