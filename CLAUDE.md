@@ -68,5 +68,8 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Wortbudget und Zeitfenster stehen in `config.formats.B` (80-112 Woerter, Ziel 38-46 s, hart 30-50 s). `make-video` waehlt Builder (`build-timeline-b.mjs`), Komposition (`Video-topic-b`, `src/VideoB.tsx`, `src/components/Cinema.tsx`) und Laengenfenster nach `research.format.type`.
 - Bild: Hook-Zeile ab Frame 0 komplett lesbar, kein blur(0px), keine Karten. Arabische Textboxen sind in der Layoutpruefung hoeher als das sichtbare Glyph (ca. 2,4 x Schriftgroesse): Abstand dafuer einplanen.
 
+## Schwerpunkt
+Seit 2026-12-14 liegt der Fokus auf den Redner-Clips (`clipstudio/`), eigener TikTok-Account. Die ElevenLabs-Videos (Format A/B) ruhen, bis Karim sie wieder will.
+
 ## Redner-Clips: eigenes Studio
 - Clips von Rednern (Karims Idee, Format C) laufen komplett getrennt in `clipstudio/` (eigene Skripte, Komposition, Schriften, SFX, Ausgabe). Siehe `clipstudio/CLAUDE.md`. Nichts davon gehoert in diese ElevenLabs-Pipeline.
