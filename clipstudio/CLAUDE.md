@@ -19,3 +19,4 @@ Englische Clips grosser Redner/Gelehrter (Erlaubnis laut Karim geklaert). Redner
 - Render: `npx remotion render clipstudio/src/index.ts Clip ... --public-dir=clipstudio/public` (macht make.mjs).
 - Render mit `--concurrency=1` (macht make.mjs): bei paralleler Darstellung fehlten in Einzelbildern ganze Ebenen (3D-Kachelraster, Untertitel) oder Kachel-Muell erschien; mit einer Instanz 0 Ausreisser.
 - Look: After-Effects-Art (kinetische Schrift, Wort-Slams, 3D-Kamerafahrten, erklaerende Grafiken, Redner ein-/ausblenden), alle 1-3 s ein neues Bild mit Klang. Farben hell und kuehl: Off-White-Grund, Marineblau-Schrift, Petrol #0F766E, Indigo #4338CA, Mint #5EEAD4. Kein Dunkel+Gold/Orange (wirkt wie Claude-Branding, Karim 2026-12-14).
+- Profilbild des Clip-Accounts: `brand/profilbild-c.png` (Achtzack-Stern Mint/Indigo auf Marineblau), von Karim gewaehlt 2026-12-14. Erzeugt mit `brand/make-avatar.mjs`.
