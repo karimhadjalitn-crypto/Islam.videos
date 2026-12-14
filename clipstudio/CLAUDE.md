@@ -18,5 +18,20 @@ Englische Clips grosser Redner/Gelehrter (Erlaubnis laut Karim geklaert). Redner
 - SFX nur whoosh, swish, pop, boom, riser (chime/sparkle/thud/tick klingen nach Rassel).
 - Render: `npx remotion render clipstudio/src/index.ts Clip ... --public-dir=clipstudio/public` (macht make.mjs).
 - Render mit `--concurrency=1` (macht make.mjs): bei paralleler Darstellung fehlten in Einzelbildern ganze Ebenen (3D-Kachelraster, Untertitel) oder Kachel-Muell erschien; mit einer Instanz 0 Ausreisser.
-- Look: After-Effects-Art (kinetische Schrift, Wort-Slams, 3D-Kamerafahrten, erklaerende Grafiken, Redner ein-/ausblenden), alle 1-3 s ein neues Bild mit Klang. Farben hell und kuehl: Off-White-Grund, Marineblau-Schrift, Petrol #0F766E, Indigo #4338CA, Mint #5EEAD4. Kein Dunkel+Gold/Orange (wirkt wie Claude-Branding, Karim 2026-12-14).
+- (alt, ersetzt durch "Stil v2" unten) Look: After-Effects-Art (kinetische Schrift, Wort-Slams, 3D-Kamerafahrten, erklaerende Grafiken, Redner ein-/ausblenden), alle 1-3 s ein neues Bild mit Klang. Farben hell und kuehl: Off-White-Grund, Marineblau-Schrift, Petrol #0F766E, Indigo #4338CA, Mint #5EEAD4. Kein Dunkel+Gold/Orange (wirkt wie Claude-Branding, Karim 2026-12-14).
 - Profilbild des Clip-Accounts: `brand/profilbild-c.png` (Achtzack-Stern Mint/Indigo auf Marineblau), von Karim gewaehlt 2026-12-14. Erzeugt mit `brand/make-avatar.mjs`.
+
+## Stil v2 (Grill-Runde mit Karim, 2026-12-14) - gilt ab dem naechsten Clip
+Anlass: Ein Bekannter fand den Ayman-Clip "merkt man voll, ist von KI, bisschen viel". Referenzen: alle drei von Karim (Apple-Motion, Bento-3D, refined.motion) plus allgemeines Profi-Motion-Design, keine einzelne kopieren.
+- **Untertitel gemischt:** Typo-Block (gesprochene Woerter als Gestaltung: Fuellwoerter klein, Schluesselwoerter gross Bold-Italic, gestapelt), Wort-fuer-Wort ohne Box und ruhige Zeilen wechseln je nach Stelle, auch neben dem Redner. Keine weisse Untertitel-Box.
+- **Redner:** wechselnd - mal in echten Gegenstaenden (Monitor, Fernseher, Handy, Bilderrahmen ...), mal schlichter Rahmen, mal fast Vollbild; aus-/einblenden bleibt.
+- **Bilder:** Linien-Grafik (zeichnet sich), Stockfotos (Pexels, sobald Schluessel da), KI-Bilder (nur wenn sie nicht kuenstlich wirken), 3D-Objekte im Code.
+- **Menschen:** nur gesichtslose Silhouetten. Keine Fotos von Gesichtern. Weiter tabu: Propheten, Sahaba, Engel, Darstellung Allahs.
+- **Farbe:** eine kraeftige Leitfarbe pro Video + Weiss/Hellgrau/Marine; harte Wechsel zwischen hellen und vollfarbigen Szenen. Keine Farbwolken/Blobs.
+- **Dichte:** alle 2-3 s ein neues Bild, aber pro Bild EINE Idee und 1-2 Bewegungen. Viel Leerraum, nicht alles mittig.
+- **Schrift:** eine Grotesk-Familie in Regular/Bold/Bold-Italic, Gross-/Kleinschreibung, starke Groessenkontraste. Keine Serifen-Kursive mehr.
+- **Bleibt:** Redner aus-/einblenden, 3D-Kamerafahrt (mit echten Bildern statt Farbkacheln), Durchstreichen, arabische Schrift einblenden.
+- **Fliegt raus:** Ringe, Strahlen, Pulse, Blitz, Wackeln, Kapseln/Chips, Balken mit Pfeilen, verschmelzende Kreise, Leuchten.
+- **Ton:** ca. 8-12 SFX pro 30 s, leiser, nur Szenenwechsel und 2-3 Schluesselmomente.
+- **Marke/Ende:** nahtloser Loop, kein Abspann, kein Logo im Bild. Rednername 2-3 s am Anfang am Rahmen, dann weg.
+- **Vorgehen:** Ayman nicht neu bauen; naechster Clip direkt im Stil v2.
