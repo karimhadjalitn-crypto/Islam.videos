@@ -7,6 +7,7 @@ import { spawnSync, execFileSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { checkClip } from "./check.mjs";
+import { buildTimelineV2, cutArgs, segmentMap, TAIL as TAIL2 } from "./v2.mjs";
 
 const studio = join(dirname(fileURLToPath(import.meta.url)), "..");
 const repo = join(studio, "..");
@@ -21,7 +22,8 @@ const { clip } = await import(pathToFileURL(join(content, "clip.mjs")).href);
 const FPS = 30, ECHO = 0.5, TAIL = 0.6, RISER = 1.73, ACCENT = "#0F766E";
 const outDir = join(studio, "output", slug), tmp = join(studio, "out");
 mkdirSync(outDir, { recursive: true }); mkdirSync(tmp, { recursive: true }); mkdirSync(join(studio, "public", "clips"), { recursive: true });
-const total = clip.cut.to + TAIL;
+const V2 = clip.version === 2;
+const total = V2 ? segmentMap(clip.segments).speechEnd + TAIL2 : clip.cut.to + TAIL;
 const P = {
   words: join(content, "words.json"), timeline: join(content, "timeline.json"),
   video: join(studio, "public", "clips", `${slug}.mp4`), audio: join(tmp, `${slug}-speech.wav`), mix: join(tmp, `${slug}-mix.wav`),
@@ -95,7 +97,7 @@ function mixAudio() {
   tl.sfx.forEach((s, i) => {
     inputs.push("-i", sfxFile(s.file));
     const ms = Math.round(s.at * 1000);
-    filters.push(`[${i + 1}:a]volume=${GAIN[s.file]}dB,adelay=${ms}|${ms},apad=whole_dur=${total}[x${i}]`);
+    filters.push(`[${i + 1}:a]volume=${(GAIN[s.file] + (s.gain ?? 0)).toFixed(1)}dB,adelay=${ms}|${ms},apad=whole_dur=${total}[x${i}]`);
     labels.push(`[x${i}]`);
   });
   filters.push(`${labels.join("")}amix=inputs=${labels.length}:normalize=0:duration=longest,volume=5dB,alimiter=limit=0.7:level=disabled,atrim=0:${total}[m]`);
@@ -105,25 +107,33 @@ function mixAudio() {
 
 const stages = {
   transkript: () => { if (existsSync(P.words)) console.log("Transkript vorhanden (zum Neu-Erzeugen words.json loeschen)."); else run("python3", [join(studio, "scripts", "transcribe.py"), clip.input, P.words], "Transkription (faster-whisper)"); },
-  schnitt: () => {
+  schnitt: V2 ? () => {
+    const a = cutArgs(clip, P.video, P.audio);
+    run("ffmpeg", a.video, "Bild schneiden (Segmente, jedes Bild ein Schluesselbild)");
+    run("ffmpeg", a.audio, "Ton schneiden (Segmente mit kurzen Blenden)");
+  } : () => {
     // -g 1 -bf 0: jedes Bild ein Schluesselbild, sonst fehlen beim Rendern Teile des Videofensters
     run("ffmpeg", ["-y", "-v", "error", "-i", clip.input, "-t", String(total), "-an", "-vf", "scale=1280:720,fps=30", "-c:v", "libx264", "-crf", "17", "-g", "1", "-bf", "0", "-pix_fmt", "yuv420p", P.video], "Bild schneiden");
     run("ffmpeg", ["-y", "-v", "error", "-i", clip.input, "-t", String(clip.cut.to), "-vn", "-af", `afade=t=out:st=${clip.cut.to - 0.15}:d=0.15`, "-ar", "48000", P.audio], "Ton schneiden");
   },
-  zeitplan: buildTimeline,
+  zeitplan: V2 ? () => {
+    const tl = buildTimelineV2(clip, JSON.parse(readFileSync(P.words, "utf8")));
+    writeFileSync(P.timeline, JSON.stringify(tl, null, 1));
+    console.log(`Zeitplan v2: ${tl.durationInFrames} Frames, ${tl.totalSeconds} s, ${tl.scenes.length} Szenen, ${tl.sfx.length} Klaenge`);
+  } : buildTimeline,
   mix: mixAudio,
   render: () => {
     writeFileSync(P.props, JSON.stringify({ tl: JSON.parse(readFileSync(P.timeline, "utf8")) }));
-    run("npx", ["remotion", "render", "clipstudio/src/index.ts", "Clip", P.silent, `--props=${P.props}`, "--public-dir=clipstudio/public", "--muted", "--browser-executable=/opt/pw-browsers/chromium", "--chrome-mode=chrome-for-testing", "--log=error", "--concurrency=1"], "remotion render Clip");
+    run("npx", ["remotion", "render", "clipstudio/src/index.ts", V2 ? "ClipV2" : "Clip", P.silent, `--props=${P.props}`, "--public-dir=clipstudio/public", "--muted", "--browser-executable=/opt/pw-browsers/chromium", "--chrome-mode=chrome-for-testing", "--log=error", "--concurrency=1"], "remotion render");
   },
   mux: () => run("ffmpeg", ["-y", "-v", "error", "-i", P.silent, "-i", P.mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", String(total), P.final], "mux"),
   pruefen: () => { const r = checkClip(P.final); if (!r.ok) process.exit(1); },
   bericht: () => {
     const md = [`# Prüfbericht: ${slug} (Redner-Clip)`, "", `Redner: ${clip.speaker}. ${clip.source}.`, "",
-      "Text im Video = wörtliche Rede des Redners (lokale Transkription mit faster-whisper small.en, markierte Stellen von Hand korrigiert). Grafiken sind abstrakt (keine Personen-Darstellungen).", "",
+      `Text im Video = wörtliche Rede des Redners (lokale Transkription mit faster-whisper ${V2 ? "medium.en" : "small.en"}, markierte Stellen von Hand korrigiert). Grafiken: Typografie, Linien-Grafik, keine Personen-Darstellungen.`, "",
       "## Aussagen", ...clip.claims.map((c) => `- ${c.text} — ${c.kind} — **${c.status}**`), "",
       "## Von Hand korrigiert", ...Object.entries(clip.replace ?? {}).map(([i, v]) => `- Wort ${i}: „${v}“`), "",
-      "## Bitte selbst prüfen", "- Transkript gegen den Ton hören (v. a. die korrigierten Stellen).", "- Erlaubnis des Redners/Kanals (laut Karim: erlaubt) und Link zum Original in der Beschreibung.", `- Geschnitten bis ${clip.cut.to} s.`, ""].join("\n");
+      "## Bitte selbst prüfen", "- Transkript gegen den Ton hören (v. a. die korrigierten Stellen).", "- Erlaubnis des Redners/Kanals (laut Karim: erlaubt) und Link zum Original in der Beschreibung.", V2 ? `- Schnitt (Quellzeiten): ${clip.segments.map(([a, b]) => `${a}–${b} s`).join(", ")}. An den Schnittstellen auf saubere Übergänge hören.` : `- Geschnitten bis ${clip.cut.to} s.`, ""].join("\n");
     writeFileSync(join(outDir, "pruefbericht.md"), md);
     console.log(`\nFERTIG: ${P.final}\nBericht: ${join(outDir, "pruefbericht.md")}`);
   },

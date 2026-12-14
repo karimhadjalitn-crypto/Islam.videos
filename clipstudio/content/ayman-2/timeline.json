@@ -1,0 +1,743 @@
+{
+ "version": 2,
+ "slug": "ayman-2",
+ "fps": 30,
+ "totalSeconds": 31.15,
+ "durationInFrames": 935,
+ "lead": "#2340D8",
+ "clipFile": "clips/ayman-2.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "light",
+   "speaker": "frame",
+   "name": true,
+   "block": {
+    "x": 96,
+    "y": 800,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "There's",
+        "at": 0,
+        "end": 0.58
+       },
+       {
+        "text": "people",
+        "at": 0.58,
+        "end": 0.86
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "dying",
+        "at": 0.86,
+        "end": 1.32
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "for",
+        "at": 1.32,
+        "end": 1.9
+       },
+       {
+        "text": "nothing",
+        "at": 1.9,
+        "end": 2.36
+       },
+       {
+        "text": "other",
+        "at": 2.36,
+        "end": 2.78
+       },
+       {
+        "text": "than",
+        "at": 2.78,
+        "end": 3.08
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 3.08,
+    "text": "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",
+    "y": 1165,
+    "size": 120,
+    "translit": [
+     {
+      "text": "lā ilāha",
+      "at": 3.08,
+      "end": 3.52
+     },
+     {
+      "text": "illā",
+      "at": 3.52,
+      "end": 3.68
+     },
+     {
+      "text": "Allāh",
+      "at": 3.68,
+      "end": 4.06
+     }
+    ]
+   },
+   "to": 4.76
+  },
+  {
+   "type": "typo",
+   "from": 4.76,
+   "bg": "lead",
+   "speaker": "hidden",
+   "name": false,
+   "block": {
+    "x": 96,
+    "y": 700,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Why",
+        "at": 4.96,
+        "end": 5.56
+       },
+       {
+        "text": "are",
+        "at": 5.56,
+        "end": 5.68
+       },
+       {
+        "text": "you",
+        "at": 5.68,
+        "end": 5.78
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "dying",
+        "at": 5.78,
+        "end": 5.98
+       }
+      ],
+      "size": "xxl"
+     },
+     {
+      "w": [
+       {
+        "text": "bro?",
+        "at": 5.98,
+        "end": 6.24
+       }
+      ],
+      "size": "m",
+      "indent": 520
+     }
+    ]
+   },
+   "to": 6.54
+  },
+  {
+   "type": "ledger",
+   "from": 6.54,
+   "bg": "light",
+   "speaker": "small",
+   "name": false,
+   "header": [
+    {
+     "text": "There's",
+     "at": 6.74,
+     "end": 6.88
+    },
+    {
+     "text": "people",
+     "at": 6.88,
+     "end": 7.12
+    },
+    {
+     "text": "that",
+     "at": 7.12,
+     "end": 7.26
+    },
+    {
+     "text": "are",
+     "at": 7.26,
+     "end": 7.36
+    },
+    {
+     "text": "being",
+     "at": 7.36,
+     "end": 7.52
+    }
+   ],
+   "rows": [
+    {
+     "icon": "bottle",
+     "w": [
+      {
+       "text": "alcoholics.",
+       "at": 7.52,
+       "end": 8.14
+      }
+     ]
+    },
+    {
+     "icon": "car",
+     "w": [
+      {
+       "text": "car",
+       "at": 8.74,
+       "end": 8.94
+      },
+      {
+       "text": "accidents",
+       "at": 8.94,
+       "end": 9.56
+      }
+     ]
+    },
+    {
+     "icon": "pill",
+     "w": [
+      {
+       "text": "overdosing",
+       "at": 10.8,
+       "end": 11.34
+      },
+      {
+       "text": "on",
+       "at": 11.34,
+       "end": 11.54
+      },
+      {
+       "text": "drugs",
+       "at": 11.54,
+       "end": 12.14
+      }
+     ]
+    },
+    {
+     "icon": "syringe",
+     "w": [
+      {
+       "text": "injecting",
+       "at": 13.1,
+       "end": 13.54
+      },
+      {
+       "text": "drugs",
+       "at": 13.54,
+       "end": 14.28
+      }
+     ]
+    }
+   ],
+   "to": 14.5
+  },
+  {
+   "type": "band",
+   "from": 14.5,
+   "bg": "dark",
+   "speaker": "band",
+   "name": false,
+   "chunks": [
+    {
+     "w": [
+      {
+       "text": "two",
+       "at": 14.87,
+       "end": 15.11
+      },
+      {
+       "text": "days",
+       "at": 15.11,
+       "end": 15.35
+      },
+      {
+       "text": "ago",
+       "at": 15.35,
+       "end": 15.65
+      }
+     ],
+     "keys": []
+    },
+    {
+     "w": [
+      {
+       "text": "two",
+       "at": 15.65,
+       "end": 15.97
+      },
+      {
+       "text": "days",
+       "at": 15.97,
+       "end": 16.27
+      },
+      {
+       "text": "ago",
+       "at": 16.27,
+       "end": 16.67
+      }
+     ],
+     "keys": []
+    },
+    {
+     "w": [
+      {
+       "text": "a",
+       "at": 16.67,
+       "end": 17.13
+      },
+      {
+       "text": "16",
+       "at": 17.13,
+       "end": 17.69
+      },
+      {
+       "text": "year",
+       "at": 17.69,
+       "end": 17.97
+      },
+      {
+       "text": "old",
+       "at": 17.97,
+       "end": 18.37
+      }
+     ],
+     "keys": []
+    },
+    {
+     "w": [
+      {
+       "text": "killed",
+       "at": 18.37,
+       "end": 18.89
+      },
+      {
+       "text": "his",
+       "at": 18.89,
+       "end": 19.09
+      },
+      {
+       "text": "own",
+       "at": 19.09,
+       "end": 19.41
+      },
+      {
+       "text": "mother",
+       "at": 19.41,
+       "end": 19.85
+      }
+     ],
+     "keys": [
+      2,
+      3
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "in",
+       "at": 20.93,
+       "end": 21.53
+      },
+      {
+       "text": "the",
+       "at": 21.53,
+       "end": 21.69
+      },
+      {
+       "text": "UK",
+       "at": 21.69,
+       "end": 22.13
+      }
+     ],
+     "keys": []
+    }
+   ],
+   "numeral": {
+    "text": "16",
+    "at": 17.13
+   },
+   "to": 22.55
+  },
+  {
+   "type": "typo",
+   "from": 22.55,
+   "bg": "light",
+   "speaker": "tv",
+   "name": false,
+   "block": {
+    "x": 96,
+    "y": 1010,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "So",
+        "at": 22.75,
+        "end": 23.35
+       },
+       {
+        "text": "don't",
+        "at": 23.35,
+        "end": 23.67
+       },
+       {
+        "text": "tell",
+        "at": 23.67,
+        "end": 23.87
+       },
+       {
+        "text": "me",
+        "at": 23.87,
+        "end": 24.03
+       },
+       {
+        "text": "what",
+        "at": 24.03,
+        "end": 24.19
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "drugs",
+        "at": 24.19,
+        "end": 24.45
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "are",
+        "at": 24.45,
+        "end": 24.65
+       },
+       {
+        "text": "doing",
+        "at": 24.65,
+        "end": 24.83
+       },
+       {
+        "text": "to",
+        "at": 24.83,
+        "end": 25.05
+       },
+       {
+        "text": "you,",
+        "at": 25.05,
+        "end": 25.19
+       },
+       {
+        "text": "bro",
+        "at": 25.31,
+        "end": 25.49
+       }
+      ],
+      "size": "s",
+      "indent": 300
+     }
+    ]
+   },
+   "to": 25.65
+  },
+  {
+   "type": "typo",
+   "from": 25.65,
+   "bg": "lead",
+   "speaker": "hidden",
+   "name": false,
+   "block": {
+    "x": 96,
+    "y": 720,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "And",
+        "at": 25.83,
+        "end": 26.41
+       },
+       {
+        "text": "we",
+        "at": 26.41,
+        "end": 26.51
+       },
+       {
+        "text": "want",
+        "at": 26.51,
+        "end": 26.67
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "victory",
+        "at": 26.67,
+        "end": 27.03
+       }
+      ],
+      "size": "xxl"
+     },
+     {
+      "w": [
+       {
+        "text": "bro",
+        "at": 27.03,
+        "end": 27.41
+       }
+      ],
+      "size": "m",
+      "indent": 560
+     }
+    ]
+   },
+   "to": 27.97
+  },
+  {
+   "type": "plane",
+   "from": 27.97,
+   "bg": "lead",
+   "speaker": "hidden",
+   "name": false,
+   "block": {
+    "x": 96,
+    "y": 330,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "And",
+        "at": 28.17,
+        "end": 28.75
+       },
+       {
+        "text": "we",
+        "at": 28.75,
+        "end": 28.85
+       },
+       {
+        "text": "want",
+        "at": 28.85,
+        "end": 29.03
+       },
+       {
+        "text": "victory",
+        "at": 29.03,
+        "end": 29.33
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "within",
+        "at": 29.33,
+        "end": 29.57
+       },
+       {
+        "text": "the",
+        "at": 29.57,
+        "end": 29.73
+       },
+       {
+        "text": "Muslim",
+        "at": 29.73,
+        "end": 30.01
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "ummah",
+        "at": 30.01,
+        "end": 30.45
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 30.01,
+    "text": "أُمَّة",
+    "x": 96,
+    "y": 560,
+    "size": 140,
+    "align": "right"
+   },
+   "rows": [
+    {
+     "icon": "bottle",
+     "w": [
+      {
+       "text": "alcoholics.",
+       "at": 7.52,
+       "end": 8.14
+      }
+     ]
+    },
+    {
+     "icon": "car",
+     "w": [
+      {
+       "text": "car",
+       "at": 8.74,
+       "end": 8.94
+      },
+      {
+       "text": "accidents",
+       "at": 8.94,
+       "end": 9.56
+      }
+     ]
+    },
+    {
+     "icon": "pill",
+     "w": [
+      {
+       "text": "overdosing",
+       "at": 10.8,
+       "end": 11.34
+      },
+      {
+       "text": "on",
+       "at": 11.34,
+       "end": 11.54
+      },
+      {
+       "text": "drugs",
+       "at": 11.54,
+       "end": 12.14
+      }
+     ]
+    },
+    {
+     "icon": "syringe",
+     "w": [
+      {
+       "text": "injecting",
+       "at": 13.1,
+       "end": 13.54
+      },
+      {
+       "text": "drugs",
+       "at": 13.54,
+       "end": 14.28
+      }
+     ]
+    }
+   ],
+   "strikeAt": 29.03,
+   "to": 31.15
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0,
+   "b": 14.5,
+   "off": 0
+  },
+  {
+   "a": 16.85,
+   "b": 28,
+   "off": 14.5
+  },
+  {
+   "a": 37.1,
+   "b": 42,
+   "off": 25.65
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "whoosh",
+   "at": 4.7,
+   "gain": -2
+  },
+  {
+   "file": "whoosh",
+   "at": 6.48,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 7.46,
+   "gain": -6
+  },
+  {
+   "file": "swish",
+   "at": 8.68,
+   "gain": -6
+  },
+  {
+   "file": "swish",
+   "at": 10.74,
+   "gain": -6
+  },
+  {
+   "file": "swish",
+   "at": 13.04,
+   "gain": -6
+  },
+  {
+   "file": "whoosh",
+   "at": 14.44,
+   "gain": -2
+  },
+  {
+   "file": "whoosh",
+   "at": 22.49,
+   "gain": -2
+  },
+  {
+   "file": "whoosh",
+   "at": 25.59,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 27.91,
+   "gain": -2
+  },
+  {
+   "file": "riser",
+   "at": 29.42,
+   "gain": -4
+  }
+ ]
+}

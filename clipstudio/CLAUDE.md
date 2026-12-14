@@ -35,3 +35,10 @@ Anlass: Ein Bekannter fand den Ayman-Clip "merkt man voll, ist von KI, bisschen 
 - **Ton:** ca. 8-12 SFX pro 30 s, leiser, nur Szenenwechsel und 2-3 Schluesselmomente.
 - **Marke/Ende:** nahtloser Loop, kein Abspann, kein Logo im Bild. Rednername 2-3 s am Anfang am Rahmen, dann weg.
 - **Vorgehen:** Ayman nicht neu bauen; naechster Clip direkt im Stil v2.
+
+## Technik Stil v2 (ab ayman-2)
+- `clip.mjs` mit `version: 2`: `segments` (Quellzeiten, mehrere Schnitte), `lead` (Leitfarbe), `scenes` vom Typ `typo` | `ledger` | `band` | `plane`; Woerter als Indizes in `words.json`. Woerter ausserhalb der Segmente fallen weg.
+- Zeitplan/Schnitt: `scripts/v2.mjs` (Umrechnung Quellzeit -> Videozeit, Szene beginnt genau am Schnitt, wenn dort ein Segment anfaengt; Klangplan ~12 pro 30 s). Komposition `ClipV2` (`src/v2/`).
+- Rednerbild je Szene fest: `frame`, `small`, `band` (volle Breite), `tv` (gezeichneter Monitor), `hidden`.
+- Bei unklarem Ton mit `medium.en` transkribieren: `python3 clipstudio/scripts/transcribe.py <video> <words.json> medium.en`.
+- Schriften: Inter Tight 400/500/700/800 normal+kursiv (latin + latin-ext fuer ā/ī/ū).

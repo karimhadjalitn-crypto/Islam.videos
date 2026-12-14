@@ -1,0 +1,70 @@
+// Stil v2: Zeitplan aus mehreren Schnitt-Segmenten. Woerter werden von Quellzeit auf Videozeit umgerechnet,
+// Szenen bekommen ihre Woerter mit Zeiten, dazu ein sparsamer Klangplan (ca. 8-12 Klaenge pro 30 s).
+export const TAIL = 0.6, ECHO = 0.5, RISER = 1.73;
+
+export function segmentMap(segments) {
+  let off = 0;
+  const segs = segments.map(([a, b]) => { const s = { a, b, off }; off += b - a; return s; });
+  const speechEnd = off;
+  const out = (t) => { const s = segs.find((x) => t >= x.a - 1e-6 && t < x.b); return s ? +(s.off + t - s.a).toFixed(3) : null; };
+  return { segs, speechEnd, out };
+}
+
+export function buildTimelineV2(clip, raw) {
+  const { segs, speechEnd, out } = segmentMap(clip.segments);
+  const total = +(speechEnd + TAIL).toFixed(3);
+  const W = (i) => {
+    const at = out(raw[i].start);
+    if (at === null) throw new Error(`Wort ${i} ("${raw[i].text}") liegt ausserhalb der Segmente`);
+    return { text: clip.replace?.[i] ?? raw[i].text, at: i === 0 ? 0 : at, end: out(Math.min(raw[i].end, segs.find((s) => raw[i].start >= s.a && raw[i].start < s.b).b - 0.001)) };
+  };
+  const ws = (arr) => arr.map(W);
+  const segStarts = segs.map((s) => s.a);
+  const scenes = clip.scenes.map((s, k) => {
+    // Szene beginnt kurz vor ihrem ersten Wort; beginnt dort ein neues Segment, genau am Schnitt (verdeckt den Sprung im Bild)
+    const firstRaw = raw[s.start].start;
+    const segHit = segStarts.findIndex((a) => Math.abs(a - firstRaw) < 0.6 && a <= firstRaw);
+    const from = k === 0 ? 0 : segHit > 0 ? out(segStarts[segHit]) : +(out(firstRaw) - 0.2).toFixed(3);
+    const o = { type: s.type, from, bg: s.bg, speaker: s.speaker ?? "hidden", name: !!s.name };
+    if (s.block) o.block = { ...s.block, lines: s.block.lines.map((l) => ({ ...l, w: ws(l.w) })) };
+    if (s.arabic) o.arabic = { ...s.arabic, at: W(s.arabic.at).at, translit: s.arabic.translit ? ws(s.arabic.translit) : undefined };
+    if (s.header) o.header = ws(s.header);
+    if (s.rows) o.rows = s.rows.map((r) => ({ icon: r.icon, w: ws(r.w) }));
+    if (s.chunks) o.chunks = s.chunks.map((c) => ({ w: ws(c), keys: c.filter((i) => s.keys?.includes(i)).map((i) => c.indexOf(i)) }));
+    if (s.numeral) o.numeral = { text: s.numeral.text, at: W(s.numeral.at).at };
+    if (s.rowsFrom !== undefined) o.rows = clip.scenes[s.rowsFrom].rows.map((r) => ({ icon: r.icon, w: ws(r.w) }));
+    if (s.strikeAt !== undefined) o.strikeAt = W(s.strikeAt).at;
+    return o;
+  });
+  scenes.forEach((s, k) => { s.to = k + 1 < scenes.length ? scenes[k + 1].from : total; });
+
+  // Klaenge: Boom auf Bild 0 (loest den Riser am Ende auf), Whoosh an harten Szenenwechseln, leise Swishes fuer Listenzeilen
+  const sfx = [];
+  const add = (file, t, gain = 0) => sfx.push({ file, at: Math.max(0, +t.toFixed(3)), gain });
+  add("boom", 0, -3);
+  scenes.forEach((s, k) => {
+    if (k) add(s.bg !== scenes[k - 1].bg ? "whoosh" : "swish", s.from - 0.06, -2);
+    if (s.type === "ledger") s.rows.forEach((r) => add("swish", r.w[0].at - 0.06, -6));
+  });
+  add("riser", total - RISER, -4);
+  return {
+    version: 2, slug: clip.slug, fps: 30, totalSeconds: total, durationInFrames: Math.ceil(total * 30), lead: clip.lead,
+    clipFile: `clips/${clip.slug}.mp4`, speaker: clip.speaker, scenes, loop: { mode: "echo", echoSeconds: ECHO },
+    segments: segs, sfx: sfx.sort((a, b) => a.at - b.at),
+  };
+}
+
+// ffmpeg-Argumente fuer den Schnitt: Bild und Ton je Segment, letztes Bild um TAIL verlaengert (eingefroren, falls die Quelle endet)
+export function cutArgs(clip, videoOut, audioOut) {
+  const { segs, speechEnd } = segmentMap(clip.segments);
+  const n = segs.length, F = 0.025;
+  const vf = segs.map((s, i) => `[0:v]trim=${s.a}:${i === n - 1 ? s.b + TAIL : s.b},setpts=PTS-STARTPTS[v${i}]`);
+  vf.push(`${segs.map((_, i) => `[v${i}]`).join("")}concat=n=${n}:v=1:a=0,scale=1280:720,fps=30,tpad=stop_mode=clone:stop_duration=${TAIL},trim=0:${(speechEnd + TAIL).toFixed(3)}[v]`);
+  const af = segs.map((s, i) => `[0:a]atrim=${s.a}:${s.b},asetpts=PTS-STARTPTS,afade=t=in:d=${F},afade=t=out:st=${(s.b - s.a - F).toFixed(3)}:d=${F}[a${i}]`);
+  af.push(`${segs.map((_, i) => `[a${i}]`).join("")}concat=n=${n}:v=0:a=1,afade=t=out:st=${(speechEnd - 0.15).toFixed(3)}:d=0.15[a]`);
+  return {
+    video: ["-y", "-v", "error", "-i", clip.input, "-filter_complex", vf.join(";"), "-map", "[v]", "-an", "-c:v", "libx264", "-crf", "17", "-g", "1", "-bf", "0", "-pix_fmt", "yuv420p", videoOut],
+    audio: ["-y", "-v", "error", "-i", clip.input, "-filter_complex", af.join(";"), "-map", "[a]", "-ar", "48000", audioOut],
+    speechEnd, total: speechEnd + TAIL,
+  };
+}

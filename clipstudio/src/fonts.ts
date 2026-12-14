@@ -13,6 +13,7 @@ const pair = (family: string, base: string, w: string, s: "normal" | "italic") =
 export const fontsReady = Promise.all([
   face("Amiri Quran", "amiri-quran-arabic-400-normal", "400", "normal"),
   ...["500", "700", "800", "900"].flatMap((w) => pair("Inter", "inter", w, "normal")),
+  ...["400", "500", "700", "800"].flatMap((w) => [...pair("Inter Tight", "inter-tight", w, "normal"), ...pair("Inter Tight", "inter-tight", w, "italic")]),
   ...pair("Cormorant Garamond", "cormorant-garamond", "600", "normal"),
   ...["500", "600", "700"].flatMap((w) => pair("Cormorant Garamond", "cormorant-garamond", w, "italic")),
 ]);
