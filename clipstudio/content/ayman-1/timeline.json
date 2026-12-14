@@ -1,0 +1,1092 @@
+{
+ "slug": "ayman-1",
+ "fps": 30,
+ "lead": 0,
+ "totalSeconds": 31.8,
+ "durationInFrames": 954,
+ "accent": "#0F766E",
+ "clipFile": "clips/ayman-1.mp4",
+ "speaker": "AKHI AYMAN",
+ "source": "Clip: Akhi Ayman",
+ "shots": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.65,
+   "first": true,
+   "last": false,
+   "subs": false,
+   "lines": [
+    {
+     "words": [
+      {
+       "text": "I'm",
+       "at": 0,
+       "key": false
+      }
+     ],
+     "size": 84,
+     "key": false
+    },
+    {
+     "words": [
+      {
+       "text": "tired",
+       "at": 0.3,
+       "key": false
+      }
+     ],
+     "size": 240,
+     "key": true
+    },
+    {
+     "words": [
+      {
+       "text": "of",
+       "at": 0.56,
+       "key": false
+      },
+      {
+       "text": "it",
+       "at": 0.8,
+       "key": false
+      },
+      {
+       "text": "bro,",
+       "at": 1,
+       "key": false
+      }
+     ],
+     "size": 100,
+     "key": false
+    }
+   ]
+  },
+  {
+   "type": "better",
+   "from": 2.65,
+   "to": 4.63,
+   "first": false,
+   "last": false,
+   "subs": false,
+   "top": [
+    {
+     "text": "brothers",
+     "at": 2.9,
+     "key": false
+    },
+    {
+     "text": "think",
+     "at": 2.9,
+     "key": false
+    },
+    {
+     "text": "they're",
+     "at": 3.12,
+     "key": false
+    }
+   ],
+   "big": {
+    "text": "better",
+    "at": 3.46,
+    "key": true
+   },
+   "bottom": [
+    {
+     "text": "than",
+     "at": 3.46,
+     "key": false
+    },
+    {
+     "text": "one",
+     "at": 3.62,
+     "key": false
+    },
+    {
+     "text": "another.",
+     "at": 3.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "type": "bento",
+   "from": 4.63,
+   "to": 14.89,
+   "first": false,
+   "last": false,
+   "subs": true,
+   "intro": [
+    {
+     "text": "Look",
+     "at": 4.88,
+     "key": false
+    },
+    {
+     "text": "around",
+     "at": 5,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "at": 5.36,
+     "key": false
+    }
+   ],
+   "tilesAt": 6.13,
+   "tiles": [
+    {
+     "word": 18,
+     "label": "DARK SKINNED",
+     "swatch": [
+      "#2E1C12",
+      "#5C3A25"
+     ],
+     "ink": "#FFFFFF",
+     "at": 7.04
+    },
+    {
+     "word": 23,
+     "label": "LIGHT SKINNED",
+     "swatch": [
+      "#B98557",
+      "#D9AE84"
+     ],
+     "ink": "#1A1208",
+     "at": 8.34
+    },
+    {
+     "word": 28,
+     "label": "PALE",
+     "swatch": [
+      "#EFD7C0",
+      "#FBEDE0"
+     ],
+     "ink": "#1A1208",
+     "at": 10.28
+    },
+    {
+     "word": 36,
+     "label": "DIFFERENT CULTURE",
+     "icon": "globe",
+     "ink": "#FFFFFF",
+     "at": 13.8
+    }
+   ]
+  },
+  {
+   "type": "united",
+   "from": 14.89,
+   "to": 20.87,
+   "first": false,
+   "last": false,
+   "subs": true,
+   "head": [
+    {
+     "text": "but",
+     "at": 15.14,
+     "key": false
+    },
+    {
+     "text": "every",
+     "at": 15.7,
+     "key": false
+    },
+    {
+     "text": "single",
+     "at": 16.06,
+     "key": false
+    },
+    {
+     "text": "one",
+     "at": 16.34,
+     "key": false
+    },
+    {
+     "text": "of",
+     "at": 16.58,
+     "key": false
+    },
+    {
+     "text": "us",
+     "at": 16.72,
+     "key": false
+    },
+    {
+     "text": "we",
+     "at": 16.88,
+     "key": false
+    },
+    {
+     "text": "are",
+     "at": 17.04,
+     "key": false
+    }
+   ],
+   "key": {
+    "text": "united",
+    "at": 17.18,
+    "key": true
+   },
+   "arabicAt": 17.94,
+   "arabic": "لَا إِلَٰهَ إِلَّا ٱللَّهُ مُحَمَّدٌ رَسُولُ ٱللَّهِ",
+   "colors": [
+    "#5C3A25",
+    "#C9935F",
+    "#F4DFCB",
+    "#4338CA"
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 20.87,
+   "to": 28.31,
+   "first": false,
+   "last": false,
+   "subs": false,
+   "chips": [
+    {
+     "label": "CULTURE",
+     "at": 21.7
+    },
+    {
+     "label": "TEXTURE",
+     "at": 23.64
+    },
+    {
+     "label": "SKIN TONE",
+     "at": 25.5
+    }
+   ],
+   "lead": [
+    {
+     "text": "you",
+     "at": 26.08,
+     "key": false
+    },
+    {
+     "text": "think",
+     "at": 26.28,
+     "key": false
+    },
+    {
+     "text": "you're",
+     "at": 26.54,
+     "key": false
+    }
+   ],
+   "big": {
+    "text": "better",
+    "at": 26.94,
+    "key": true
+   },
+   "strikeAt": 27.14,
+   "tail": [
+    {
+     "text": "than",
+     "at": 26.98,
+     "key": false
+    },
+    {
+     "text": "the",
+     "at": 27.14,
+     "key": false
+    },
+    {
+     "text": "brother",
+     "at": 27.3,
+     "key": false
+    },
+    {
+     "text": "sitting",
+     "at": 27.44,
+     "key": false
+    },
+    {
+     "text": "next",
+     "at": 27.76,
+     "key": false
+    },
+    {
+     "text": "to",
+     "at": 28.04,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "at": 28.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "type": "impact",
+   "from": 28.31,
+   "to": 31.8,
+   "first": false,
+   "last": true,
+   "subs": false,
+   "lead": [
+    {
+     "text": "my",
+     "at": 28.56,
+     "key": false
+    },
+    {
+     "text": "brother",
+     "at": 28.74,
+     "key": false
+    },
+    {
+     "text": "let",
+     "at": 28.98,
+     "key": false
+    },
+    {
+     "text": "me",
+     "at": 29.2,
+     "key": false
+    },
+    {
+     "text": "give",
+     "at": 29.36,
+     "key": false
+    },
+    {
+     "text": "you",
+     "at": 29.5,
+     "key": false
+    },
+    {
+     "text": "a",
+     "at": 29.68,
+     "key": false
+    }
+   ],
+   "hits": [
+    {
+     "text": "big",
+     "at": 29.82,
+     "key": true
+    },
+    {
+     "text": "wake",
+     "at": 30.14,
+     "key": true
+    },
+    {
+     "text": "up",
+     "at": 30.38,
+     "key": true
+    },
+    {
+     "text": "call.",
+     "at": 30.56,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "subs": [
+  {
+   "words": [
+    {
+     "text": "I'm",
+     "at": 0,
+     "key": false
+    },
+    {
+     "text": "tired",
+     "at": 0.3,
+     "key": false
+    },
+    {
+     "text": "of",
+     "at": 0.56,
+     "key": false
+    },
+    {
+     "text": "it",
+     "at": 0.8,
+     "key": false
+    },
+    {
+     "text": "bro,",
+     "at": 1,
+     "key": false
+    }
+   ],
+   "from": 0,
+   "to": 2.85
+  },
+  {
+   "words": [
+    {
+     "text": "brothers",
+     "at": 2.9,
+     "key": false
+    },
+    {
+     "text": "think",
+     "at": 2.9,
+     "key": false
+    },
+    {
+     "text": "they're",
+     "at": 3.12,
+     "key": false
+    },
+    {
+     "text": "better",
+     "at": 3.46,
+     "key": true
+    },
+    {
+     "text": "than",
+     "at": 3.46,
+     "key": false
+    },
+    {
+     "text": "one",
+     "at": 3.62,
+     "key": false
+    },
+    {
+     "text": "another.",
+     "at": 3.76,
+     "key": false
+    }
+   ],
+   "from": 2.85,
+   "to": 4.83
+  },
+  {
+   "words": [
+    {
+     "text": "Look",
+     "at": 4.88,
+     "key": false
+    },
+    {
+     "text": "around",
+     "at": 5,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "at": 5.36,
+     "key": false
+    }
+   ],
+   "from": 4.83,
+   "to": 6.23
+  },
+  {
+   "words": [
+    {
+     "text": "some",
+     "at": 6.28,
+     "key": false
+    },
+    {
+     "text": "brothers",
+     "at": 6.52,
+     "key": false
+    },
+    {
+     "text": "are",
+     "at": 6.8,
+     "key": false
+    },
+    {
+     "text": "dark",
+     "at": 7.04,
+     "key": true
+    },
+    {
+     "text": "skinned,",
+     "at": 7.32,
+     "key": true
+    }
+   ],
+   "from": 6.23,
+   "to": 7.73
+  },
+  {
+   "words": [
+    {
+     "text": "some",
+     "at": 7.78,
+     "key": false
+    },
+    {
+     "text": "brothers",
+     "at": 7.9,
+     "key": false
+    },
+    {
+     "text": "are",
+     "at": 8.16,
+     "key": false
+    },
+    {
+     "text": "light",
+     "at": 8.34,
+     "key": true
+    },
+    {
+     "text": "skinned,",
+     "at": 8.56,
+     "key": true
+    }
+   ],
+   "from": 7.73,
+   "to": 9.51
+  },
+  {
+   "words": [
+    {
+     "text": "some",
+     "at": 9.56,
+     "key": false
+    },
+    {
+     "text": "brothers",
+     "at": 9.8,
+     "key": false
+    },
+    {
+     "text": "are",
+     "at": 10.1,
+     "key": false
+    },
+    {
+     "text": "pale",
+     "at": 10.28,
+     "key": true
+    },
+    {
+     "text": "like",
+     "at": 10.5,
+     "key": false
+    },
+    {
+     "text": "me,",
+     "at": 10.76,
+     "key": false
+    }
+   ],
+   "from": 9.51,
+   "to": 12.55
+  },
+  {
+   "words": [
+    {
+     "text": "some",
+     "at": 12.6,
+     "key": false
+    },
+    {
+     "text": "brothers",
+     "at": 12.98,
+     "key": false
+    },
+    {
+     "text": "come",
+     "at": 13.26,
+     "key": false
+    },
+    {
+     "text": "from",
+     "at": 13.5,
+     "key": false
+    },
+    {
+     "text": "a",
+     "at": 13.66,
+     "key": false
+    },
+    {
+     "text": "different",
+     "at": 13.8,
+     "key": false
+    },
+    {
+     "text": "culture",
+     "at": 14.06,
+     "key": false
+    }
+   ],
+   "from": 12.55,
+   "to": 15.09
+  },
+  {
+   "words": [
+    {
+     "text": "but",
+     "at": 15.14,
+     "key": false
+    },
+    {
+     "text": "every",
+     "at": 15.7,
+     "key": false
+    },
+    {
+     "text": "single",
+     "at": 16.06,
+     "key": false
+    },
+    {
+     "text": "one",
+     "at": 16.34,
+     "key": false
+    },
+    {
+     "text": "of",
+     "at": 16.58,
+     "key": false
+    },
+    {
+     "text": "us",
+     "at": 16.72,
+     "key": false
+    }
+   ],
+   "from": 15.09,
+   "to": 16.83
+  },
+  {
+   "words": [
+    {
+     "text": "we",
+     "at": 16.88,
+     "key": false
+    },
+    {
+     "text": "are",
+     "at": 17.04,
+     "key": false
+    },
+    {
+     "text": "united",
+     "at": 17.18,
+     "key": true
+    },
+    {
+     "text": "upon",
+     "at": 17.62,
+     "key": false
+    }
+   ],
+   "from": 16.83,
+   "to": 17.89
+  },
+  {
+   "words": [
+    {
+     "text": "lā ilāha",
+     "at": 17.94,
+     "key": false
+    },
+    {
+     "text": "illā Allāh",
+     "at": 18.44,
+     "key": false
+    },
+    {
+     "text": "and",
+     "at": 18.6,
+     "key": false
+    },
+    {
+     "text": "Muhammad",
+     "at": 18.86,
+     "key": false
+    },
+    {
+     "text": "rasūlullāh.",
+     "at": 19.2,
+     "key": false
+    }
+   ],
+   "from": 17.89,
+   "to": 21.07
+  },
+  {
+   "words": [
+    {
+     "text": "So",
+     "at": 21.12,
+     "key": false
+    },
+    {
+     "text": "if",
+     "at": 21.42,
+     "key": false
+    },
+    {
+     "text": "your",
+     "at": 21.54,
+     "key": false
+    },
+    {
+     "text": "culture",
+     "at": 21.7,
+     "key": false
+    }
+   ],
+   "from": 21.07,
+   "to": 22.15
+  },
+  {
+   "words": [
+    {
+     "text": "or",
+     "at": 22.2,
+     "key": false
+    },
+    {
+     "text": "your",
+     "at": 23.32,
+     "key": false
+    },
+    {
+     "text": "texture",
+     "at": 23.64,
+     "key": false
+    },
+    {
+     "text": "or",
+     "at": 24.44,
+     "key": false
+    },
+    {
+     "text": "your",
+     "at": 25.26,
+     "key": false
+    },
+    {
+     "text": "skin",
+     "at": 25.5,
+     "key": false
+    },
+    {
+     "text": "tone",
+     "at": 25.82,
+     "key": false
+    }
+   ],
+   "from": 22.15,
+   "to": 26.03
+  },
+  {
+   "words": [
+    {
+     "text": "you",
+     "at": 26.08,
+     "key": false
+    },
+    {
+     "text": "think",
+     "at": 26.28,
+     "key": false
+    },
+    {
+     "text": "you're",
+     "at": 26.54,
+     "key": false
+    },
+    {
+     "text": "better",
+     "at": 26.94,
+     "key": true
+    },
+    {
+     "text": "than",
+     "at": 26.98,
+     "key": false
+    }
+   ],
+   "from": 26.03,
+   "to": 27.09
+  },
+  {
+   "words": [
+    {
+     "text": "the",
+     "at": 27.14,
+     "key": false
+    },
+    {
+     "text": "brother",
+     "at": 27.3,
+     "key": false
+    },
+    {
+     "text": "sitting",
+     "at": 27.44,
+     "key": false
+    },
+    {
+     "text": "next",
+     "at": 27.76,
+     "key": false
+    },
+    {
+     "text": "to",
+     "at": 28.04,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "at": 28.28,
+     "key": false
+    }
+   ],
+   "from": 27.09,
+   "to": 28.51
+  },
+  {
+   "words": [
+    {
+     "text": "my",
+     "at": 28.56,
+     "key": false
+    },
+    {
+     "text": "brother",
+     "at": 28.74,
+     "key": false
+    },
+    {
+     "text": "let",
+     "at": 28.98,
+     "key": false
+    },
+    {
+     "text": "me",
+     "at": 29.2,
+     "key": false
+    },
+    {
+     "text": "give",
+     "at": 29.36,
+     "key": false
+    },
+    {
+     "text": "you",
+     "at": 29.5,
+     "key": false
+    }
+   ],
+   "from": 28.51,
+   "to": 29.63
+  },
+  {
+   "words": [
+    {
+     "text": "a",
+     "at": 29.68,
+     "key": false
+    },
+    {
+     "text": "big",
+     "at": 29.82,
+     "key": true
+    },
+    {
+     "text": "wake",
+     "at": 30.14,
+     "key": true
+    },
+    {
+     "text": "up",
+     "at": 30.38,
+     "key": true
+    },
+    {
+     "text": "call.",
+     "at": 30.56,
+     "key": true
+    }
+   ],
+   "from": 29.63,
+   "to": 31.8
+  }
+ ],
+ "speakerKeys": [
+  {
+   "t": 0,
+   "s": "hero",
+   "dur": 0
+  },
+  {
+   "t": 2.65,
+   "s": "pip",
+   "dur": 0.45
+  },
+  {
+   "t": 4.63,
+   "s": "hidden",
+   "dur": 0.45
+  },
+  {
+   "t": 10.35,
+   "s": "tile",
+   "dur": 0.35
+  },
+  {
+   "t": 12.4,
+   "s": "hidden",
+   "dur": 0.35
+  },
+  {
+   "t": 14.89,
+   "s": "hidden",
+   "dur": 0.45
+  },
+  {
+   "t": 20.87,
+   "s": "hero",
+   "dur": 0.45
+  },
+  {
+   "t": 28.31,
+   "s": "small",
+   "dur": 0.45
+  },
+  {
+   "t": 29.37,
+   "s": "hidden",
+   "dur": 0.4,
+   "tilt": 50
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0
+  },
+  {
+   "file": "swish",
+   "at": 0.25
+  },
+  {
+   "file": "whoosh",
+   "at": 2.6
+  },
+  {
+   "file": "boom",
+   "at": 3.44
+  },
+  {
+   "file": "pop",
+   "at": 3.56
+  },
+  {
+   "file": "whoosh",
+   "at": 4.58
+  },
+  {
+   "file": "swish",
+   "at": 4.96
+  },
+  {
+   "file": "swish",
+   "at": 5.32
+  },
+  {
+   "file": "swish",
+   "at": 6.13
+  },
+  {
+   "file": "pop",
+   "at": 7.01
+  },
+  {
+   "file": "pop",
+   "at": 8.31
+  },
+  {
+   "file": "pop",
+   "at": 10.25
+  },
+  {
+   "file": "pop",
+   "at": 10.35
+  },
+  {
+   "file": "pop",
+   "at": 13.77
+  },
+  {
+   "file": "whoosh",
+   "at": 14.84
+  },
+  {
+   "file": "riser",
+   "at": 15.45
+  },
+  {
+   "file": "boom",
+   "at": 17.16
+  },
+  {
+   "file": "swish",
+   "at": 17.94
+  },
+  {
+   "file": "whoosh",
+   "at": 20.82
+  },
+  {
+   "file": "swish",
+   "at": 21.62
+  },
+  {
+   "file": "swish",
+   "at": 23.56
+  },
+  {
+   "file": "swish",
+   "at": 25.42
+  },
+  {
+   "file": "boom",
+   "at": 26.92
+  },
+  {
+   "file": "whoosh",
+   "at": 27.14
+  },
+  {
+   "file": "whoosh",
+   "at": 28.26
+  },
+  {
+   "file": "riser",
+   "at": 28.41
+  },
+  {
+   "file": "pop",
+   "at": 29.8
+  },
+  {
+   "file": "boom",
+   "at": 30.12
+  },
+  {
+   "file": "pop",
+   "at": 30.36
+  },
+  {
+   "file": "pop",
+   "at": 30.54
+  }
+ ]
+}

@@ -6,4 +6,6 @@ out/
 .remotion/
 cache/
 .DS_Store
-public/clips/
+clipstudio/public/clips/
+clipstudio/output/
+clipstudio/out/

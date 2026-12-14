@@ -1,0 +1,21 @@
+# Clip-Studio (Redner-Clips)
+
+Getrennt von der ElevenLabs-Pipeline im Hauptordner. Eigene Skripte, Komposition, Schriften, SFX und Ausgabe. Nichts von hier in `src/`/`scripts/` des Hauptordners einbauen und umgekehrt.
+
+## Idee (Karim, 2026-12-14)
+Englische Clips grosser Redner/Gelehrter (Erlaubnis laut Karim geklaert). Redner laeuft in einem Rahmen, der wandert, schrumpft, verschwindet und wiederkommt; dazwischen After-Effects-artige Motion-Grafik: kinetische Typografie (einzelne Woerter riesig, Slam/Skalierung/Unschaerfe), Kamera immer in Bewegung, 3D-geneigte Kachelraster, Formen, die verschmelzen, Ringe, Beben, Blitz. Nicht "nur Untertitel". Referenzen: Apple-Motion-Stil und Widget-Bento mit 3D-Kamerafahrt (nicht kopieren, nur die Art).
+
+## Ablauf
+1. Clip von Karim (Datei) -> `content/<slug>/clip.mjs` anlegen (input, cut, speaker, source).
+2. `node clipstudio/scripts/make.mjs <slug> --only transkript` (faster-whisper small.en lokal; braucht huggingface.co-Hosts) -> Woerter mit Indizes lesen.
+3. Szenenplan in `clip.mjs` schreiben (Wort-Indizes): Szenentypen `hook`, `better` (Schluesselwort + Balken-Wettlauf), `bento` (3D-Kachelraster), `united` (Kreise verschmelzen + Ring + Arabisch), `chips` (Begriffe als Kapseln + Durchstreichen), `impact` (Aufbau + Einschlag). Neue Typen in `src/Shots.tsx` ergaenzen, wenn ein Clip es braucht. Fehlhoerungen per `replace` korrigieren.
+4. `node clipstudio/scripts/make.mjs <slug>` -> Schnitt, Zeitplan, Mix, Render, Pruefung (Loop-Naht, Flackern, Lautheit), Bericht. Ausgabe in `clipstudio/output/<slug>/` (nicht im Git, fremdes Material; ebenso `public/clips/`).
+
+## Regeln
+- Authentizitaet wie im Hauptprojekt: zitierte Verse/Hadithe vor dem Bau gegen die Quelle pruefen (Hadith nur Sahih/Hasan), sonst Stelle schneiden oder Clip ablehnen. Drohungen/Beleidigungen/unklare Stellen rausschneiden.
+- Keine Personen-Darstellungen in Grafiken (nur abstrakte Formen), keine Propheten/Sahaba/Engel.
+- Clip-Bild mit `-g 1 -bf 0` kodieren (sonst Render-Aussetzer im Videofenster). Kein `blur(0px)` stehen lassen (Helfer `blur()` in `src/lib.ts`).
+- SFX nur whoosh, swish, pop, boom, riser (chime/sparkle/thud/tick klingen nach Rassel).
+- Render: `npx remotion render clipstudio/src/index.ts Clip ... --public-dir=clipstudio/public` (macht make.mjs).
+- Render mit `--concurrency=1` (macht make.mjs): bei paralleler Darstellung fehlten in Einzelbildern ganze Ebenen (3D-Kachelraster, Untertitel) oder Kachel-Muell erschien; mit einer Instanz 0 Ausreisser.
+- Look: After-Effects-Art (kinetische Schrift, Wort-Slams, 3D-Kamerafahrten, erklaerende Grafiken, Redner ein-/ausblenden), alle 1-3 s ein neues Bild mit Klang. Farben hell und kuehl: Off-White-Grund, Marineblau-Schrift, Petrol #0F766E, Indigo #4338CA, Mint #5EEAD4. Kein Dunkel+Gold/Orange (wirkt wie Claude-Branding, Karim 2026-12-14).

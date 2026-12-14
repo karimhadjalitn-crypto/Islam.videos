@@ -17,8 +17,6 @@ import fixtureA from "../content/al-ikhlas-a/timeline.json";
 import { VideoGeneric, TimelineA } from "./VideoGeneric";
 import { VideoB, TimelineB } from "./VideoB";
 import fixtureB from "../content/al-asr/timeline.json";
-import { VideoC, TimelineC } from "./VideoC";
-import fixtureC from "../content/ayman-1/timeline.json";
 
 void fontsReady;
 const accent = accents.gold;
@@ -90,17 +88,6 @@ export const Root: React.FC = () => (
       defaultProps={{ tl: fixtureB as unknown as TimelineB }}
       calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineB }).tl.durationInFrames })}
       component={({ tl }: { tl: TimelineB }) => <VideoB tl={tl} />}
-    />
-    {/* Format C: Redner-Clip (scripts/make-clip.mjs) */}
-    <Composition
-      id="Video-clip"
-      width={W}
-      height={H}
-      fps={FPS}
-      durationInFrames={fixtureC.durationInFrames}
-      defaultProps={{ tl: fixtureC as unknown as TimelineC }}
-      calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineC }).tl.durationInFrames })}
-      component={({ tl }: { tl: TimelineC }) => <VideoC tl={tl} />}
     />
     <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
     <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />

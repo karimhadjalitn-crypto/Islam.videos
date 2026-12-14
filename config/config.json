@@ -57,19 +57,6 @@
         "min": 80,
         "max": 112
       }
-    },
-    "C": {
-      "duration": {
-        "targetMin": 20,
-        "targetMax": 60,
-        "hardMin": 15,
-        "hardMax": 90
-      },
-      "wordBudget": {
-        "min": 0,
-        "max": 999
-      },
-      "_note": "Format C: Redner-Clip mit Untertiteln, Laenge richtet sich nach dem Clip"
     }
   }
 }
