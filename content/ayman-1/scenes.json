@@ -1,0 +1,101 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "c0",
+   "from": 0.1,
+   "to": 2.75,
+   "religious": false
+  },
+  {
+   "id": "c1",
+   "from": 2.95,
+   "to": 4.73,
+   "religious": false
+  },
+  {
+   "id": "c2",
+   "from": 4.93,
+   "to": 6.13,
+   "religious": false
+  },
+  {
+   "id": "c3",
+   "from": 6.33,
+   "to": 7.63,
+   "religious": false
+  },
+  {
+   "id": "c4",
+   "from": 7.83,
+   "to": 9.41,
+   "religious": false
+  },
+  {
+   "id": "c5",
+   "from": 9.61,
+   "to": 12.45,
+   "religious": false
+  },
+  {
+   "id": "c6",
+   "from": 12.65,
+   "to": 14.99,
+   "religious": false
+  },
+  {
+   "id": "c7",
+   "from": 15.19,
+   "to": 16.73,
+   "religious": false
+  },
+  {
+   "id": "c8",
+   "from": 16.93,
+   "to": 17.79,
+   "religious": true
+  },
+  {
+   "id": "c9",
+   "from": 17.99,
+   "to": 20.97,
+   "religious": true
+  },
+  {
+   "id": "c10",
+   "from": 21.17,
+   "to": 22.05,
+   "religious": false
+  },
+  {
+   "id": "c11",
+   "from": 22.25,
+   "to": 25.93,
+   "religious": false
+  },
+  {
+   "id": "c12",
+   "from": 26.13,
+   "to": 26.99,
+   "religious": false
+  },
+  {
+   "id": "c13",
+   "from": 27.19,
+   "to": 28.41,
+   "religious": false
+  },
+  {
+   "id": "c14",
+   "from": 28.61,
+   "to": 29.53,
+   "religious": false
+  },
+  {
+   "id": "c15",
+   "from": 29.73,
+   "to": 31.2,
+   "religious": false
+  }
+ ]
+}

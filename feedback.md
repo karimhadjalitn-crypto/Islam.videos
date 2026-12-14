@@ -61,3 +61,6 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 37. **Format B ("Kino"):** 30-50 s, eine Kernfrage. Rollen: hook (1+), reveal, scholar/verses/insight/list, close. Hook-Zeile steht ab Frame 0 komplett im Bild (Sprecher-Fortschritt nur ueber Aufhellen, Grundhelligkeit 62 %). Sure als ruhiges Dokument, der gesprochene Vers leuchtet, die uebrigen stehen bei ~28 %. Keine Karten/Chips/Diagramme. Eigener Hintergrund (Licht, Staub, Vignette, Filmkorn; public/grain.png), kein Canva.
 38. **Loop per Echo:** letzte 0,5 s blenden die erste Hook-Zeile im Zustand t=0 ein (Bild am Ende = Bild am Anfang), Boom auf Frame 0 loest den Riser am Ende auf. Der letzte Satz braucht keine gesprochene Bruecke (loop.mode "echo").
 39. **Aufruf zum Handeln:** Schlussfrage gesprochen ("which one are you missing?") plus Zeile im Bild (format.cta), Nummern 1-4 als Kommentar-Anlass.
+
+## Format C: Redner-Clips (Karims Idee, 2026-12-14)
+40. **Idee:** englische Clips grosser, freigegebener Redner/Gelehrter; Redner laeuft in einem Rahmen oben (nicht in der Geste-Haelfte unten), die Rede wird als grosse Schrift mit leuchtenden Schluesselwoertern und Zusatzbildern unterstuetzt. Karim schickt die Clips als Datei, Erlaubnis ist geklaert, Quellen werden kontrolliert. Erster Prototyp: ayman-1 (Akhi Ayman, 31,8 s).
