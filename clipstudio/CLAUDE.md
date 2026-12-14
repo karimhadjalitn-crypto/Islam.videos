@@ -25,7 +25,7 @@ Englische Clips grosser Redner/Gelehrter (Erlaubnis laut Karim geklaert). Redner
 Anlass: Ein Bekannter fand den Ayman-Clip "merkt man voll, ist von KI, bisschen viel". Referenzen: alle drei von Karim (Apple-Motion, Bento-3D, refined.motion) plus allgemeines Profi-Motion-Design, keine einzelne kopieren.
 - **Untertitel gemischt:** Typo-Block (gesprochene Woerter als Gestaltung: Fuellwoerter klein, Schluesselwoerter gross Bold-Italic, gestapelt), Wort-fuer-Wort ohne Box und ruhige Zeilen wechseln je nach Stelle, auch neben dem Redner. Keine weisse Untertitel-Box.
 - **Redner:** wechselnd - mal in echten Gegenstaenden (Monitor, Fernseher, Handy, Bilderrahmen ...), mal schlichter Rahmen, mal fast Vollbild; aus-/einblenden bleibt.
-- **Bilder:** Linien-Grafik (zeichnet sich), Stockfotos (Pexels, sobald Schluessel da), KI-Bilder (nur wenn sie nicht kuenstlich wirken), 3D-Objekte im Code.
+- **Bilder:** Linien-Grafik (zeichnet sich), KI-Bilder (nur wenn sie nicht kuenstlich wirken), 3D-Objekte im Code. Keine Stockfotos (Pexels wird nicht eingerichtet, Entscheidung Karim 2026-12-14).
 - **Menschen:** nur gesichtslose Silhouetten. Keine Fotos von Gesichtern. Weiter tabu: Propheten, Sahaba, Engel, Darstellung Allahs.
 - **Farbe:** eine kraeftige Leitfarbe pro Video + Weiss/Hellgrau/Marine; harte Wechsel zwischen hellen und vollfarbigen Szenen. Keine Farbwolken/Blobs.
 - **Dichte:** alle 2-3 s ein neues Bild, aber pro Bild EINE Idee und 1-2 Bewegungen. Viel Leerraum, nicht alles mittig.
