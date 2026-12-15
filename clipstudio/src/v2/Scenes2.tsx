@@ -1,15 +1,17 @@
 // Szenen in Stil v2. Jede Szene: eine Idee, 1-2 Bewegungen, harter Schnitt zur naechsten.
 import React from "react";
-import { K, FONT, ARABIC, Bg, bgColor, fg, MAXW } from "./theme2";
+import { K, FONT, ARABIC, SERIF, Bg, bgColor, fg, MAXW } from "./theme2";
 import { TypoBlock, Subs2, Word, Wd2, Line } from "./Type2";
 import { Speaker2, Mode } from "./Speaker2";
 import { LineIcon } from "./Icons2";
-import { r, lin, inOut } from "../lib";
+import { r, lin, inOut, back, blur } from "../lib";
 
 export type Scene2 = {
-  type: "typo" | "ledger" | "band" | "plane"; from: number; to: number; bg: Bg; speaker: Mode; name?: boolean;
+  type: "typo" | "ledger" | "band" | "plane" | "rank"; from: number; to: number; bg: Bg; speaker: Mode; name?: boolean;
+  grade?: "dark" | "light"; fx?: boolean;
+  anchor?: { before: Wd2; w: Wd2[]; sub: Wd2[] };
   block?: { x: number; y: number; lines: Line[] };
-  arabic?: { at: number; text: string; y: number; x?: number; size: number; align?: "left" | "right"; translit?: Wd2[] };
+  arabic?: { at: number; text: string; y: number; x?: number; size: number; align?: "left" | "right"; translit?: Wd2[]; label?: string };
   header?: Wd2[]; rows?: { icon: string; w: Wd2[] }[]; chunks?: { w: Wd2[]; keys: number[] }[];
   numeral?: { text: string; at: number }; strikeAt?: number;
 };
@@ -21,7 +23,8 @@ const Arabic: React.FC<{ t: number; a: NonNullable<Scene2["arabic"]>; color: str
   const right = (a.align ?? "right") === "right";
   return (
     <div style={{ position: "absolute", left: a.x ?? 96, width: MAXW, top: a.y, textAlign: right ? "right" : "left" }}>
-      <div dir="rtl" lang="ar" style={{ display: "inline-block", fontFamily: ARABIC, fontSize: a.size, lineHeight: 1.7, color, clipPath: `inset(-30% 0 -30% ${(1 - k) * 100}%)` }}>{a.text}</div>
+      <div dir="rtl" lang="ar" style={{ display: "inline-block", maxWidth: MAXW, fontFamily: ARABIC, fontSize: a.size, lineHeight: 1.7, color, clipPath: `inset(-30% 0 -30% ${(1 - k) * 100}%)` }}>{a.text}</div>
+      {a.label && <div style={{ marginTop: 18, fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 40, letterSpacing: 0.3, color: soft, opacity: r(t, a.at + 0.4, a.at + 0.9, 0, 1, lin), translate: `0 ${r(t, a.at + 0.4, a.at + 0.9, 12, 0)}px` }}>{a.label}</div>}
       {a.translit && <div style={{ marginTop: 26, fontFamily: FONT, fontSize: 36 }}>{a.translit.map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="s" px={36} color={soft} /></React.Fragment>)}</div>}
     </div>
   );
@@ -31,8 +34,8 @@ const Typo: React.FC<P> = ({ t, s, lead, src, speakerName }) => {
   const ink = fg(s.bg), soft = softOf(s.bg);
   return (
     <>
-      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} name={s.name ? speakerName : undefined} ink={ink} />
-      {s.block && <TypoBlock t={t} {...s.block} ink={ink} lead={s.bg === "light" ? lead : ink} soft={soft} />}
+      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} name={s.name ? speakerName : undefined} ink={ink} grade={s.grade} />
+      {s.block && <TypoBlock t={t} {...s.block} ink={ink} lead={s.bg === "light" || s.fx ? lead : ink} soft={soft} glow={s.fx && s.bg === "dark"} bounce={s.fx} />}
       {s.arabic && <Arabic t={t} a={s.arabic} color={ink} soft={soft} />}
     </>
   );
@@ -45,7 +48,7 @@ const Ledger: React.FC<P> = ({ t, s, lead, src }) => {
   const active = rows.reduce((a, row, i) => (t >= row.w[0].at - 0.06 ? i : a), -1);
   return (
     <>
-      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} ink={ink} />
+      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} ink={ink} grade={s.grade} />
       <div style={{ position: "absolute", left: 572, top: 236, width: 412, fontFamily: FONT, fontSize: 44 }}>
         {(s.header ?? []).map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="s" px={44} color={soft} /></React.Fragment>)}
       </div>
@@ -76,7 +79,7 @@ const Band: React.FC<P> = ({ t, s, src }) => {
   const nk = n ? r(t, n.at - 0.05, n.at + 0.45, 0, 1) : 0;
   return (
     <>
-      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} ink={ink} />
+      <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} ink={ink} grade={s.grade} />
       {n && nk > 0 && (
         <div style={{ position: "absolute", left: 0, width: 1080, top: 1030, textAlign: "center", opacity: r(t, fadeAt - 0.1, fadeAt + 0.35, 1, 0.1, lin), clipPath: `inset(${(1 - nk) * 100}% -10% -10% -10%)` }}>
           <span style={{ fontFamily: FONT, fontWeight: 800, fontStyle: "italic", fontSize: 470, lineHeight: 0.9, letterSpacing: -18, color: "transparent", WebkitTextStroke: `3px ${ink}` }}>{n.text}</span>
@@ -118,5 +121,58 @@ const Plane: React.FC<P> = ({ t, s, lead, src, speakerName }) => {
   );
 };
 
-export const SCENES: Record<Scene2["type"], React.FC<P>> = { typo: Typo, ledger: Ledger, band: Band, plane: Plane };
+// Rangliste: was man vor Allah stellt. Jede neue Sache schiebt sich oben hinein und drueckt die anderen nach unten;
+// "Allah" steht unten auf dem letzten Platz (Platznummern als kleine Serifen-Beschriftung).
+const Rank: React.FC<P> = ({ t, s, lead }) => {
+  const ink = fg(s.bg), soft = softOf(s.bg);
+  const rows = s.rows ?? [];
+  const Y0 = 560, H = 142;
+  const ats = rows.map((row) => row.w[0].at - 0.06);
+  const shown = rows.filter((_, i) => t >= ats[i]).length;
+  const a = s.anchor;
+  const aAt = a ? a.w[0].at - 0.06 : 1e9;
+  const aSlot = rows.length;
+  return (
+    <>
+      <div style={{ position: "absolute", left: 96, top: 330, width: MAXW, fontFamily: FONT, fontSize: 58 }}>
+        {(s.header ?? []).map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="s" px={58} color={soft} /></React.Fragment>)}
+      </div>
+      {Array.from({ length: Math.max(shown, t >= aAt ? aSlot + 1 : 0) }, (_, i) => (
+        <div key={`n${i}`} style={{ position: "absolute", left: 96, top: Y0 + i * H + 26, fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 44, color: soft, opacity: 0.85 }}>{String(i + 1).padStart(2, "0")}</div>
+      ))}
+      {rows.map((row, i) => {
+        if (t < ats[i] - 0.02) return null;
+        const pos = ats.reduce((p, aj, j) => (j > i ? p + r(t, aj, aj + 0.45, 0, 1, back) : p), 0);
+        const k = r(t, ats[i], ats[i] + 0.45, 0, 1, back);
+        const newest = i === shown - 1 && t < aAt;
+        const op = r(t, ats[i], ats[i] + 0.12, 0, 1, lin) * (newest ? 1 : 0.5);
+        return (
+          <div key={i} style={{ position: "absolute", left: 200, top: Y0 + pos * H, width: 784, height: H, opacity: op, translate: `0 ${(1 - k) * -46}px`, scale: String(0.92 + 0.08 * k), transformOrigin: "0 50%", filter: blur((1 - Math.min(1, k)) * 10) }}>
+            <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 84, letterSpacing: -2.6, lineHeight: 1.2, color: ink, whiteSpace: "nowrap" }}>{row.w.map((w) => w.text.replace(/[.,?]$/, "")).join(" ")}</div>
+            <div style={{ position: "absolute", left: -104, right: 0, top: H - 8, height: 2, background: ink, opacity: 0.12 }} />
+          </div>
+        );
+      })}
+      {a && t >= a.before.at - 0.08 && (() => {
+        const k = r(t, aAt, aAt + 0.5, 0, 1, back);
+        const kb = r(t, a.before.at - 0.06, a.before.at + 0.3, 0, 1);
+        const g = r(t, aAt + 0.3, aAt + 1.0, 0, 1, lin);
+        const cl = (x: string) => x.replace(/[.,?]$/, "");
+        return (
+          <div style={{ position: "absolute", left: 200, top: Y0 + aSlot * H + 6, width: 784, display: "flex", alignItems: "baseline", gap: 20 }}>
+            <span style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 46, color: soft, opacity: kb, translate: `0 ${(1 - kb) * 14}px` }}>{cl(a.before.text)}</span>
+            <span style={{ fontFamily: FONT, fontWeight: 800, fontStyle: "italic", fontSize: 112, letterSpacing: -4, color: lead, opacity: r(t, aAt, aAt + 0.1, 0, 1, lin), translate: `0 ${(1 - k) * 40}px`, textShadow: g > 0.01 ? `0 0 ${(30 * g).toFixed(1)}px ${lead}99, 0 0 ${(90 * g).toFixed(1)}px ${lead}55` : undefined }}>{a.w.map((w) => cl(w.text)).join(" ")}</span>
+          </div>
+        );
+      })()}
+      {a && a.sub.length > 0 && (
+        <div style={{ position: "absolute", left: 200, top: Y0 + aSlot * H + 136, fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 40, color: soft }}>
+          {a.sub.map((w, j) => <span key={j} style={{ opacity: r(t, w.at - 0.05, w.at + 0.2, 0, 1, lin) }}>{(j ? " " : "") + w.text.replace(/[.,?]$/, "")}</span>)}
+        </div>
+      )}
+    </>
+  );
+};
+
+export const SCENES: Record<Scene2["type"], React.FC<P>> = { typo: Typo, ledger: Ledger, band: Band, plane: Plane, rank: Rank };
 export { bgColor, K };

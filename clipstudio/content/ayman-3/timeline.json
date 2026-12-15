@@ -1,0 +1,1015 @@
+{
+ "version": 2,
+ "slug": "ayman-3",
+ "fps": 30,
+ "totalSeconds": 41.08,
+ "durationInFrames": 1233,
+ "lead": "#3FE0AE",
+ "leadDeep": "#0B7A5C",
+ "look": "dark",
+ "clipFile": "clips/ayman-3.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": true,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 820,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "The",
+        "at": 0,
+        "end": 0.42
+       },
+       {
+        "text": "people",
+        "at": 0.42,
+        "end": 0.84
+       },
+       {
+        "text": "of",
+        "at": 0.84,
+        "end": 1.18
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Jannah",
+        "at": 1.18,
+        "end": 1.48
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "is",
+        "at": 1.48,
+        "end": 1.72
+       },
+       {
+        "text": "going",
+        "at": 1.72,
+        "end": 1.86
+       },
+       {
+        "text": "to",
+        "at": 1.86,
+        "end": 1.98
+       },
+       {
+        "text": "ask",
+        "at": 1.98,
+        "end": 2.2
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 2
+  },
+  {
+   "type": "typo",
+   "from": 2,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 760,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "the",
+        "at": 2.2,
+        "end": 2.38
+       },
+       {
+        "text": "people",
+        "at": 2.38,
+        "end": 2.6
+       },
+       {
+        "text": "of",
+        "at": 2.6,
+        "end": 2.96
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Jahannam,",
+        "at": 2.96,
+        "end": 3.3
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "to": 3.6
+  },
+  {
+   "type": "typo",
+   "from": 3.6,
+   "bg": "light",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "light",
+   "block": {
+    "x": 96,
+    "y": 520,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "why",
+        "at": 3.8,
+        "end": 4.26
+       },
+       {
+        "text": "are",
+        "at": 4.26,
+        "end": 4.78
+       },
+       {
+        "text": "you",
+        "at": 4.78,
+        "end": 4.96
+       },
+       {
+        "text": "in",
+        "at": 4.96,
+        "end": 5.28
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "Jahannam?",
+        "at": 5.28,
+        "end": 5.88
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 3.8,
+    "text": "مَا سَلَكَكُمْ فِى سَقَرَ",
+    "y": 1080,
+    "size": 104,
+    "label": "al-Muddaththir 74:42"
+   },
+   "to": 6.6
+  },
+  {
+   "type": "band",
+   "from": 6.6,
+   "bg": "dark",
+   "speaker": "band",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "chunks": [
+    {
+     "w": [
+      {
+       "text": "They",
+       "at": 6.8,
+       "end": 6.94
+      },
+      {
+       "text": "will",
+       "at": 6.94,
+       "end": 7.68
+      },
+      {
+       "text": "reply",
+       "at": 7.68,
+       "end": 8.06
+      }
+     ],
+     "keys": [
+      2
+     ]
+    }
+   ],
+   "to": 8.13
+  },
+  {
+   "type": "typo",
+   "from": 8.13,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 520,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "I",
+        "at": 8.21,
+        "end": 8.77
+       },
+       {
+        "text": "used",
+        "at": 8.77,
+        "end": 8.91
+       },
+       {
+        "text": "to",
+        "at": 8.91,
+        "end": 9.07
+       },
+       {
+        "text": "be",
+        "at": 9.07,
+        "end": 9.15
+       },
+       {
+        "text": "amongst",
+        "at": 9.15,
+        "end": 9.35
+       },
+       {
+        "text": "those",
+        "at": 9.35,
+        "end": 9.63
+       },
+       {
+        "text": "that",
+        "at": 9.63,
+        "end": 9.81
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "didn't",
+        "at": 9.81,
+        "end": 10.05
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "pray.",
+        "at": 10.05,
+        "end": 10.53
+       }
+      ],
+      "size": "xxl",
+      "lead": true
+     }
+    ]
+   },
+   "arabic": {
+    "at": 9.81,
+    "text": "قَالُوا۟ لَمْ نَكُ مِنَ ٱلْمُصَلِّينَ",
+    "y": 1150,
+    "size": 92,
+    "label": "al-Muddaththir 74:43"
+   },
+   "to": 10.58
+  },
+  {
+   "type": "typo",
+   "from": 10.58,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 820,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Ask",
+        "at": 10.63,
+        "end": 11.01
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "yourself",
+        "at": 11.01,
+        "end": 11.35
+       }
+      ],
+      "size": "xl"
+     },
+     {
+      "w": [
+       {
+        "text": "bro,",
+        "at": 11.35,
+        "end": 11.71
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 12.29
+  },
+  {
+   "type": "rank",
+   "from": 12.29,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "anchor": {
+    "before": {
+     "text": "before",
+     "at": 19.52,
+     "end": 20.14
+    },
+    "w": [
+     {
+      "text": "Allah",
+      "at": 20.14,
+      "end": 20.46
+     }
+    ],
+    "sub": [
+     {
+      "text": "subḥānahu",
+      "at": 20.46,
+      "end": 20.9
+     },
+     {
+      "text": "wa",
+      "at": 20.9,
+      "end": 20.98
+     },
+     {
+      "text": "taʿālā",
+      "at": 20.98,
+      "end": 21.14
+     }
+    ]
+   },
+   "header": [
+    {
+     "text": "are",
+     "at": 12.49,
+     "end": 12.71
+    },
+    {
+     "text": "you",
+     "at": 12.71,
+     "end": 12.83
+    },
+    {
+     "text": "putting",
+     "at": 12.83,
+     "end": 13.03
+    }
+   ],
+   "rows": [
+    {
+     "w": [
+      {
+       "text": "your",
+       "at": 13.03,
+       "end": 13.25
+      },
+      {
+       "text": "gang",
+       "at": 13.25,
+       "end": 13.53
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "your",
+       "at": 14.01,
+       "end": 14.15
+      },
+      {
+       "text": "circle,",
+       "at": 14.15,
+       "end": 14.51
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "your",
+       "at": 14.83,
+       "end": 14.95
+      },
+      {
+       "text": "boys",
+       "at": 14.95,
+       "end": 15.35
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "your",
+       "at": 16.29,
+       "end": 16.53
+      },
+      {
+       "text": "gaming?",
+       "at": 16.53,
+       "end": 16.87
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "those",
+       "at": 17.81,
+       "end": 18.05
+      },
+      {
+       "text": "girls",
+       "at": 18.05,
+       "end": 18.29
+      }
+     ]
+    }
+   ],
+   "to": 21.84
+  },
+  {
+   "type": "typo",
+   "from": 21.84,
+   "bg": "light",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "light",
+   "block": {
+    "x": 96,
+    "y": 820,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Are",
+        "at": 22.04,
+        "end": 22.66
+       },
+       {
+        "text": "you",
+        "at": 22.66,
+        "end": 22.78
+       },
+       {
+        "text": "putting",
+        "at": 22.78,
+        "end": 22.98
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "them?",
+        "at": 22.98,
+        "end": 23.26
+       }
+      ],
+      "size": "xxl"
+     }
+    ]
+   },
+   "to": 23.43
+  },
+  {
+   "type": "band",
+   "from": 23.43,
+   "bg": "dark",
+   "speaker": "band",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "chunks": [
+    {
+     "w": [
+      {
+       "text": "Allah",
+       "at": 23.61,
+       "end": 23.73
+      },
+      {
+       "text": "subḥānahu",
+       "at": 23.73,
+       "end": 24.09
+      },
+      {
+       "text": "wa",
+       "at": 24.09,
+       "end": 24.21
+      },
+      {
+       "text": "taʿālā",
+       "at": 24.21,
+       "end": 24.33
+      }
+     ],
+     "keys": []
+    },
+    {
+     "w": [
+      {
+       "text": "told",
+       "at": 24.45,
+       "end": 24.79
+      },
+      {
+       "text": "you",
+       "at": 24.79,
+       "end": 25.01
+      },
+      {
+       "text": "in",
+       "at": 25.01,
+       "end": 25.11
+      },
+      {
+       "text": "the",
+       "at": 25.11,
+       "end": 25.25
+      },
+      {
+       "text": "Qurʾān",
+       "at": 25.25,
+       "end": 25.63
+      }
+     ],
+     "keys": [
+      4
+     ]
+    }
+   ],
+   "to": 25.86
+  },
+  {
+   "type": "typo",
+   "from": 25.86,
+   "bg": "light",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "light",
+   "block": {
+    "x": 96,
+    "y": 440,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "the",
+        "at": 26.06,
+        "end": 26.37
+       },
+       {
+        "text": "believing",
+        "at": 26.37,
+        "end": 26.83
+       },
+       {
+        "text": "men",
+        "at": 26.83,
+        "end": 27.13
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "and",
+        "at": 27.13,
+        "end": 27.31
+       },
+       {
+        "text": "the",
+        "at": 27.31,
+        "end": 27.45
+       },
+       {
+        "text": "believing",
+        "at": 27.45,
+        "end": 27.85
+       },
+       {
+        "text": "women",
+        "at": 27.85,
+        "end": 28.43
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "are",
+        "at": 28.76,
+        "end": 29.38
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "allies.",
+        "at": 29.38,
+        "end": 29.94
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "arabic": {
+    "at": 26.37,
+    "text": "وَٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَـٰتُ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ",
+    "y": 1120,
+    "size": 80,
+    "label": "at-Tawbah 9:71"
+   },
+   "to": 30.66
+  },
+  {
+   "type": "typo",
+   "from": 30.66,
+   "bg": "dark",
+   "speaker": "small",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 760,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "We've",
+        "at": 30.86,
+        "end": 31.12
+       },
+       {
+        "text": "taken",
+        "at": 31.12,
+        "end": 31.4
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "someone",
+        "at": 31.4,
+        "end": 31.86
+       },
+       {
+        "text": "else's",
+        "at": 31.86,
+        "end": 32.36
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "allies,",
+        "at": 32.36,
+        "end": 32.76
+       }
+      ],
+      "size": "xl"
+     },
+     {
+      "w": [
+       {
+        "text": "bro.",
+        "at": 32.96,
+        "end": 33.28
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 33.48
+  },
+  {
+   "type": "typo",
+   "from": 33.48,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 430,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Our",
+        "at": 33.66,
+        "end": 33.96
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "egos,",
+        "at": 33.96,
+        "end": 34.52
+       }
+      ],
+      "size": "xl"
+     },
+     {
+      "w": [
+       {
+        "text": "our",
+        "at": 35.42,
+        "end": 35.74
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "pride,",
+        "at": 35.74,
+        "end": 36.2
+       }
+      ],
+      "size": "xl"
+     },
+     {
+      "w": [
+       {
+        "text": "our",
+        "at": 36.94,
+        "end": 37.1
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "arrogance.",
+        "at": 37.1,
+        "end": 37.74
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "to": 37.9
+  },
+  {
+   "type": "typo",
+   "from": 37.9,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 640,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "We",
+        "at": 38.1,
+        "end": 38.72
+       },
+       {
+        "text": "worship",
+        "at": 38.72,
+        "end": 39.08
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "that",
+        "at": 39.08,
+        "end": 39.42
+       },
+       {
+        "text": "more",
+        "at": 39.42,
+        "end": 39.62
+       },
+       {
+        "text": "than",
+        "at": 39.62,
+        "end": 39.8
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Allah.",
+        "at": 39.8,
+        "end": 40.1
+       }
+      ],
+      "size": "xxl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 41.08
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0,
+   "b": 8.13,
+   "off": 0
+  },
+  {
+   "a": 17.5,
+   "b": 19.95,
+   "off": 8.13
+  },
+  {
+   "a": 20.75,
+   "b": 25.75,
+   "off": 10.58
+  },
+  {
+   "a": 26.85,
+   "b": 28.45,
+   "off": 15.58
+  },
+  {
+   "a": 29.85,
+   "b": 32.15,
+   "off": 17.18
+  },
+  {
+   "a": 32.8,
+   "b": 36.75,
+   "off": 19.479999999999997
+  },
+  {
+   "a": 37.6,
+   "b": 42.85,
+   "off": 23.43
+  },
+  {
+   "a": 43.5,
+   "b": 48.3,
+   "off": 28.68
+  },
+  {
+   "a": 49.9,
+   "b": 56.9,
+   "off": 33.48
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "whoosh",
+   "at": 3.54,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 6.54,
+   "gain": -4
+  },
+  {
+   "file": "pop",
+   "at": 12.99,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 13.97,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 14.79,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 16.25,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 17.77,
+   "gain": -8
+  },
+  {
+   "file": "boom",
+   "at": 20.11,
+   "gain": -8
+  },
+  {
+   "file": "whoosh",
+   "at": 21.78,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 23.37,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 25.8,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 30.6,
+   "gain": -4
+  },
+  {
+   "file": "riser",
+   "at": 39.35,
+   "gain": -4
+  }
+ ]
+}

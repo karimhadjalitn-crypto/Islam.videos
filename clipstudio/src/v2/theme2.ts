@@ -1,10 +1,16 @@
 // Stil v2: eine Leitfarbe pro Video (aus dem Zeitplan) + Off-White, Tinte, Nachtblau. Eine Grotesk-Familie (Inter Tight).
-export const K = { light: "#F1F0EB", ink: "#101522", dark: "#0B111C", white: "#FFFFFF" };
+export const K = { light: "#F1F0EB", ink: "#101522", dark: "#0B111C", white: "#FFFFFF", paper: "#E9E7E1", night: "#0A0E16", snow: "#EEF0F3" };
+export const SERIF = '"Cormorant Garamond", serif'; // nur fuer kleine Beschriftungen (kursiv)
 export const FONT = '"Inter Tight", sans-serif';
 export const ARABIC = '"Amiri Quran", serif';
 export type Bg = "light" | "lead" | "dark";
 export const bgColor = (bg: Bg, lead: string) => (bg === "light" ? K.light : bg === "dark" ? K.dark : lead);
 export const fg = (bg: Bg) => (bg === "light" ? K.ink : K.white);
+// Grund als Verlauf statt Flachfarbe (dunkel: tiefes Blauschwarz mit hellerer Mitte; hell: nie reines Weiss, Randabfall)
+export const bgFill = (bg: Bg, lead: string) =>
+  bg === "light" ? "radial-gradient(120% 80% at 50% 38%, #F3F1EC 0%, #E6E3DC 55%, #CFCBC2 100%)"
+  : bg === "dark" ? "radial-gradient(110% 75% at 50% 36%, #172133 0%, #0C111B 52%, #05070C 100%)"
+  : lead;
 // Schriftgroessen: s = Fuellwoerter, m = Satzteile, l/xl/xxl = Schluesselwoerter (fett-kursiv)
 export const SIZE = {
   s: { px: 50, weight: 500, italic: false, ls: -0.5 },

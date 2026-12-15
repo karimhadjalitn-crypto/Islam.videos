@@ -18,7 +18,7 @@ export function buildTimelineV2(clip, raw) {
     if (at === null) throw new Error(`Wort ${i} ("${raw[i].text}") liegt ausserhalb der Segmente`);
     return { text: clip.replace?.[i] ?? raw[i].text, at: i === 0 ? 0 : at, end: out(Math.min(raw[i].end, segs.find((s) => raw[i].start >= s.a && raw[i].start < s.b).b - 0.001)) };
   };
-  const ws = (arr) => arr.map(W);
+  const ws = (arr) => arr.filter((i) => clip.replace?.[i] !== "").map(W); // Ersetzung "" = Wort nicht anzeigen
   const segStarts = segs.map((s) => s.a);
   const scenes = clip.scenes.map((s, k) => {
     // Szene beginnt kurz vor ihrem ersten Wort; beginnt dort ein neues Segment, genau am Schnitt (verdeckt den Sprung im Bild)
@@ -26,6 +26,8 @@ export function buildTimelineV2(clip, raw) {
     const segHit = segStarts.findIndex((a) => Math.abs(a - firstRaw) < 0.6 && a <= firstRaw);
     const from = k === 0 ? 0 : segHit > 0 ? out(segStarts[segHit]) : +(out(firstRaw) - 0.2).toFixed(3);
     const o = { type: s.type, from, bg: s.bg, speaker: s.speaker ?? "hidden", name: !!s.name };
+    if (clip.look === "dark") { o.fx = true; o.grade = s.bg === "light" ? "light" : "dark"; }
+    if (s.anchor) o.anchor = { before: W(s.anchor.before), w: ws(s.anchor.w), sub: ws(s.anchor.sub) };
     if (s.block) o.block = { ...s.block, lines: s.block.lines.map((l) => ({ ...l, w: ws(l.w) })) };
     if (s.arabic) o.arabic = { ...s.arabic, at: W(s.arabic.at).at, translit: s.arabic.translit ? ws(s.arabic.translit) : undefined };
     if (s.header) o.header = ws(s.header);
@@ -42,13 +44,16 @@ export function buildTimelineV2(clip, raw) {
   const sfx = [];
   const add = (file, t, gain = 0) => sfx.push({ file, at: Math.max(0, +t.toFixed(3)), gain });
   add("boom", 0, -3);
+  const sparse = clip.look === "dark";
   scenes.forEach((s, k) => {
-    if (k) add(s.bg !== scenes[k - 1].bg ? "whoosh" : "swish", s.from - 0.06, -2);
+    const bgChange = k && s.bg !== scenes[k - 1].bg;
+    if (k && (!sparse || bgChange)) add(bgChange ? "whoosh" : "swish", s.from - 0.06, sparse ? -4 : -2);
     if (s.type === "ledger") s.rows.forEach((r) => add("swish", r.w[0].at - 0.06, -6));
+    if (s.type === "rank") { s.rows.forEach((r) => add("pop", r.w[0].at - 0.04, -8)); if (s.anchor) add("boom", s.anchor.w[0].at - 0.03, -8); }
   });
   add("riser", total - RISER, -4);
   return {
-    version: 2, slug: clip.slug, fps: 30, totalSeconds: total, durationInFrames: Math.ceil(total * 30), lead: clip.lead,
+    version: 2, slug: clip.slug, fps: 30, totalSeconds: total, durationInFrames: Math.ceil(total * 30), lead: clip.lead, leadDeep: clip.leadDeep, look: clip.look,
     clipFile: `clips/${clip.slug}.mp4`, speaker: clip.speaker, scenes, loop: { mode: "echo", echoSeconds: ECHO },
     segments: segs, sfx: sfx.sort((a, b) => a.at - b.at),
   };

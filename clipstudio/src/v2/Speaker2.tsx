@@ -2,7 +2,7 @@
 // Kein Gleiten quer durchs Bild: Szenenwechsel sind harte Schnitte, das Bild setzt sich nur kurz (Skalierung 1,03 -> 1).
 import React from "react";
 import { OffthreadVideo, staticFile } from "remotion";
-import { K, FONT } from "./theme2";
+import { K, FONT, SERIF } from "./theme2";
 import { r, lin, inOut } from "../lib";
 
 export type Mode = "frame" | "small" | "band" | "tv" | "hidden";
@@ -28,8 +28,28 @@ const Monitor: React.FC<{ k: number }> = ({ k }) => {
   );
 };
 
-export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: number; src: string; name?: string; ink: string }> = ({ t, mode, from, to, src, name, ink }) => {
+// Grade fuer das Rednerbild: Wand entsaettigen, S-Kurve mit tiefem Schwarz, Lichter gedaempft, leicht kuehl.
+// dunkel = moodier (Lichter stark gedaempft), hell = natuerlicher.
+const Grade: React.FC<{ id: string; dark: boolean }> = ({ id, dark }) => (
+  <svg width={0} height={0} style={{ position: "absolute" }}>
+    <filter id={id} colorInterpolationFilters="sRGB">
+      <feColorMatrix type="saturate" values={dark ? "0.62" : "0.78"} />
+      <feComponentTransfer>
+        {(["R", "G", "B"] as const).map((c) => {
+          const hi = dark ? 0.74 : 0.93, tint = c === "R" ? 0.94 : c === "B" ? 1.05 : 1;
+          const curve = dark ? [0, 0.008, 0.035, 0.1, 0.22, 0.38, 0.55, 0.74, 1] : [0, 0.012, 0.05, 0.14, 0.3, 0.5, 0.68, 0.84, 1];
+          const tv = curve.map((v) => Math.min(1, v * hi * tint).toFixed(3)).join(" ");
+          const El = c === "R" ? "feFuncR" : c === "G" ? "feFuncG" : "feFuncB";
+          return React.createElement(El, { key: c, type: "table", tableValues: tv });
+        })}
+      </feComponentTransfer>
+    </filter>
+  </svg>
+);
+
+export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: number; src: string; name?: string; ink: string; grade?: "dark" | "light" }> = ({ t, mode, from, to, src, name, ink, grade }) => {
   if (mode === "hidden") return null;
+  const gid = grade ? `grade-${grade}` : undefined;
   const R = RECT[mode];
   const settle = r(t, from, from + 0.45, 1.03, 1);
   const push = mode === "band" ? r(t, from, to, 1, 1.06, inOut) : 1; // langsamer Zoom im Band
@@ -38,13 +58,15 @@ export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: numbe
   return (
     <>
       {mode === "tv" && <Monitor k={tvK} />}
-      <div style={{ position: "absolute", left: R.x, top: R.y, width: R.w, height: R.h, borderRadius: R.rad, overflow: "hidden", scale: String(settle), opacity: mode === "tv" ? r(t, from + 0.15, from + 0.4, 0, 1, lin) : 1, boxShadow: mode === "frame" || mode === "small" ? "0 22px 50px rgba(16,21,34,0.16)" : "none" }}>
+      <div style={{ position: "absolute", left: R.x, top: R.y, width: R.w, height: R.h, borderRadius: R.rad, overflow: "hidden", scale: String(settle), opacity: mode === "tv" ? r(t, from + 0.15, from + 0.4, 0, 1, lin) : 1, WebkitMaskImage: mode === "band" && grade ? "linear-gradient(to bottom, transparent 0%, #000 13%, #000 87%, transparent 100%)" : undefined, boxShadow: mode === "frame" || mode === "small" ? (grade === "dark" ? "0 40px 110px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.07)" : grade ? "0 36px 90px rgba(30,26,20,0.22)" : "0 22px 50px rgba(16,21,34,0.16)") : "none" }}>
+        {gid && <Grade id={gid} dark={grade === "dark"} />}
         <div style={{ width: "100%", height: "100%", scale: String(push) }}>
-          <OffthreadVideo src={staticFile(src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <OffthreadVideo src={staticFile(src)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: gid ? `url(#${gid})` : undefined }} />
         </div>
+        {grade && <div style={{ position: "absolute", inset: 0, background: `radial-gradient(120% 110% at 50% 40%, rgba(0,0,0,0) 42%, rgba(4,6,12,${grade === "dark" ? 0.7 : 0.25}) 100%)` }} />}
       </div>
       {nameOp > 0 && (
-        <div style={{ position: "absolute", left: R.x, top: R.y + R.h + 22, display: "flex", alignItems: "center", gap: 14, opacity: nameOp, fontFamily: FONT, fontWeight: 600, fontSize: 32, letterSpacing: 0.2, color: ink }}>
+        <div style={{ position: "absolute", left: R.x, top: R.y + R.h + 22, display: "flex", alignItems: "center", gap: 14, opacity: nameOp, fontFamily: grade ? SERIF : FONT, fontStyle: grade ? "italic" : "normal", fontWeight: 600, fontSize: grade ? 40 : 32, letterSpacing: 0.2, color: ink }}>
           <span style={{ width: 28, height: 3, background: ink, display: "inline-block" }} />{name}
         </div>
       )}

@@ -38,7 +38,7 @@ Drei Videos, 4:3 (768x576, 25 fps, mit TikTok-Wasserzeichen; Werte unten sind da
 - Kein Glow, keine weichen Schatten (außer kleinem Schlagschatten beim Rahmen), keine Tiefenunschärfe, Bewegung ohne Überschwingen bei den meisten Elementen, kein Morph (nur Ein-/Ausblenden).
 - Zu viel Inhalt pro Bild: Schlüsselgedanke geht neben Liste, Monitor, Arabisch, Umschrift teils unter.
 
-### Folgerungen für den nächsten Clip (Vorschläge, noch nicht umgesetzt, Karim entscheidet)
+### Folgerungen für den nächsten Clip (ab ayman-3 größtenteils umgesetzt, siehe Punkt 9)
 1. **Eigener Grade-Schritt am Ende** (Ebene 3 von Max): ein einheitlicher Look über alle Szenen, nicht pro Szene separat zusammengewürfelt.
    - Redner-Video graden: Schwarz tiefer, S-Kurve, beige Wand entsättigen, Tönung passend zur Leitfarbe; in dunklen Szenen moodier, in hellen natürlich.
    - Helle Flächen: weicher Verlauf statt Flachfarbe, leichter Randabfall, große weiche Schatten unter Rahmen/Karten, nie reines Weiß.
@@ -52,4 +52,4 @@ Drei Videos, 4:3 (768x576, 25 fps, mit TikTok-Wasserzeichen; Werte unten sind da
 7. **Entschieden (Karim, 2026-12-15):** Kleine **Serifen-Kursive nur für Beschriftungen** kommt dazu (Hauptschrift bleibt die Grotesk). Orange nur als kleiner Akzent ist ok (nicht dunkel + Orange als Gesamtlook, wegen "schreit nach Claude").
 8. Arbeitsreihenfolge je Clip: Text/Schnitt -> statische Ebene -> Bewegung -> **Grade/Glow/Kamera** -> Ton.
 
-9. **Offene Frage (Karim, 2026-12-15): Grundton hell (Creme/Beige/Weiß) oder schwarz?** Empfehlung von Claude: überwiegend dunkel (tiefes Blauschwarz, nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Noch nicht entschieden/getestet.
+9. **Entschieden (Karim, 2026-12-15): ab jetzt dunkel.** Überwiegend tiefes Blauschwarz (nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Umgesetzt ab ayman-3 (`look: "dark"`, siehe `CLAUDE.md`). Punkte 1-3, 5 und 7 sind damit umgesetzt; 4 (echter SVG-Morph) noch offen.

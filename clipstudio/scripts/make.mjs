@@ -130,7 +130,8 @@ const stages = {
   pruefen: () => { const r = checkClip(P.final); if (!r.ok) process.exit(1); },
   bericht: () => {
     const md = [`# Prüfbericht: ${slug} (Redner-Clip)`, "", `Redner: ${clip.speaker}. ${clip.source}.`, "",
-      `Text im Video = wörtliche Rede des Redners (lokale Transkription mit faster-whisper ${V2 ? "medium.en" : "small.en"}, markierte Stellen von Hand korrigiert). Grafiken: Typografie, Linien-Grafik, keine Personen-Darstellungen.`, "",
+      `Text im Video = wörtliche Rede des Redners (lokale Transkription mit faster-whisper ${V2 ? "medium.en" : "small.en"}, markierte Stellen von Hand korrigiert). Grafiken: Typografie${clip.look === "dark" ? ", Rangliste" : ", Linien-Grafik"}, keine Personen-Darstellungen.`, "",
+      ...(clip.verses ? ["## Koranverse (geprüft gegen api.quran.com, Tafsir Ibn Kathir)", ...clip.verses.map((v) => `- **${v.ref}**: ${v.note}${v.tafsir ? `\n  - ${v.tafsir}` : ""}`), ""] : []),
       "## Aussagen", ...clip.claims.map((c) => `- ${c.text} — ${c.kind} — **${c.status}**`), "",
       "## Von Hand korrigiert", ...Object.entries(clip.replace ?? {}).map(([i, v]) => `- Wort ${i}: „${v}“`), "",
       "## Bitte selbst prüfen", "- Transkript gegen den Ton hören (v. a. die korrigierten Stellen).", "- Erlaubnis des Redners/Kanals (laut Karim: erlaubt) und Link zum Original in der Beschreibung.", V2 ? `- Schnitt (Quellzeiten): ${clip.segments.map(([a, b]) => `${a}–${b} s`).join(", ")}. An den Schnittstellen auf saubere Übergänge hören.` : `- Geschnitten bis ${clip.cut.to} s.`, ""].join("\n");

@@ -45,3 +45,15 @@ Anlass: Ein Bekannter fand den Ayman-Clip "merkt man voll, ist von KI, bisschen 
 
 ## Referenzen und Colorgrading
 Alle Referenzen von Karim (R1-R4) und was daraus folgt: `clipstudio/REFERENZEN.md`. Neue Referenzen dort ergaenzen, alte nicht verwerfen. Wichtigste neue Erkenntnis (R4, @maxkinzel): Colorgrading ist ein eigener letzter Schritt, ein einheitlicher Look statt Flachfarben; "so viel wie noetig, so wenig wie moeglich".
+
+## Dunkler Look (Karim, 2026-12-15) - gilt ab ayman-3
+Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwarz), ca. 70 % dunkle / 30 % helle Szenen (hell = Kontrast fuer Koranverse und direkte Fragen). Einschalten mit `look: "dark"` in `clip.mjs`; dann gilt automatisch:
+- Rednerbild gegradet (SVG-Filter in `Speaker2.tsx`: Wand entsaettigt, S-Kurve, Lichter gedaempft, leicht kuehl; in dunklen Szenen moodier, in hellen natuerlicher), Randabfall im Bild, grosser weicher Schatten; Band mit weich auslaufenden Kanten.
+- Grund als Verlauf mit Randabfall (`bgFill` in `theme2.ts`), Korn etwas staerker.
+- Leitfarbe nur als Element (Schluesselwort mit echtem Leuchten), keine Vollflaechen mehr; `leadDeep` = dunklere Fassung fuer helle Szenen.
+- Woerter mit Ueberschwingen, Fokuszug (Unschaerfe -> scharf) bei jedem Szenenwechsel, Kamera treibt leicht.
+- Kleine Serifen-Kursive (Cormorant Garamond) fuer Beschriftungen: Name des Redners, Versangaben, Platznummern.
+- Neue Szene `rank`: Rangliste, neue Eintraege schieben sich oben hinein, Anker (z. B. "Allah") steht unten.
+- Klaenge sparsamer: Whoosh nur bei Wechsel hell/dunkel.
+- `replace` mit `""` blendet ein Wort aus (z. B. zweiter Teil von "ta 'ala").
+- Koranverse im Clip: Text von api.quran.com (Uthmani) und Tafsir Ibn Kathir (quran.com) pruefen, in `verses` festhalten; landet im Pruefbericht.
