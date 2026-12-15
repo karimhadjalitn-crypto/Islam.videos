@@ -4,9 +4,9 @@
  "fps": 30,
  "totalSeconds": 23.57,
  "durationInFrames": 708,
- "lead": "#FF5B4F",
- "leadDeep": "#B3261E",
- "look": "dark",
+ "lead": "#FF2B2B",
+ "leadDeep": "#FF2B2B",
+ "look": "black",
  "core": true,
  "clipFile": "clips/ayman-4.mp4",
  "speaker": "Akhi Ayman",
@@ -21,7 +21,7 @@
    "grade": "dark",
    "block": {
     "x": 96,
-    "y": 880,
+    "y": 980,
     "lines": [
      {
       "w": [
@@ -62,13 +62,13 @@
    "type": "typo",
    "from": 1.45,
    "bg": "dark",
-   "speaker": "hidden",
+   "speaker": "frame",
    "name": false,
    "fx": true,
    "grade": "dark",
    "block": {
     "x": 96,
-    "y": 640,
+    "y": 920,
     "lines": [
      {
       "w": [
@@ -141,68 +141,17 @@
    "to": 4.65
   },
   {
-   "type": "rank",
+   "type": "typo",
    "from": 4.65,
    "bg": "dark",
-   "speaker": "hidden",
+   "speaker": "frame",
    "name": false,
    "fx": true,
    "grade": "dark",
-   "anchor": {
-    "before": {
-     "text": "everything",
-     "at": 10.65,
-     "end": 11.17
-    },
-    "w": [
-     {
-      "text": "ḥarām",
-      "at": 11.51,
-      "end": 11.83
-     }
-    ],
-    "sub": [
-     {
-      "text": "that",
-      "at": 11.83,
-      "end": 12.07
-     },
-     {
-      "text": "leads",
-      "at": 12.07,
-      "end": 12.25
-     },
-     {
-      "text": "you",
-      "at": 12.25,
-      "end": 12.41
-     },
-     {
-      "text": "to",
-      "at": 12.41,
-      "end": 12.59
-     },
-     {
-      "text": "Jahannam",
-      "at": 12.59,
-      "end": 13.17
-     }
-    ]
-   },
-   "header": [
+   "icons": [
     {
-     "text": "cost",
-     "at": 5.21,
-     "end": 5.43
-    },
-    {
-     "text": "money,",
-     "at": 5.43,
-     "end": 5.91
-    }
-   ],
-   "rows": [
-    {
+     "name": "vape",
+     "lead": false,
      "w": [
       {
        "text": "vape",
@@ -212,6 +161,8 @@
      ]
     },
     {
+     "name": "leaf",
+     "lead": false,
      "w": [
       {
        "text": "weed",
@@ -221,16 +172,24 @@
      ]
     },
     {
+     "name": "bed",
+     "lead": false,
      "w": [
-      {
-       "text": "committing",
-       "at": 7.27,
-       "end": 7.51
-      },
       {
        "text": "Zina",
        "at": 7.51,
        "end": 8.03
+      }
+     ]
+    },
+    {
+     "name": "flame",
+     "lead": true,
+     "w": [
+      {
+       "text": "ḥarām",
+       "at": 11.51,
+       "end": 11.83
       }
      ]
     }
@@ -247,7 +206,7 @@
    "grade": "dark",
    "block": {
     "x": 96,
-    "y": 880,
+    "y": 940,
     "lines": [
      {
       "w": [
@@ -306,14 +265,14 @@
   {
    "type": "typo",
    "from": 15.89,
-   "bg": "light",
-   "speaker": "hidden",
+   "bg": "dark",
+   "speaker": "frame",
    "name": false,
    "fx": true,
-   "grade": "light",
+   "grade": "dark",
    "block": {
     "x": 96,
-    "y": 700,
+    "y": 940,
     "lines": [
      {
       "w": [
@@ -363,13 +322,13 @@
    "type": "typo",
    "from": 16.97,
    "bg": "dark",
-   "speaker": "hidden",
+   "speaker": "frame",
    "name": false,
    "fx": true,
    "grade": "dark",
    "block": {
     "x": 96,
-    "y": 640,
+    "y": 940,
     "lines": [
      {
       "w": [
@@ -390,48 +349,45 @@
        }
       ],
       "size": "m"
-     },
-     {
-      "w": [
-       {
-        "text": "someone",
-        "at": 18.27,
-        "end": 18.49
-       },
-       {
-        "text": "like",
-        "at": 18.49,
-        "end": 18.83
-       }
-      ],
-      "size": "s"
-     },
-     {
-      "w": [
-       {
-        "text": "Firʿawn.",
-        "at": 18.83,
-        "end": 19.37
-       }
-      ],
-      "size": "xxl",
-      "lead": true
      }
     ]
    },
+   "to": 18.07
+  },
+  {
+   "type": "typo",
+   "from": 18.07,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "icons": [
+    {
+     "name": "crown",
+     "lead": true,
+     "w": [
+      {
+       "text": "Firʿawn.",
+       "at": 18.83,
+       "end": 19.37
+      }
+     ]
+    }
+   ],
    "to": 19.38
   },
   {
    "type": "typo",
    "from": 19.38,
-   "bg": "light",
-   "speaker": "hidden",
+   "bg": "dark",
+   "speaker": "frame",
    "name": false,
    "fx": true,
-   "grade": "light",
+   "grade": "dark",
    "block": {
     "x": 96,
-    "y": 480,
+    "y": 900,
     "lines": [
      {
       "w": [
@@ -464,27 +420,22 @@
         "text": "most",
         "at": 20.24,
         "end": 20.42
-       }
-      ],
-      "size": "m"
-     },
-     {
-      "w": [
+       },
        {
         "text": "high",
         "at": 20.42,
         "end": 20.679
        }
       ],
-      "size": "xl"
+      "size": "m"
      }
     ]
    },
    "arabic": {
     "at": 19.4,
     "text": "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ",
-    "y": 1060,
-    "size": 100,
+    "y": 1200,
+    "size": 96,
     "label": "Firʿawn · an-Nāziʿāt 79:24"
    },
    "to": 20.68
@@ -499,7 +450,7 @@
    "grade": "dark",
    "block": {
     "x": 96,
-    "y": 880,
+    "y": 940,
     "lines": [
      {
       "w": [
@@ -630,44 +581,44 @@
    "gain": -3
   },
   {
-   "file": "pop",
-   "at": 4.81,
-   "gain": -8
+   "file": "swish",
+   "at": 1.39,
+   "gain": -2
   },
   {
-   "file": "pop",
-   "at": 5.97,
-   "gain": -8
+   "file": "swish",
+   "at": 4.59,
+   "gain": -2
   },
   {
-   "file": "pop",
-   "at": 7.23,
-   "gain": -8
+   "file": "swish",
+   "at": 14.49,
+   "gain": -2
   },
   {
-   "file": "boom",
-   "at": 11.48,
-   "gain": -8
-  },
-  {
-   "file": "whoosh",
+   "file": "swish",
    "at": 15.83,
-   "gain": -4
+   "gain": -2
   },
   {
-   "file": "whoosh",
+   "file": "swish",
    "at": 16.91,
-   "gain": -4
+   "gain": -2
   },
   {
-   "file": "whoosh",
+   "file": "swish",
+   "at": 18.01,
+   "gain": -2
+  },
+  {
+   "file": "swish",
    "at": 19.32,
-   "gain": -4
+   "gain": -2
   },
   {
-   "file": "whoosh",
+   "file": "swish",
    "at": 20.62,
-   "gain": -4
+   "gain": -2
   },
   {
    "file": "riser",

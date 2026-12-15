@@ -2,7 +2,7 @@
 // Zahlen in den Szenen sind Wort-Indizes im Transkript (Quellzeit). Woerter ausserhalb der Segmente fallen weg.
 export const clip = {
   version: 2,
-  look: "dark",
+  look: "black", // Neubau 2026-12-15 auf Karims Wunsch (schwarzer Look, Redner gross/mittig, Bilder). Vorversion: output/ayman-4/ayman-4-alt.mp4
   slug: "ayman-4",
   speaker: "Akhi Ayman",
   source: "Akhi Ayman",
@@ -18,8 +18,8 @@ export const clip = {
   //   Hoelle") ist das fuer jeden Suender nicht belegbar (Suender unter den Muslimen sind nicht wie Fir'awn ewig in der Hoelle).
   //   Lieber ohne als ungenau. Ende jetzt mit der Frage "you want to be that Fir'awn?".
   segments: [[0.5, 1.95], [3.18, 7.66], [8.06, 9.3], [9.96, 12.22], [12.84, 17.96], [42.84, 44.18], [44.64, 45.72], [46.74, 49.15], [54.38, 55.68], [56.96, 59.25]],
-  lead: "#FF5B4F", // Leitfarbe: Glut-Rot (Jahannam / Fir'awn); nur als leuchtendes Schluesselwort
-  leadDeep: "#B3261E",
+  lead: "#FF2B2B", // klares Rot (Jahannam / Haram / Fir'awn), nur selten
+  leadDeep: "#FF2B2B",
   replace: { 32: "ḥarām", 128: "Firʿawn.", 141: "Firʿawn", 142: "", 149: "Firʿawn?", 150: "", 133: "I'm" },
   hook: {
     context: "Ja: 'Jannah' und 'Jahannam' fallen in den ersten 5 s, das Thema (Sünde kostet Geld, das Paradies nicht) steht sofort.",
@@ -29,19 +29,19 @@ export const clip = {
   },
   scenes: [
     { type: "typo", start: 0, bg: "dark", speaker: "frame", name: true,
-      block: { x: 96, y: 880, lines: [{ w: [0], size: "xl", lead: true }, { w: [1, 2, 3], size: "m" }] } },
-    { type: "typo", start: 4, bg: "dark",
-      block: { x: 96, y: 640, lines: [{ w: [4, 5, 6], size: "s" }, { w: [7, 8], size: "m" }, { w: [9, 10, 11], size: "s" }, { w: [12], size: "xxl", lead: true }] } },
-    { type: "rank", start: 13, bg: "dark", header: [14, 15],
-      rows: [{ w: [13] }, { w: [16] }, { w: [19, 20] }],
-      anchor: { before: 29, w: [32], sub: [33, 34, 35, 36, 37] } },
-    { type: "typo", start: 109, bg: "dark", speaker: "frame", block: { x: 96, y: 880, lines: [{ w: [109, 110, 111, 112, 113, 114], size: "m" }, { w: [115, 116], size: "xl" }] } },
-    { type: "typo", start: 117, bg: "light", block: { x: 96, y: 700, lines: [{ w: [117, 118, 119, 120, 121], size: "m" }, { w: [122], size: "xl" }] } },
-    { type: "typo", start: 123, bg: "dark", block: { x: 96, y: 640, lines: [{ w: [123, 124, 125], size: "m" }, { w: [126, 127], size: "s" }, { w: [128], size: "xxl", lead: true }] } },
-    { type: "typo", start: 133, bg: "light",
-      block: { x: 96, y: 480, lines: [{ w: [133, 134, 135], size: "m" }, { w: [136, 137], size: "m" }, { w: [138], size: "xl" }] },
-      arabic: { at: 133, text: "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ", y: 1060, size: 100, label: "Firʿawn · an-Nāziʿāt 79:24" } },
-    { type: "typo", start: 140, bg: "dark", speaker: "frame", block: { x: 96, y: 880, lines: [{ w: [140, 141, 143], size: "m" }, { w: [144, 145, 146, 147, 148], size: "s" }, { w: [149], size: "xl", lead: true }] } },
+      block: { x: 96, y: 980, lines: [{ w: [0], size: "xl", lead: true }, { w: [1, 2, 3], size: "m" }] } },
+    { type: "typo", start: 4, bg: "dark", speaker: "frame",
+      block: { x: 96, y: 920, lines: [{ w: [4, 5, 6], size: "s" }, { w: [7, 8], size: "m" }, { w: [9, 10, 11], size: "s" }, { w: [12], size: "xxl", lead: true }] } },
+    { type: "typo", start: 13, bg: "dark", speaker: "frame",
+      icons: [{ name: "vape", w: [13] }, { name: "leaf", w: [16] }, { name: "bed", w: [20] }, { name: "flame", w: [32], lead: true }] },
+    { type: "typo", start: 109, bg: "dark", speaker: "frame", block: { x: 96, y: 940, lines: [{ w: [109, 110, 111, 112, 113, 114], size: "m" }, { w: [115, 116], size: "xl" }] } },
+    { type: "typo", start: 117, bg: "dark", speaker: "frame", block: { x: 96, y: 940, lines: [{ w: [117, 118, 119, 120, 121], size: "m" }, { w: [122], size: "xl" }] } },
+    { type: "typo", start: 123, bg: "dark", speaker: "frame", block: { x: 96, y: 940, lines: [{ w: [123, 124, 125], size: "m" }] } },
+    { type: "typo", start: 126, bg: "dark", speaker: "frame", icons: [{ name: "crown", w: [128], lead: true }] },
+    { type: "typo", start: 133, bg: "dark", speaker: "frame",
+      block: { x: 96, y: 900, lines: [{ w: [133, 134, 135], size: "m" }, { w: [136, 137, 138], size: "m" }] },
+      arabic: { at: 133, text: "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ", y: 1200, size: 96, label: "Firʿawn · an-Nāziʿāt 79:24" } },
+    { type: "typo", start: 140, bg: "dark", speaker: "frame", block: { x: 96, y: 940, lines: [{ w: [140, 141, 143], size: "m" }, { w: [144, 145, 146, 147, 148], size: "s" }, { w: [149], size: "xl", lead: true }] } },
   ],
   verses: [
     { ref: "79:24 (an-Nāziʿāt)", note: "Fir'awn sagt zu seinem Volk: \"Ich bin euer hoechster Herr.\" Der Redner zitiert es auf Englisch (\"I'm your lord, the most high\"); im Bild als Aussage Fir'awns gekennzeichnet. Arabisch: Uthmani-Text von api.quran.com.", tafsir: "Ibn Kathir (engl. Ausgabe, quran.com, zu 79:24): \"(Saying; I am your lord, most high.\") Ibn `Abbas and Mujahid both said, \"This is the word which Fir`awn said after he said, (`I have not known of any other god for you all other than me) for the past forty years.\"" },
