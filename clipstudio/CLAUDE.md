@@ -84,5 +84,5 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 - Vorschau-Beispiel (nur Standbilder, kein Video): `content/ayman-4b/clip.mjs` (ayman-4 im neuen Look). Geprueft nur an Standbildern; ein ganzer Clip in diesem Look wurde noch nicht gebaut. Unten im Bild bleibt im Kern viel Schwarz (Redner oben, Text/Bild darunter) - beim ersten echten Clip anschauen, ob das gut wirkt.
 
 ## Redner-Fenster im schwarzen Look: Lichtschein (Karim, 2026-12-15)
-- Standard bei `look: "black"`: `rahmen: "leuchten"` = weicher weisser Lichtschein HINTER dem Fenster, kein Rand/keine Linie, Ecken stark abgerundet (rad 44), Fenster etwas groesser (x 80, w 920, h 630). Der dunkle Video-Schatten ist dabei aus.
+- Standard bei `look: "black"`: `rahmen: "leuchten"` = weicher weisser Lichtschein HINTER dem Fenster, kein Rand/keine Linie, Ecken stark abgerundet (rad 44), Fenster breiter (x -10, w 1100, h 640, y 300; rechts ca. 70 px in der TikTok-Icon-Zone, mehr wird abgeschnitten; Icon+Wort darunter ab y 1000, Icon 280). Der dunkle Video-Schatten ist dabei aus.
 - Abschaltbar mit `rahmen: null` im clip.mjs. Nur fuer neue Clips, gelieferte nicht neu rendern.

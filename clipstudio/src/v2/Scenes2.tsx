@@ -1,6 +1,6 @@
 // Szenen in Stil v2. Jede Szene: eine Idee, 1-2 Bewegungen, harter Schnitt zur naechsten.
 import React from "react";
-import { K, FONT, ARABIC, SERIF, Bg, bgColor, fg, MAXW, CoreCtx, fitPx, clean } from "./theme2";
+import { K, FONT, ARABIC, SERIF, Bg, bgColor, fg, MAXW, CoreCtx, RahmenCtx, fitPx, clean } from "./theme2";
 import { TypoBlock, Subs2, Word, Wd2, Line } from "./Type2";
 import { Speaker2, Mode } from "./Speaker2";
 import { LineIcon } from "./Icons2";
@@ -34,6 +34,7 @@ const Arabic: React.FC<{ t: number; a: NonNullable<Scene2["arabic"]>; color: str
 // Bild-Einblendung (schwarzer Look): Gegenstand als weisse Linien-Zeichnung unter dem Redner, das genannte Wort gross darunter.
 // Immer nur eines zur Zeit (das naechste ersetzt das vorige hart); Zeichnung zeichnet sich in ca. 0,4 s.
 const IconShow: React.FC<{ t: number; icons: NonNullable<Scene2["icons"]>; ink: string; lead: string }> = ({ t, icons, ink, lead }) => {
+  const lz = React.useContext(RahmenCtx) === "leuchten";
   const i = icons.reduce((a, ic, k) => (t >= ic.w[0].at - 0.06 ? k : a), -1);
   if (i < 0) return null;
   const ic = icons[i], at = ic.w[0].at;
@@ -41,8 +42,8 @@ const IconShow: React.FC<{ t: number; icons: NonNullable<Scene2["icons"]>; ink: 
   const col = ic.lead ? lead : ink;
   const px = Math.min(150, fitPx(ic.w.map((w) => clean(w.text)).join(" "), "l"));
   return (
-    <div style={{ position: "absolute", left: 96, width: MAXW, top: 905, textAlign: "center", scale: String(pop) }}>
-      <div style={{ display: "flex", justifyContent: "center" }}><LineIcon name={ic.name} k={k} size={330} color={col} width={4.5} /></div>
+    <div style={{ position: "absolute", left: 96, width: MAXW, top: lz ? 1000 : 905, textAlign: "center", scale: String(pop) }}>
+      <div style={{ display: "flex", justifyContent: "center" }}><LineIcon name={ic.name} k={k} size={lz ? 280 : 330} color={col} width={4.5} /></div>
       <div style={{ marginTop: 6, fontFamily: FONT, fontWeight: 800, fontStyle: "italic", fontSize: px, letterSpacing: -5, lineHeight: 1, color: col }}>
         {ic.w.map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="l" px={px} color={col} bounce /></React.Fragment>)}
       </div>

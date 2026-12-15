@@ -84,3 +84,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 55. (2026-12-15) Redner, wenn eingeblendet, mittig statt links (Karim: kommt auf TikTok besser an). Im Kern-Layout umgesetzt, der kleine Rahmen (small) zentriert; nur fuer neue Clips.
 56. (2026-12-15) Pipeline-Seiten (Artefakte) bei Aenderungen still aktualisieren, Link nicht jedes Mal schicken. Nur auf Nachfrage oder wenn eine Seite neu ist.
 57b. (2026-12-15) Redner-Fenster: Lichtschein dahinter, kein weisser Rand, abgerundet, etwas groesser. Standard im schwarzen Look (rahmen "leuchten").
+57c. (2026-12-15) Redner-Fenster BREITER (nicht hoeher): x -10, w 1100, h 640. Hoeher war falsch verstanden. Standard im schwarzen Look.
