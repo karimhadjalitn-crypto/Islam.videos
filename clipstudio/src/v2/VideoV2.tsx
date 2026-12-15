@@ -22,10 +22,11 @@ const Frame: React.FC<{ tl: TL2 }> = ({ tl }) => {
   const lead = s.bg === "light" && tl.leadDeep ? tl.leadDeep : tl.lead;
   return (
     <AbsoluteFill style={{ background: dark ? bgFill(s.bg, tl.lead) : bgColor(s.bg, tl.lead) }}>
+      {/* Randabfall nur auf dem Grund, unter dem Inhalt (Rednerbild bleibt unveraendert) */}
+      {dark && <AbsoluteFill style={{ background: "radial-gradient(130% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0," + (s.bg === "light" ? 0.16 : 0.42) + ") 100%)" }} />}
       <AbsoluteFill style={{ scale: String(push * (1 + focus * 0.035)), translate: drift, transformOrigin: "50% 42%", filter: blur(focus * 14) }}>
         <Comp t={t} s={s} lead={lead} src={tl.clipFile} speakerName={tl.speaker} />
       </AbsoluteFill>
-      {dark && <AbsoluteFill style={{ background: "radial-gradient(130% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0," + (s.bg === "light" ? 0.16 : 0.42) + ") 100%)" }} />}
       <AbsoluteFill style={{ opacity: s.bg === "light" ? 0.05 : dark ? 0.06 : 0.035, mixBlendMode: s.bg === "light" ? "multiply" : "screen", backgroundImage: `url(${staticFile("grain.png")})`, backgroundSize: "540px 960px", backgroundPosition: `${(f * 137) % 540}px ${(f * 89) % 960}px` }} />
     </AbsoluteFill>
   );

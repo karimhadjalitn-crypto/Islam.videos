@@ -48,7 +48,7 @@ Alle Referenzen von Karim (R1-R4) und was daraus folgt: `clipstudio/REFERENZEN.m
 
 ## Dunkler Look (Karim, 2026-12-15) - gilt ab ayman-3
 Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwarz), ca. 70 % dunkle / 30 % helle Szenen (hell = Kontrast fuer Koranverse und direkte Fragen). Einschalten mit `look: "dark"` in `clip.mjs`; dann gilt automatisch:
-- Rednerbild gegradet (SVG-Filter in `Speaker2.tsx`: Wand entsaettigt, S-Kurve, Lichter gedaempft, leicht kuehl; in dunklen Szenen moodier, in hellen natuerlicher), Randabfall im Bild, grosser weicher Schatten; Band mit weich auslaufenden Kanten.
+- **Rednerbild bleibt original** (Karim, 2026-12-15: "Hintergrund dunkel, ohne das Video dunkel zu machen"): kein Grade, keine Abdunklung, keine Vignette auf dem Video. Nur grosser weicher Schatten unter Rahmen/klein. Randabfall liegt nur auf dem Grund unter dem Inhalt.
 - Grund als Verlauf mit Randabfall (`bgFill` in `theme2.ts`), Korn etwas staerker.
 - Leitfarbe nur als Element (Schluesselwort mit echtem Leuchten), keine Vollflaechen mehr; `leadDeep` = dunklere Fassung fuer helle Szenen.
 - Woerter mit Ueberschwingen, Fokuszug (Unschaerfe -> scharf) bei jedem Szenenwechsel, Kamera treibt leicht.
@@ -56,4 +56,5 @@ Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwa
 - Neue Szene `rank`: Rangliste, neue Eintraege schieben sich oben hinein, Anker (z. B. "Allah") steht unten.
 - Klaenge sparsamer: Whoosh nur bei Wechsel hell/dunkel.
 - `replace` mit `""` blendet ein Wort aus (z. B. zweiter Teil von "ta 'ala").
-- Koranverse im Clip: Text von api.quran.com (Uthmani) und Tafsir Ibn Kathir (quran.com) pruefen, in `verses` festhalten; landet im Pruefbericht.
+- Schnitt: nie mitten in einen Gedanken schneiden, der hoerbar weitergeht (ayman-3: "They will reply | I used to be" wirkte abgehackt, Karim). Lieber den angefangenen Satzteil ganz weglassen, Frage direkt in die Antwort.
+- Koranverse im Clip (Karim findet gut, dass Stelle und Angabe dastehen, beibehalten): Text von api.quran.com (Uthmani) und Tafsir Ibn Kathir (quran.com) pruefen, in `verses` festhalten; landet im Pruefbericht.

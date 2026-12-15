@@ -7,9 +7,11 @@ export const clip = {
   speaker: "Akhi Ayman",
   source: "Akhi Ayman",
   input: "/root/.claude/uploads/a6e69dfb-aa31-54a4-a0aa-fc543327a6a7/401ce7f2-Change_Your_Life_Before_Its_Too_Late_-_Akhi_Ayman.mov",
-  // Quellzeiten in s. Weggelassen: 8,13-17,5 ("to you and I, inshaAllah ta'ala", leise; Pause; erste Fassung von
+  // Quellzeiten in s. Weggelassen: 6,3-17,5 ("They will reply to you and I, inshaAllah ta'ala", Pause, erste Fassung von
   // "I used to be amongst those that didn't pray", die gleich danach sauberer wiederholt wird) und lange Pausen.
-  segments: [[0, 8.13], [17.5, 19.95], [20.75, 25.75], [26.85, 28.45], [29.85, 32.15], [32.8, 36.75], [37.6, 42.85], [43.5, 48.3], [49.9, 56.9]],
+  // Wort 34 ("I") beginnt laut Pegel erst bei 18,02 s (Whisper: 17,58; davor digitale Stille), Startzeit in words.json korrigiert.
+  // Karim (2026-12-15): Schnitt nach "They will reply" wirkte abgehackt -> Frage geht jetzt direkt in die Antwort ueber.
+  segments: [[0, 6.3], [17.85, 19.95], [20.75, 25.75], [26.85, 28.45], [29.85, 32.15], [32.8, 36.75], [37.6, 42.85], [43.5, 48.3], [49.9, 56.9]],
   lead: "#3FE0AE", // Leitfarbe: Mint (wie das Profilbild), fuer Jannah / Gebet / Allah / Verbuendete
   leadDeep: "#0B7A5C", // Mint auf hellem Grund (Kontrast)
   // Medium.en hoerte "gan"/"poise"; Nachpruefung des Ausschnitts mit medium.en ergibt "gang"/"boys".
@@ -21,7 +23,6 @@ export const clip = {
     { type: "typo", start: 12, bg: "light",
       block: { x: 96, y: 520, lines: [{ w: [12, 13, 14, 15], size: "m" }, { w: [16], size: "xl" }] },
       arabic: { at: 12, text: "مَا سَلَكَكُمْ فِى سَقَرَ", y: 1080, size: 104, label: "al-Muddaththir 74:42" } },
-    { type: "band", start: 17, bg: "dark", speaker: "band", chunks: [[17, 18, 19]], keys: [19] },
     { type: "typo", start: 34, bg: "dark",
       block: { x: 96, y: 520, lines: [{ w: [34, 35, 36, 37, 38, 39, 40], size: "s" }, { w: [41], size: "m" }, { w: [42], size: "xxl", lead: true }] },
       arabic: { at: 41, text: "قَالُوا۟ لَمْ نَكُ مِنَ ٱلْمُصَلِّينَ", y: 1150, size: 92, label: "al-Muddaththir 74:43" } },

@@ -52,4 +52,4 @@ Drei Videos, 4:3 (768x576, 25 fps, mit TikTok-Wasserzeichen; Werte unten sind da
 7. **Entschieden (Karim, 2026-12-15):** Kleine **Serifen-Kursive nur für Beschriftungen** kommt dazu (Hauptschrift bleibt die Grotesk). Orange nur als kleiner Akzent ist ok (nicht dunkel + Orange als Gesamtlook, wegen "schreit nach Claude").
 8. Arbeitsreihenfolge je Clip: Text/Schnitt -> statische Ebene -> Bewegung -> **Grade/Glow/Kamera** -> Ton.
 
-9. **Entschieden (Karim, 2026-12-15): ab jetzt dunkel.** Überwiegend tiefes Blauschwarz (nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Umgesetzt ab ayman-3 (`look: "dark"`, siehe `CLAUDE.md`). Punkte 1-3, 5 und 7 sind damit umgesetzt; 4 (echter SVG-Morph) noch offen.
+9. **Entschieden (Karim, 2026-12-15): ab jetzt dunkel.** Überwiegend tiefes Blauschwarz (nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Umgesetzt ab ayman-3 (`look: "dark"`, siehe `CLAUDE.md`). Punkte 1-3, 5 und 7 sind damit umgesetzt; 4 (echter SVG-Morph) noch offen. **Ausnahme zu Punkt 1 (Karim, 2026-12-15):** das Rednerbild wird NICHT gegradet/abgedunkelt, nur der Hintergrund ist dunkel.
