@@ -19,6 +19,11 @@
    "slug": "al-asr",
    "version": "v1",
    "hookType": "open-question"
+  },
+  {
+   "slug": "sujud",
+   "version": "v1",
+   "hookType": "most-people-mistake"
   }
  ]
 }

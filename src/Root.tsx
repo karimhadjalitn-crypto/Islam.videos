@@ -17,6 +17,9 @@ import fixtureA from "../content/al-ikhlas-a/timeline.json";
 import { VideoGeneric, TimelineA } from "./VideoGeneric";
 import { VideoB, TimelineB } from "./VideoB";
 import fixtureB from "../content/al-asr/timeline.json";
+import { PoseSheet, PoseDebug } from "./figure/PoseSheet";
+import { VideoF, TimelineF } from "./VideoF";
+import fixtureF from "../content/sujud/timeline.json";
 
 void fontsReady;
 const accent = accents.gold;
@@ -89,6 +92,19 @@ export const Root: React.FC = () => (
       calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineB }).tl.durationInFrames })}
       component={({ tl }: { tl: TimelineB }) => <VideoB tl={tl} />}
     />
+    {/* Figuren-Video (Strichmaennchen): Zeitplan per --props, Standard ist das Sujud-Video */}
+    <Composition
+      id="Video-figur"
+      width={W}
+      height={H}
+      fps={FPS}
+      durationInFrames={fixtureF.durationInFrames}
+      defaultProps={{ tl: fixtureF as unknown as TimelineF }}
+      calculateMetadata={({ props }) => ({ durationInFrames: (props as { tl: TimelineF }).tl.durationInFrames })}
+      component={({ tl }: { tl: TimelineF }) => <VideoF tl={tl} />}
+    />
+    <Composition id="Figur-Debug" width={W} height={H} fps={FPS} durationInFrames={1} component={PoseDebug} />
+    <Composition id="Figur-Posen" width={W} height={H} fps={FPS} durationInFrames={1} component={PoseSheet} />
     <Composition id="Fix-Good" width={W} height={H} fps={FPS} durationInFrames={120} component={FixGood} />
     <Composition id="Fix-Bad" width={W} height={H} fps={FPS} durationInFrames={120} component={FixBad} />
     {Object.entries(stills).map(([id, node]) => (

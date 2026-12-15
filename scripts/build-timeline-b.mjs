@@ -79,12 +79,23 @@ function cues() {
     if (s.role === "scholar" || (s.role === "insight" && !s.focus)) add("swish", s.from + 0.05);
     if (s.role === "close") add("whoosh", s.from - 0.1);
   }
-  for (const st of steps) add("swish", st.at);
+  if (!F.figure) for (const st of steps) add("swish", st.at);
   for (const it of list) add("pop", it.at);
   add("riser", total - RISER);
-  for (const s of sentences) for (const w of s.words) if (w.key && !c.some((x) => Math.abs(x.at - w.start) <= 0.25)) add("pop", w.start);
+  // Figuren-Video: ruhiger Klang, keine Pops auf Schluesselwoertern (Feedback Clip-Studio: sparsame SFX im dunklen Look)
+  if (!F.figure) for (const s of sentences) for (const w of s.words) if (w.key && !c.some((x) => Math.abs(x.at - w.start) <= 0.25)) add("pop", w.start);
   return c.sort((a, b) => a.at - b.at);
 }
+
+// Figuren-Schluessel: "satz:wort" (+ off Sekunden) -> absolute Zeit; die Pose ist zu diesem Zeitpunkt erreicht.
+const figure = F.figure ? {
+  keys: (F.figure.keys ?? []).map((k) => {
+    const [sid, word] = k.at.split(":");
+    const t = (word ? wordTime(byId[sid], word) : byId[sid].from) + (k.off ?? 0);
+    return { t: +Math.max(0, t).toFixed(3), pose: k.pose, dur: k.dur ?? 0.6 };
+  }).sort((a, b) => a.t - b.t),
+  scenes: F.figure.scenes ?? {},
+} : undefined;
 
 const tl = {
   slug: research.slug, fps, lead: LEAD, tail: TAIL, voiceSeconds, totalSeconds: +total.toFixed(3),
@@ -92,6 +103,7 @@ const tl = {
   handle: config.channel.handle, accent: config.defaultAccent,
   sentences, verses, chapter, steps, list,
   format: { type: "B", surah: F.surah, scholar: F.scholar, sources: F.sources, cta: F.cta },
+  ...(figure ? { figure } : {}),
   loop: { mode: "echo", echoSeconds: ECHO },
   sfx: cues(),
 };

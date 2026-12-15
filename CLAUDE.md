@@ -20,7 +20,7 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Pruefbericht pro Video: `output/<slug>/pruefbericht.md`.
 
 ## Bild (rote Linien)
-- Keine Propheten, Sahaba, Engel (auch nicht als Silhouette), kein Allah-Bild. Menschen nur als Strichmaennchen nach `assets/character-reference.png` (fehlt sie: nachfragen, nicht zeichnen). Frauen voll bedeckt mit Kopftuch. Tiere nur als Symbole ohne Gesicht.
+- Keine Propheten, Sahaba, Engel (auch nicht als Silhouette), kein Allah-Bild. Menschen nur als Strichmaennchen nach `assets/character-reference.png` (Karim 2026-12-15: weiss, leicht gluehend, dicke Striche, Kopf = Kreis ohne Gesicht, schwarzer Grund; Code `src/figure/`). Frauen vollstaendig schwarz bedeckt (nur weisse Kontur, keine Haende/Koerperform), eigene Reihe hinter den Maennern. Tiere nur als Symbole ohne Gesicht.
 
 ## Format
 - 1080x1920, MP4 H.264+AAC, 61–63 s Ziel (hart 60,5–65 s), Laenge ueber das Skript steuern. Keine Musik. Voiceover vorn, Pegel normalisiert.
@@ -30,7 +30,7 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 ## Qualitaet (aus Karims Feedback, gilt fuer jedes Video)
 - Hook: Text ab Frame 0, staerkster Moment zuerst, belegte Ueberraschung/Geschichte statt Faktenaufzaehlung.
 - Skript als Infotainment: kurze Saetze, offene Fragen, Wendungen, Tempo; lehrreich, aber nie traege. Jede Aussage bleibt belegt.
-- Animationen hochwertig und erklaerend (Grafik zeigt den Inhalt: Netz, Kette, Umlaufbahnen, Vergleiche), keine reinen Text-Einblendungen. Keine Figuren, Propheten, Sahaba, Engel.
+- Animationen hochwertig und erklaerend (Grafik zeigt den Inhalt: Netz, Kette, Umlaufbahnen, Vergleiche), keine reinen Text-Einblendungen. Figuren nur als Strichmaennchen (siehe oben), nie Propheten, Sahaba, Engel.
 - Text auf Kreisen/Ringen folgt der Kruemmung (`ArcText`), nie waagerecht ueber dem Ring.
 - Sound: jede Animation und jeder Szenenwechsel hat einen Klang (Cue-Liste in `scripts/build-timeline.mjs`, Abdeckung wird geprueft). Effekte sind klar hoerbar, Stimme bleibt vorn. SFX-Bibliothek: `scripts/make-sfx.mjs` (synthetisch) + ElevenLabs-Rohdateien (`prepare-sfx.mjs`).
 - Arabischer Quran-Text wird nie gesprochen, nur englisch; Arabisch steht nur als Schrift im Bild (Tor prueft das).
@@ -73,3 +73,9 @@ Seit 2026-12-14 liegt der Fokus auf den Redner-Clips (`clipstudio/`), eigener Ti
 
 ## Redner-Clips: eigenes Studio
 - Clips von Rednern (Karims Idee, Format C) laufen komplett getrennt in `clipstudio/` (eigene Skripte, Komposition, Schriften, SFX, Ausgabe). Siehe `clipstudio/CLAUDE.md`. Nichts davon gehoert in diese ElevenLabs-Pipeline.
+
+## Figuren-Video (Strichmaennchen, Karim 2026-12-15)
+- Format B mit `format.figure` in research.mjs: Zeitplan wie B (`scripts/build-timeline-b.mjs`), Bild `src/VideoF.tsx` (Komposition `Video-figur`), Figur `src/figure/` (Posen als Gelenkpunkte in `pose.ts`, Uebergaenge ueber Gliederwinkel, Fuss bleibt stehen). Posenbogen zum Pruefen: Komposition `Figur-Posen`.
+- `format.figure.keys`: `{ at: "satz:wort", off, pose, dur }`, die Pose ist zum Zeitpunkt erreicht. `format.figure.scenes`: Szenen-Art je Satz (hadith, verse, rows).
+- Bewegungen muessen dem Gebet entsprechen (Reihenfolge, Haltung). Sujud nach Bukhari 812: Stirn/Nase, Haende, Knie, Zehen am Boden, Unterarme nicht am Boden. Wo die Rechtsschulen abweichen (Haende im Stehen, Knie oder Haende zuerst), im Pruefbericht vermerken. Figur geht nirgendwo hin: Gebetsteppich als feste Bezugslinie, Kamera folgt nur ruhig.
+- Waehrend Prophetenworten bleibt die Figur ein gewoehnlicher Betender (gedimmt), nie eine Darstellung des Propheten.

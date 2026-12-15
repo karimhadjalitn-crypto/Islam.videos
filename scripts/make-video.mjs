@@ -26,7 +26,8 @@ if (!existsSync(researchFile)) { console.error(`content/${slug}/research.mjs feh
 const { research } = await import(pathToFileURL(researchFile).href);
 if (!research.format) { console.error("Diese Recherche hat kein Format (research.format). Aeltere Videos (al-ikhlas v4) werden nicht ueber make-video gebaut."); process.exit(2); }
 const B = research.format.type === "B"; // Format B: Kurzformat 30-50 s, sonst Format A (ca. 62 s)
-const COMP = B ? "Video-topic-b" : "Video-topic";
+const FIG = !!research.format.figure; // Strichmaennchen-Video (src/VideoF.tsx), Zeitplan wie Format B
+const COMP = FIG ? "Video-figur" : B ? "Video-topic-b" : "Video-topic";
 
 const voiceRaw = join(root, "assets", "voice", `${slug}-raw.mp3`);
 const voiceRawWords = join(root, "assets", "voice", `${slug}-raw.words.json`);

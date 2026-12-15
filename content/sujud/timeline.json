@@ -1,0 +1,812 @@
+{
+ "slug": "sujud",
+ "fps": 30,
+ "lead": 0.15,
+ "tail": 0.6,
+ "voiceSeconds": 33.358367,
+ "totalSeconds": 34.108,
+ "durationInFrames": 1024,
+ "handle": "@HANDLE",
+ "accent": "#C9A24B",
+ "sentences": [
+  {
+   "id": "s1",
+   "role": "hook",
+   "religious": true,
+   "words": [
+    {
+     "text": "In",
+     "start": 0,
+     "end": 0.31,
+     "key": false
+    },
+    {
+     "text": "every",
+     "start": 0.47,
+     "end": 0.71,
+     "key": false
+    },
+    {
+     "text": "prayer,",
+     "start": 0.87,
+     "end": 1.51,
+     "key": false
+    },
+    {
+     "text": "there",
+     "start": 1.59,
+     "end": 1.67,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 1.75,
+     "end": 1.83,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 1.99,
+     "end": 2.15,
+     "key": false
+    },
+    {
+     "text": "position",
+     "start": 2.23,
+     "end": 2.71,
+     "key": false
+    },
+    {
+     "text": "where",
+     "start": 2.79,
+     "end": 2.95,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 3.03,
+     "end": 3.11,
+     "key": false
+    },
+    {
+     "text": "are",
+     "start": 3.15,
+     "end": 3.19,
+     "key": false
+    },
+    {
+     "text": "closest",
+     "start": 3.35,
+     "end": 3.91,
+     "key": true
+    },
+    {
+     "text": "to",
+     "start": 3.99,
+     "end": 4.07,
+     "key": false
+    },
+    {
+     "text": "your",
+     "start": 4.15,
+     "end": 4.23,
+     "key": false
+    },
+    {
+     "text": "Lord.",
+     "start": 4.31,
+     "end": 4.83,
+     "key": false
+    }
+   ],
+   "from": 0,
+   "to": 4.73
+  },
+  {
+   "id": "s2",
+   "role": "hook",
+   "religious": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 5.03,
+     "end": 5.19,
+     "key": false
+    },
+    {
+     "text": "so",
+     "start": 5.35,
+     "end": 5.51,
+     "key": false
+    },
+    {
+     "text": "many",
+     "start": 5.59,
+     "end": 5.75,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 5.83,
+     "end": 5.91,
+     "key": false
+    },
+    {
+     "text": "us",
+     "start": 5.99,
+     "end": 6.15,
+     "key": false
+    },
+    {
+     "text": "rush",
+     "start": 6.23,
+     "end": 6.47,
+     "key": true
+    },
+    {
+     "text": "right",
+     "start": 6.55,
+     "end": 6.79,
+     "key": false
+    },
+    {
+     "text": "through",
+     "start": 6.87,
+     "end": 7.11,
+     "key": false
+    },
+    {
+     "text": "it.",
+     "start": 7.19,
+     "end": 7.35,
+     "key": false
+    }
+   ],
+   "from": 4.73,
+   "to": 7.38
+  },
+  {
+   "id": "s3",
+   "role": "reveal",
+   "religious": true,
+   "words": [
+    {
+     "text": "Not",
+     "start": 7.68,
+     "end": 7.84,
+     "key": false
+    },
+    {
+     "text": "when",
+     "start": 7.92,
+     "end": 8,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 8.04,
+     "end": 8.08,
+     "key": false
+    },
+    {
+     "text": "stand.",
+     "start": 8.16,
+     "end": 8.72,
+     "key": true
+    },
+    {
+     "text": "Not",
+     "start": 8.999,
+     "end": 9.239,
+     "key": false
+    },
+    {
+     "text": "when",
+     "start": 9.319,
+     "end": 9.399,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 9.479,
+     "end": 9.559,
+     "key": false
+    },
+    {
+     "text": "bow.",
+     "start": 9.639,
+     "end": 10.214,
+     "key": true
+    },
+    {
+     "text": "When",
+     "start": 10.291,
+     "end": 10.451,
+     "key": false
+    },
+    {
+     "text": "your",
+     "start": 10.531,
+     "end": 10.691,
+     "key": false
+    },
+    {
+     "text": "forehead",
+     "start": 10.771,
+     "end": 11.251,
+     "key": true
+    },
+    {
+     "text": "touches",
+     "start": 11.331,
+     "end": 11.731,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 11.811,
+     "end": 11.851,
+     "key": false
+    },
+    {
+     "text": "ground.",
+     "start": 11.891,
+     "end": 12.542,
+     "key": false
+    }
+   ],
+   "from": 7.38,
+   "to": 12.378
+  },
+  {
+   "id": "s4",
+   "role": "insight",
+   "religious": true,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.678,
+     "end": 12.758,
+     "key": false
+    },
+    {
+     "text": "Prophet,",
+     "start": 12.838,
+     "end": 13.318,
+     "key": false
+    },
+    {
+     "text": "peace",
+     "start": 13.438,
+     "end": 13.558,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 13.638,
+     "end": 13.718,
+     "key": false
+    },
+    {
+     "text": "upon",
+     "start": 13.838,
+     "end": 13.958,
+     "key": false
+    },
+    {
+     "text": "him,",
+     "start": 14.038,
+     "end": 14.278,
+     "key": false
+    },
+    {
+     "text": "said:",
+     "start": 14.358,
+     "end": 14.678,
+     "key": false
+    },
+    {
+     "text": "The",
+     "start": 14.998,
+     "end": 15.078,
+     "key": false
+    },
+    {
+     "text": "nearest",
+     "start": 15.158,
+     "end": 15.558,
+     "key": true
+    },
+    {
+     "text": "a",
+     "start": 15.638,
+     "end": 15.718,
+     "key": false
+    },
+    {
+     "text": "servant",
+     "start": 15.838,
+     "end": 16.118,
+     "key": false
+    },
+    {
+     "text": "comes",
+     "start": 16.198,
+     "end": 16.438,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 16.478,
+     "end": 16.518,
+     "key": false
+    },
+    {
+     "text": "his",
+     "start": 16.598,
+     "end": 16.758,
+     "key": false
+    },
+    {
+     "text": "Lord",
+     "start": 16.838,
+     "end": 17.158,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 17.318,
+     "end": 17.478,
+     "key": false
+    },
+    {
+     "text": "when",
+     "start": 17.558,
+     "end": 17.638,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 17.718,
+     "end": 17.798,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 17.878,
+     "end": 17.958,
+     "key": false
+    },
+    {
+     "text": "prostrating",
+     "start": 18.038,
+     "end": 18.678,
+     "key": true
+    },
+    {
+     "text": "himself,",
+     "start": 18.798,
+     "end": 19.558,
+     "key": false
+    },
+    {
+     "text": "so",
+     "start": 19.638,
+     "end": 19.798,
+     "key": false
+    },
+    {
+     "text": "make",
+     "start": 19.878,
+     "end": 20.118,
+     "key": false
+    },
+    {
+     "text": "supplication.",
+     "start": 20.198,
+     "end": 20.998,
+     "key": false
+    }
+   ],
+   "from": 12.378,
+   "to": 20.992
+  },
+  {
+   "id": "s5",
+   "role": "verses",
+   "religious": true,
+   "words": [
+    {
+     "text": "And",
+     "start": 21.292,
+     "end": 21.372,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 21.452,
+     "end": 21.532,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 21.572,
+     "end": 21.612,
+     "key": false
+    },
+    {
+     "text": "Quran:",
+     "start": 21.692,
+     "end": 22.252,
+     "key": false
+    },
+    {
+     "text": "But",
+     "start": 22.563,
+     "end": 22.643,
+     "key": false
+    },
+    {
+     "text": "prostrate",
+     "start": 22.803,
+     "end": 23.523,
+     "key": true
+    },
+    {
+     "text": "and",
+     "start": 23.603,
+     "end": 23.763,
+     "key": false
+    },
+    {
+     "text": "draw",
+     "start": 23.843,
+     "end": 24.163,
+     "key": false
+    },
+    {
+     "text": "near.",
+     "start": 24.243,
+     "end": 24.826,
+     "key": true
+    }
+   ],
+   "from": 20.992,
+   "to": 24.683
+  },
+  {
+   "id": "s6",
+   "role": "insight",
+   "religious": true,
+   "words": [
+    {
+     "text": "Your",
+     "start": 24.983,
+     "end": 25.143,
+     "key": false
+    },
+    {
+     "text": "head",
+     "start": 25.223,
+     "end": 25.543,
+     "key": false
+    },
+    {
+     "text": "at",
+     "start": 25.623,
+     "end": 25.703,
+     "key": false
+    },
+    {
+     "text": "its",
+     "start": 25.823,
+     "end": 25.943,
+     "key": false
+    },
+    {
+     "text": "lowest.",
+     "start": 26.023,
+     "end": 26.583,
+     "key": true
+    },
+    {
+     "text": "And",
+     "start": 26.823,
+     "end": 26.983,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "start": 27.143,
+     "end": 27.503,
+     "key": false
+    },
+    {
+     "text": "at",
+     "start": 27.623,
+     "end": 27.703,
+     "key": false
+    },
+    {
+     "text": "your",
+     "start": 27.783,
+     "end": 27.863,
+     "key": false
+    },
+    {
+     "text": "closest.",
+     "start": 28.023,
+     "end": 28.663,
+     "key": true
+    }
+   ],
+   "from": 24.683,
+   "to": 28.692
+  },
+  {
+   "id": "s7",
+   "role": "close",
+   "religious": true,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.992,
+     "end": 29.072,
+     "key": false
+    },
+    {
+     "text": "next",
+     "start": 29.152,
+     "end": 29.312,
+     "key": false
+    },
+    {
+     "text": "time",
+     "start": 29.392,
+     "end": 29.552,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 29.592,
+     "end": 29.632,
+     "key": false
+    },
+    {
+     "text": "go",
+     "start": 29.712,
+     "end": 29.872,
+     "key": false
+    },
+    {
+     "text": "down,",
+     "start": 30.032,
+     "end": 30.512,
+     "key": false
+    },
+    {
+     "text": "don't",
+     "start": 30.592,
+     "end": 30.752,
+     "key": false
+    },
+    {
+     "text": "rush.",
+     "start": 30.832,
+     "end": 31.232,
+     "key": false
+    },
+    {
+     "text": "Stay",
+     "start": 31.632,
+     "end": 31.872,
+     "key": true
+    },
+    {
+     "text": "there.",
+     "start": 31.952,
+     "end": 32.37,
+     "key": false
+    },
+    {
+     "text": "And",
+     "start": 32.498,
+     "end": 32.658,
+     "key": false
+    },
+    {
+     "text": "ask.",
+     "start": 32.738,
+     "end": 33.538,
+     "key": true
+    }
+   ],
+   "from": 28.692,
+   "to": 34.108367
+  }
+ ],
+ "verses": [
+  {
+   "n": 19,
+   "arabic": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩",
+   "english": "No! Do not obey him. But prostrate and draw near [to Allāh].",
+   "ref": "96:19"
+  }
+ ],
+ "chapter": {
+  "id": 96,
+  "name": "Al-'Alaq",
+  "nameArabic": "العلق",
+  "verses": 19
+ },
+ "steps": [
+  {
+   "at": 22.513,
+   "verse": 19
+  }
+ ],
+ "list": [],
+ "format": {
+  "type": "B",
+  "surah": 96,
+  "sources": {
+   "hook": "Sahih Muslim 482",
+   "reveal": "Sahih al-Bukhari 812",
+   "hadith": "Sahih Muslim 482",
+   "verse": "al-ʿAlaq 96:19 · sajda",
+   "insight": "Ibn Kathir · 96:19",
+   "close": "Sahih al-Bukhari 757 · Sahih Muslim 482"
+  }
+ },
+ "figure": {
+  "keys": [
+   {
+    "t": 0,
+    "pose": "qiyam",
+    "dur": 0.01
+   },
+   {
+    "t": 5.33,
+    "pose": "ruku",
+    "dur": 0.3
+   },
+   {
+    "t": 5.63,
+    "pose": "stand",
+    "dur": 0.25
+   },
+   {
+    "t": 5.78,
+    "pose": "descend",
+    "dur": 0.15
+   },
+   {
+    "t": 5.93,
+    "pose": "kneel",
+    "dur": 0.15
+   },
+   {
+    "t": 6.11,
+    "pose": "sujud",
+    "dur": 0.18
+   },
+   {
+    "t": 6.38,
+    "pose": "julus",
+    "dur": 0.25
+   },
+   {
+    "t": 6.63,
+    "pose": "sujud",
+    "dur": 0.25
+   },
+   {
+    "t": 6.83,
+    "pose": "kneel",
+    "dur": 0.18
+   },
+   {
+    "t": 7.01,
+    "pose": "descend",
+    "dur": 0.18
+   },
+   {
+    "t": 7.23,
+    "pose": "qiyam",
+    "dur": 0.22
+   },
+   {
+    "t": 9.989,
+    "pose": "ruku",
+    "dur": 0.6
+   },
+   {
+    "t": 10.641,
+    "pose": "stand",
+    "dur": 0.5
+   },
+   {
+    "t": 11.021,
+    "pose": "descend",
+    "dur": 0.38
+   },
+   {
+    "t": 11.481,
+    "pose": "kneel",
+    "dur": 0.45
+   },
+   {
+    "t": 12.241,
+    "pose": "sujud",
+    "dur": 0.7
+   },
+   {
+    "t": 28.792,
+    "pose": "stand",
+    "dur": 0.01
+   },
+   {
+    "t": 30.132,
+    "pose": "descend",
+    "dur": 0.6
+   },
+   {
+    "t": 30.792,
+    "pose": "kneel",
+    "dur": 0.6
+   },
+   {
+    "t": 31.582,
+    "pose": "sujud",
+    "dur": 0.75
+   }
+  ],
+  "scenes": {
+   "s4": "hadith",
+   "s5": "verse",
+   "s6": "rows"
+  }
+ },
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0
+  },
+  {
+   "file": "swish",
+   "at": 4.78
+  },
+  {
+   "file": "boom",
+   "at": 5.01
+  },
+  {
+   "file": "riser",
+   "at": 5.95
+  },
+  {
+   "file": "boom",
+   "at": 7.68
+  },
+  {
+   "file": "swish",
+   "at": 12.428
+  },
+  {
+   "file": "swish",
+   "at": 24.733
+  },
+  {
+   "file": "whoosh",
+   "at": 28.592
+  },
+  {
+   "file": "riser",
+   "at": 32.378
+  }
+ ]
+}

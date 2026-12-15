@@ -29,7 +29,10 @@ export async function getHadith(collection, number) {
     english: e.text.trim(),
     arabic: a ? a.text.trim() : null,
     grades: e.grades ?? [],
-    url: `https://sunnah.com/${c.id}:${number}`,
+    // Datensatz-Nummer und sunnah.com-Nummer weichen bei Muslim ab: die Zaehlung von sunnah.com steht in `arabicnumber`.
+    displayNumber: e.arabicnumber ?? number,
+    reference: e.reference ?? null,
+    url: `https://sunnah.com/${c.id}:${String(e.arabicnumber ?? number).replace(/\.0+$/, "")}`,
   };
 }
 
