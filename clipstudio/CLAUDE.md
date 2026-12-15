@@ -68,8 +68,8 @@ Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwa
 - **Hook-Check im Prüfbericht** (aus R5/R6, siehe `REFERENZEN.md`): in `clip.mjs` das Feld `hook: { context, lean, payoffAt, snapback }` ausfuellen; `make.mjs` schreibt es in den Bericht. Fehlt es, steht dort eine Erinnerung. Nur Vorschlaege machen, wenn der Anfang schwach ist; den Anfang bestimmt Karim.
 
 ## Zentral-Regel (Karim, 2026-12-15, gilt auch fuer die Prediger-Clips)
-- TikTok legt oben, unten und rechts eigene Oberflaeche ueber das Bild. Redner-Rahmen, Text, Verse und Grafiken liegen deshalb **zentral** im Kern: x 140-880, y 330-1400, nicht zu weit links, dafuer etwas kleiner.
+- TikTok legt oben, unten und rechts eigene Oberflaeche ueber das Bild. Redner-Rahmen, Text, Verse und Grafiken liegen deshalb **zentral** im Kern: x 140-850, y 270-1380 (nach Karims TikTok-Screenshot: Handy zeigt nur x 96-984 des Videos, Icons rechts ab x 864, Beschreibung unten ab y 1420), nicht zu weit links, dafuer etwas kleiner.
 - **Kein neuer Rand, keine Farbaenderung am Rand**: nur Position und Groesse aendern. Der Grund (Verlauf, Korn) bleibt vollflaechig.
-- Technik: `core: true` (Standard fuer neue Clips, `clip.mjs` kann `core: false` setzen) setzt den gesamten Vordergrund in `VideoV2.tsx` per `CORE` (Faktor 0,833, Ursprung 140/330). Im Kern gibt es kein Rand-zu-Rand-Band (Speaker `band` wird so breit wie `frame`).
-- ayman-2 und ayman-3 haben `core: false` (so geliefert, bleiben reproduzierbar). Nichts davon ohne Karims Wunsch neu rendern.
+- Technik: `core: true` (Standard fuer neue Clips, `clip.mjs` kann `core: false` setzen) setzt den gesamten Vordergrund in `VideoV2.tsx` per `CORE` (Faktor 0,8, Ursprung 140/270). Im Kern gibt es kein Rand-zu-Rand-Band (Speaker `band` wird so breit wie `frame`).
+- ayman-2 hat `core: false` (so geliefert, reproduzierbar). ayman-3 wurde am 2026-12-15 auf Karims Wunsch nach seinem TikTok-Screenshot im Kern neu gebaut (Vorversion: `output/ayman-3/ayman-3-alt.mp4`, nicht im Git). Sonst nichts ohne Karims Wunsch neu rendern.
 - Geprueft nur an Standbildern von ayman-3 mit Overlay der TikTok-Zonen; ein voller Clip im neuen Layout wurde noch nicht gebaut. Beim naechsten Clip Standbilder aller Szenentypen ansehen (Verse, `rank`, Band, Monitor).

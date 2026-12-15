@@ -2,7 +2,6 @@
 // Zahlen in den Szenen sind Wort-Indizes im Transkript (Quellzeit). Woerter ausserhalb der Segmente fallen weg.
 export const clip = {
   version: 2,
-  core: false, // altes Layout (vor der Zentral-Regel vom 2026-12-15), damit der gelieferte Clip reproduzierbar bleibt
   look: "dark", // ab ayman-3: dunkler Grund (Verlauf), Grade fuers Rednerbild, Leuchten, Fokuszug, Ueberschwingen
   slug: "ayman-3",
   speaker: "Akhi Ayman",

@@ -7,6 +7,7 @@
  "lead": "#3FE0AE",
  "leadDeep": "#0B7A5C",
  "look": "dark",
+ "core": true,
  "clipFile": "clips/ayman-3.mp4",
  "speaker": "Akhi Ayman",
  "scenes": [

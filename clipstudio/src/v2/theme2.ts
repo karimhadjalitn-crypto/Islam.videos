@@ -22,8 +22,8 @@ export const SIZE = {
 } as const;
 export type SizeKey = keyof typeof SIZE;
 // Zentral-Regel (Karim, 2026-12-15): TikTok legt oben, unten und rechts eigene Oberflaeche ueber das Bild. Alles Inhaltliche liegt im Kern
-// x 140-880, y 330-1400; der Inhalt wird als Ganzes dorthin gesetzt (nur Position und Groesse, kein neuer Rand, keine Farbaenderung).
-export const CORE = { x: 140, y: 330, s: 0.833, srcX: 96, srcY: 210 };
+// x 140-850, y 270-1380 (aus Karims TikTok-Screenshot: Handy zeigt x 96-984 des Videos, rechts Icons ab x 864, unten Beschreibung ab y 1420, oben Leiste bis y 206); der Inhalt wird als Ganzes dorthin gesetzt (nur Position und Groesse, kein neuer Rand, keine Farbaenderung).
+export const CORE = { x: 140, y: 270, s: 0.8, srcX: 96, srcY: 210 };
 export const CoreCtx = React.createContext(false);
 export const MAXW = 888; // nutzbare Breite (x 96 bis 984)
 // Grosse Woerter passend machen (Naeherung: mittlere Zeichenbreite 0,56 em bei 800 kursiv)
