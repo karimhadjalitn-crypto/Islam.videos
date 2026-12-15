@@ -1,0 +1,678 @@
+{
+ "version": 2,
+ "slug": "ayman-4",
+ "fps": 30,
+ "totalSeconds": 23.57,
+ "durationInFrames": 708,
+ "lead": "#FF5B4F",
+ "leadDeep": "#B3261E",
+ "look": "dark",
+ "core": true,
+ "clipFile": "clips/ayman-4.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": true,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 880,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Jannah",
+        "at": 0,
+        "end": 0.46
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "is",
+        "at": 0.46,
+        "end": 0.74
+       },
+       {
+        "text": "free",
+        "at": 0.74,
+        "end": 1.26
+       },
+       {
+        "text": "but",
+        "at": 1.26,
+        "end": 1.449
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 1.45
+  },
+  {
+   "type": "typo",
+   "from": 1.45,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 640,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "brothers",
+        "at": 1.59,
+        "end": 1.87
+       },
+       {
+        "text": "would",
+        "at": 1.87,
+        "end": 2.07
+       },
+       {
+        "text": "rather",
+        "at": 2.07,
+        "end": 2.37
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "pay",
+        "at": 2.37,
+        "end": 2.87
+       },
+       {
+        "text": "money",
+        "at": 2.87,
+        "end": 3.21
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "to",
+        "at": 3.21,
+        "end": 3.45
+       },
+       {
+        "text": "go",
+        "at": 3.45,
+        "end": 3.57
+       },
+       {
+        "text": "to",
+        "at": 3.57,
+        "end": 3.81
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Jahannam,",
+        "at": 3.81,
+        "end": 4.47
+       }
+      ],
+      "size": "xxl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 4.65
+  },
+  {
+   "type": "rank",
+   "from": 4.65,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "anchor": {
+    "before": {
+     "text": "everything",
+     "at": 10.65,
+     "end": 11.17
+    },
+    "w": [
+     {
+      "text": "ḥarām",
+      "at": 11.51,
+      "end": 11.83
+     }
+    ],
+    "sub": [
+     {
+      "text": "that",
+      "at": 11.83,
+      "end": 12.07
+     },
+     {
+      "text": "leads",
+      "at": 12.07,
+      "end": 12.25
+     },
+     {
+      "text": "you",
+      "at": 12.25,
+      "end": 12.41
+     },
+     {
+      "text": "to",
+      "at": 12.41,
+      "end": 12.59
+     },
+     {
+      "text": "Jahannam",
+      "at": 12.59,
+      "end": 13.17
+     }
+    ]
+   },
+   "header": [
+    {
+     "text": "cost",
+     "at": 5.21,
+     "end": 5.43
+    },
+    {
+     "text": "money,",
+     "at": 5.43,
+     "end": 5.91
+    }
+   ],
+   "rows": [
+    {
+     "w": [
+      {
+       "text": "vape",
+       "at": 4.85,
+       "end": 5.21
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "weed",
+       "at": 6.01,
+       "end": 6.19
+      }
+     ]
+    },
+    {
+     "w": [
+      {
+       "text": "committing",
+       "at": 7.27,
+       "end": 7.51
+      },
+      {
+       "text": "Zina",
+       "at": 7.51,
+       "end": 8.03
+      }
+     ]
+    }
+   ],
+   "to": 14.55
+  },
+  {
+   "type": "typo",
+   "from": 14.55,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 880,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "And",
+        "at": 14.59,
+        "end": 14.71
+       },
+       {
+        "text": "you",
+        "at": 14.71,
+        "end": 14.83
+       },
+       {
+        "text": "want",
+        "at": 14.83,
+        "end": 14.97
+       },
+       {
+        "text": "to",
+        "at": 14.97,
+        "end": 15.07
+       },
+       {
+        "text": "be",
+        "at": 15.07,
+        "end": 15.19
+       },
+       {
+        "text": "a",
+        "at": 15.19,
+        "end": 15.37
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "bad",
+        "at": 15.37,
+        "end": 15.57
+       },
+       {
+        "text": "boy.",
+        "at": 15.57,
+        "end": 15.85
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "to": 15.89
+  },
+  {
+   "type": "typo",
+   "from": 15.89,
+   "bg": "light",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "light",
+   "block": {
+    "x": 96,
+    "y": 700,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Do",
+        "at": 15.93,
+        "end": 15.99
+       },
+       {
+        "text": "you",
+        "at": 15.99,
+        "end": 16.11
+       },
+       {
+        "text": "know",
+        "at": 16.11,
+        "end": 16.13
+       },
+       {
+        "text": "who's",
+        "at": 16.13,
+        "end": 16.27
+       },
+       {
+        "text": "a",
+        "at": 16.27,
+        "end": 16.45
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "gangster?",
+        "at": 16.45,
+        "end": 16.91
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "to": 16.97
+  },
+  {
+   "type": "typo",
+   "from": 16.97,
+   "bg": "dark",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 640,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "A",
+        "at": 16.99,
+        "end": 17.17
+       },
+       {
+        "text": "true",
+        "at": 17.17,
+        "end": 17.45
+       },
+       {
+        "text": "gangster,",
+        "at": 17.45,
+        "end": 18.11
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "someone",
+        "at": 18.27,
+        "end": 18.49
+       },
+       {
+        "text": "like",
+        "at": 18.49,
+        "end": 18.83
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Firʿawn.",
+        "at": 18.83,
+        "end": 19.37
+       }
+      ],
+      "size": "xxl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 19.38
+  },
+  {
+   "type": "typo",
+   "from": 19.38,
+   "bg": "light",
+   "speaker": "hidden",
+   "name": false,
+   "fx": true,
+   "grade": "light",
+   "block": {
+    "x": 96,
+    "y": 480,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "I'm",
+        "at": 19.4,
+        "end": 19.7
+       },
+       {
+        "text": "your",
+        "at": 19.7,
+        "end": 19.82
+       },
+       {
+        "text": "lord",
+        "at": 19.82,
+        "end": 20.08
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "the",
+        "at": 20.08,
+        "end": 20.24
+       },
+       {
+        "text": "most",
+        "at": 20.24,
+        "end": 20.42
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "high",
+        "at": 20.42,
+        "end": 20.679
+       }
+      ],
+      "size": "xl"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 19.4,
+    "text": "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ",
+    "y": 1060,
+    "size": 100,
+    "label": "Firʿawn · an-Nāziʿāt 79:24"
+   },
+   "to": 20.68
+  },
+  {
+   "type": "typo",
+   "from": 20.68,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 880,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "that's",
+        "at": 20.68,
+        "end": 21
+       },
+       {
+        "text": "Firʿawn",
+        "at": 21,
+        "end": 21.08
+       },
+       {
+        "text": "bro",
+        "at": 21.4,
+        "end": 21.66
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "you",
+        "at": 21.66,
+        "end": 22.1
+       },
+       {
+        "text": "want",
+        "at": 22.1,
+        "end": 22.2
+       },
+       {
+        "text": "to",
+        "at": 22.2,
+        "end": 22.3
+       },
+       {
+        "text": "be",
+        "at": 22.3,
+        "end": 22.4
+       },
+       {
+        "text": "that",
+        "at": 22.4,
+        "end": 22.58
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "Firʿawn?",
+        "at": 22.58,
+        "end": 22.74
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 23.57
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0.5,
+   "b": 1.95,
+   "off": 0
+  },
+  {
+   "a": 3.18,
+   "b": 7.66,
+   "off": 1.45
+  },
+  {
+   "a": 8.06,
+   "b": 9.3,
+   "off": 5.930000000000001
+  },
+  {
+   "a": 9.96,
+   "b": 12.22,
+   "off": 7.170000000000001
+  },
+  {
+   "a": 12.84,
+   "b": 17.96,
+   "off": 9.43
+  },
+  {
+   "a": 42.84,
+   "b": 44.18,
+   "off": 14.55
+  },
+  {
+   "a": 44.64,
+   "b": 45.72,
+   "off": 15.889999999999997
+  },
+  {
+   "a": 46.74,
+   "b": 49.15,
+   "off": 16.969999999999995
+  },
+  {
+   "a": 54.38,
+   "b": 55.68,
+   "off": 19.379999999999992
+  },
+  {
+   "a": 56.96,
+   "b": 59.25,
+   "off": 20.67999999999999
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "pop",
+   "at": 4.81,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 5.97,
+   "gain": -8
+  },
+  {
+   "file": "pop",
+   "at": 7.23,
+   "gain": -8
+  },
+  {
+   "file": "boom",
+   "at": 11.48,
+   "gain": -8
+  },
+  {
+   "file": "whoosh",
+   "at": 15.83,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 16.91,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 19.32,
+   "gain": -4
+  },
+  {
+   "file": "whoosh",
+   "at": 20.62,
+   "gain": -4
+  },
+  {
+   "file": "riser",
+   "at": 21.84,
+   "gain": -4
+  }
+ ]
+}
