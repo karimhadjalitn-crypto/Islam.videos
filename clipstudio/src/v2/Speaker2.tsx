@@ -31,7 +31,7 @@ const Monitor: React.FC<{ k: number }> = ({ k }) => {
 export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: number; src: string; name?: string; ink: string; grade?: "dark" | "light" }> = ({ t, mode, from, to, src, name, ink, grade }) => {
   if (mode === "hidden") return null;
   const core = React.useContext(CoreCtx);
-  const R = !core ? RECT[mode] : mode === "band" ? { ...RECT.band, x: 96, w: 888, rad: 14 } : mode === "frame" ? { ...RECT.frame, y: 300 } : mode === "small" ? { ...RECT.small, x: 302, w: 476, h: 268 } : RECT[mode]; // im Kern: kleiner Rahmen etwas groesser, kein Rand-zu-Rand-Band // im Kern kein Rand-zu-Rand-Band (rechts liegt TikTok-Oberflaeche)
+  const R = !core ? RECT[mode] : mode === "band" ? { ...RECT.band, x: 96, w: 888, rad: 14 } : mode === "frame" ? { ...RECT.frame, y: 250, h: 600 } : mode === "small" ? { ...RECT.small, x: 302, w: 476, h: 268 } : RECT[mode]; // im Kern: kleiner Rahmen etwas groesser, kein Rand-zu-Rand-Band // im Kern kein Rand-zu-Rand-Band (rechts liegt TikTok-Oberflaeche)
   const settle = r(t, from, from + 0.45, 1.03, 1);
   const push = mode === "band" ? r(t, from, to, 1, 1.06, inOut) : 1; // langsamer Zoom im Band
   const tvK = r(t, from - 0.05, from + 0.6, 0, 1, inOut);

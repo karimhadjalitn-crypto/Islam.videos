@@ -29,11 +29,13 @@ export function buildTimelineV2(clip, raw) {
     const firstRaw = raw[s.start].start;
     const segHit = segStarts.findIndex((a) => Math.abs(a - firstRaw) < 0.6 && a <= firstRaw);
     const from = k === 0 ? 0 : segHit > 0 ? out(segStarts[segHit]) : +(out(firstRaw) - 0.2).toFixed(3);
-    const o = { type: s.type, from, bg: s.bg, speaker: s.speaker ?? "hidden", name: !!s.name };
-    if (clip.look === "dark") { o.fx = true; o.grade = s.bg === "light" ? "light" : "dark"; }
+    const black = clip.look === "black"; // Karim 2026-12-15: ab jetzt komplett schwarzer Grund, nur Weiss + selten Rot/Gruen
+    const o = { type: s.type, from, bg: black ? "dark" : s.bg, speaker: black && s.speaker === "small" ? "frame" : s.speaker ?? "hidden", name: !!s.name };
+    if (clip.look === "dark" || black) { o.fx = true; o.grade = s.bg === "light" ? "light" : "dark"; }
     if (s.anchor) o.anchor = { before: W(s.anchor.before), w: ws(s.anchor.w), sub: ws(s.anchor.sub) };
     if (s.block) o.block = { ...s.block, lines: s.block.lines.map((l) => ({ ...l, w: ws(l.w) })) };
     if (s.arabic) o.arabic = { ...s.arabic, at: W(s.arabic.at).at, translit: s.arabic.translit ? ws(s.arabic.translit) : undefined };
+    if (s.icons) o.icons = s.icons.map((i) => ({ name: i.name, lead: !!i.lead, w: ws(i.w) }));
     if (s.header) o.header = ws(s.header);
     if (s.rows) o.rows = s.rows.map((r) => ({ icon: r.icon, w: ws(r.w) }));
     if (s.chunks) o.chunks = s.chunks.map((c) => ({ w: ws(c), keys: c.filter((i) => s.keys?.includes(i)).map((i) => c.indexOf(i)) }));
@@ -43,6 +45,16 @@ export function buildTimelineV2(clip, raw) {
     return o;
   });
   scenes.forEach((s, k) => { s.to = k + 1 < scenes.length ? scenes[k + 1].from : total; });
+  if (clip.look === "black") {
+    const shown = scenes.filter((s) => s.speaker !== "hidden").reduce((a, s) => a + (s.to - s.from), 0) / total;
+    if (shown < 0.6) console.warn(`HINWEIS: Redner nur ${(shown * 100).toFixed(0)} % der Zeit im Bild (Karim: nicht zu oft wegtun, Richtwert mind. 60 %, vor allem am Anfang mittig im Bild).`);
+    if (scenes[0].speaker === "hidden") console.warn("WARNUNG: erste Szene ohne Redner. Am Anfang den Redner mittig zeigen (Karim, 2026-12-15).");
+    const imgs = scenes.filter((s) => s.icons?.length).length;
+    if (imgs < 1) console.warn("HINWEIS: keine Bild-Einblendung (`icons`). Karim will oefter visuelle Sachen zu genannten Dingen (z. B. Vape, Bett bei Zina).");
+    const hex = (clip.lead ?? "#FFFFFF").replace("#", ""), [R, G, B] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
+    const isRed = R > 200 && G < 70 && B < 70, isGreen = G > 180 && R < 90;
+    if (!isRed && !isGreen) console.warn(`WARNUNG: Leitfarbe ${clip.lead} ist weder klares Rot noch Gruen (Karim: nicht Orange). Vorschlag Rot #FF2B2B oder Gruen #22E07A.`);
+  }
 
   // Klaenge: Boom auf Bild 0 (loest den Riser am Ende auf), Whoosh an harten Szenenwechseln, leise Swishes fuer Listenzeilen
   const sfx = [];
