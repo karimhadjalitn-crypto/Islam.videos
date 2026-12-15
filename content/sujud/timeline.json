@@ -765,7 +765,8 @@
    "s4": "hadith",
    "s5": "verse",
    "s6": "rows"
-  }
+  },
+  "bounce": false
  },
  "loop": {
   "mode": "echo",

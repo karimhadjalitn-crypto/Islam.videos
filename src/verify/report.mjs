@@ -36,6 +36,12 @@ export function renderReport(result) {
   L.push("", "## Markiert, bitte selbst prüfen", "");
   L.push(...(flagged.length ? flagged.flatMap((r) => [...r.marks, ...r.problems].map((m) => `- ${r.id} („${r.sentence}“): ${m}`)) : ["Nichts."]));
   for (const n of result.notes ?? []) L.push(`- Hinweis: ${n}`);
+  for (const n of result.hints ?? []) L.push(`- Hinweis: ${n}`);
+  if (result.hook) {
+    L.push("", "## Hook-Check (Kontext · Lean · Payoff · Snapback)", "");
+    L.push(`- Kontext: ${result.hook.context}`, `- Lean (Neugier): ${result.hook.lean}`, `- Antwort/Payoff: ${result.hook.payoffAt}`, `- Wendung (Snapback): ${result.hook.snapback}`);
+    L.push("- Der Anfang (welcher Satz zuerst) bleibt Karims Entscheidung; bei schwachem Hook nur Vorschlag machen.");
+  }
   L.push("");
   return L.join("\n");
 }

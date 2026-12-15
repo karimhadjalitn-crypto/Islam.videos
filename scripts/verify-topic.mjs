@@ -34,6 +34,14 @@ if (research.format?.type === "B") {
   if (JSON.stringify(research.script.map((x) => x.role)) !== JSON.stringify(want)) { result.scriptProblems.push(`Format A: Rollenfolge muss ${want.join(", ")} sein`); result.stop = true; }
   for (const k of ["hook", "title", "explain", "hadith", "closing"]) if (!F[k]) { result.scriptProblems.push(`format.${k} fehlt`); result.stop = true; }
 }
+// Figuren-Videos (Karim 2026-12-15): Hook-Check Pflicht (R5/R6: Kontext, Lean, Payoff, Snapback) und Laengenhinweis (Ziel kurz).
+if (research.format?.figure) {
+  const h = research.hook;
+  const miss = ["context", "lean", "payoffAt", "snapback"].filter((k) => !h?.[k]);
+  if (miss.length) { result.scriptProblems.push(`hook-Check fehlt oder unvollstaendig (${miss.join(", ")}): research.hook = { context, lean, payoffAt, snapback } ausfuellen (Kontext im ersten Satz? Frage/Neugier? wo kommt die Antwort? wo die Wendung?)`); result.stop = true; }
+  else result.hook = h;
+  if (spoken > 85) result.hints = [...(result.hints ?? []), `Laenge: ${spoken} gesprochene Woerter (ca. ${Math.round(spoken / 2.7)} s). Karim will eher kuerzer (Ziel 20-35 s); Wiederholungen und Fuellsaetze zuerst kuerzen und ihm Kuerzungsvorschlaege machen.`];
+}
 result.wordCount = spoken;
 result.notes = research.notes;
 console.log("Pruefbericht:", writeReport(result));

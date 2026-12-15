@@ -79,3 +79,10 @@ Seit 2026-12-14 liegt der Fokus auf den Redner-Clips (`clipstudio/`), eigener Ti
 - `format.figure.keys`: `{ at: "satz:wort", off, pose, dur }`, die Pose ist zum Zeitpunkt erreicht. `format.figure.scenes`: Szenen-Art je Satz (hadith, verse, rows).
 - Bewegungen muessen dem Gebet entsprechen (Reihenfolge, Haltung). Sujud nach Bukhari 812: Stirn/Nase, Haende, Knie, Zehen am Boden, Unterarme nicht am Boden. Wo die Rechtsschulen abweichen (Haende im Stehen, Knie oder Haende zuerst), im Pruefbericht vermerken. Figur geht nirgendwo hin: Gebetsteppich als feste Bezugslinie, Kamera folgt nur ruhig.
 - Waehrend Prophetenworten bleibt die Figur ein gewoehnlicher Betender (gedimmt), nie eine Darstellung des Propheten.
+- **Gelerntes aus dem Clip-Studio gilt auch hier (Karim 2026-12-15, "wendet es fuer die Zukunft an"):**
+  - Leiser Einstieg: kein Boom/Slam im ersten Bild und kein Riser am Ende (`figure.boomStart` nur, um sujud v1 zu reproduzieren). Erstes Bild lesbar, nicht ueberrumpelnd.
+  - Woerter springen mit leichtem Bounce ein (`figure.bounce`, Standard an; der Hook ab Frame 0 steht komplett da).
+  - Hook-Check ist Pflicht (`research.hook = { context, lean, payoffAt, snapback }`, das Tor stoppt ohne), er steht im Pruefbericht. Kontext im ersten Satz sagen, zeigen und schreiben; Frage/Neugier wecken; Wendung nach dem Hook; Antwort zeitnah. Den Anfang bestimmt Karim, ich mache nur Vorschlaege.
+  - Laenge: eher kuerzer (Ziel 20-35 s). Das Tor gibt ab 85 Woertern einen Hinweis; zuerst Wiederholungen und Fuellsaetze kuerzen und Karim Vorschlaege machen.
+  - Dunkler Grund mit Verlauf, Leuchten nur auf Schluesselwoertern, Serif-Kursiv fuer Quellen, Fokus-Zug am Szenenanfang, sparsame SFX.
+  - sujud v1 ist freigegeben und bleibt wie es ist.

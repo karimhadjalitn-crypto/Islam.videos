@@ -35,6 +35,15 @@ Nichts.
 - Hinweis: 'And so many of us rush right through it.' ist eine Beobachtung, keine religioese Aussage (als Nebensache markiert).
 - Hinweis: 'don't rush. Stay there.' stuetzt sich auf Bukhari 757 ('prostrate till you feel at ease during your prostration'); 'And ask.' auf Muslim 482 ('so make supplication').
 - Hinweis: Aussprache (Quran, Lord, Prophet) konnte ich nicht hoeren; bitte die Sprachspur anhoeren. Arabischer Text (Uthmani) von Quran.com.
+- Hinweis: Laenge: 92 gesprochene Woerter (ca. 34 s). Karim will eher kuerzer (Ziel 20-35 s); Wiederholungen und Fuellsaetze zuerst kuerzen und ihm Kuerzungsvorschlaege machen.
+
+## Hook-Check (Kontext · Lean · Payoff · Snapback)
+
+- Kontext: Satz 1 sagt, zeigt (Figur im Gebet) und schreibt ('In every prayer ...') den Kontext ab Frame 0.
+- Lean (Neugier): 'one position where you are closest to your Lord': weckt die Frage, welche Haltung das ist.
+- Antwort/Payoff: Satz 3 (ca. 8-12 s): 'When your forehead touches the ground.'
+- Wendung (Snapback): Satz 2: 'And so many of us rush right through it.' (zieht vom Wohlgefuehl zum eigenen Fehler).
+- Der Anfang (welcher Satz zuerst) bleibt Karims Entscheidung; bei schwachem Hook nur Vorschlag machen.
 
 ## Bild und Figuren (von Hand geprueft, Standbilder)
 - Posen: Qiyam, Ruku' (Ruecken waagerecht, Haende auf den Knien), I'tidal, Hinabgehen (Knie beugen, Knie zuerst), Sujud (Stirn, Haende, Knie, Zehen am Boden; Unterarme nicht am Boden), Julus (Iftirash). Posenbogen: `assets/character-reference.png`.
@@ -42,6 +51,6 @@ Nichts.
 - s4 (Prophetenwort): die Figur bleibt ein gewoehnlicher Betender, gedimmt; keine Darstellung des Propheten.
 - s6: Maenner vorn, Frauen in eigener Reihe dahinter, vollstaendig schwarz bedeckt.
 - Vers 96:19 vollstaendig auf Arabisch und Englisch im Bild (mit Sajda-Zeichen), gesprochen nur der englische Teil "But prostrate and draw near".
-- Hook-Check: Kontext (Gebet) und Spannung ("one position ... closest") in Satz 1 ab Frame 0 lesbar, Gegenzug in Satz 2 ("we rush right through it"), Aufloesung in Satz 3.
 - Technik: 34,1 s (kuerzer als das Format-Ziel 38-46 s, im harten Fenster), -14,9 LUFS, Loop-Naht 0,54, Flacker-Test 0. Ein frueherer Render hatte Aussetzer der bedeckten Figuren (clipPath); behoben.
+- v1 wie geliefert: Boom auf Frame 0 und Wort-Einblendung ohne Bounce (`figure.boomStart`, `figure.bounce:false`); Karim hat das Video so freigegeben. Neue Figuren-Videos starten leise und mit Bounce.
 - Nicht geprueft: Aussprache und Klang (ich kann nicht hoeren).

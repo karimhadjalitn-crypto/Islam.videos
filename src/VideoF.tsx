@@ -17,7 +17,7 @@ export type TimelineF = {
   verses: { n: number; arabic: string; english: string; ref: string }[];
   format: { surah: number; sources?: Record<string, string> };
   loop: { mode: string; echoSeconds: number };
-  figure: { keys: Key[]; scenes: Record<string, string> };
+  figure: { keys: Key[]; scenes: Record<string, string>; bounce?: boolean };
 };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -37,13 +37,16 @@ const phrases = (words: Wd[]) => {
   for (const w of words) { out.at(-1)!.push(w); if (/[.?!]$/.test(w.text)) out.push([]); }
   return out.filter((p) => p.length);
 };
-const Words: React.FC<{ words: Wd[]; t: number; size: number; serif?: boolean; all?: boolean; color?: string; align?: "center" | "left"; weight?: number; lh?: number; split?: boolean }> = ({ words, t, size, serif, all, color = TEXT, align = "center", weight = 700, lh = 1.18, split = true }) => (
+const back = Easing.out(Easing.back(1.7));
+const Words: React.FC<{ words: Wd[]; t: number; size: number; serif?: boolean; all?: boolean; color?: string; align?: "center" | "left"; weight?: number; lh?: number; split?: boolean; bounce?: boolean }> = ({ words, t, size, serif, all, color = TEXT, align = "center", weight = 700, lh = 1.18, split = true, bounce }) => (
   <div data-tb="text" style={{ fontFamily: serif ? fonts.serif : fonts.sans, fontWeight: serif ? 500 : weight, fontSize: size, lineHeight: lh, color, textAlign: align, letterSpacing: serif ? 0 : -0.5 }}>
     {(split ? phrases(words) : [words]).map((ph, j) => <div key={j}>{ph.map((w, i) => {
       const a = all ? 1 : interpolate(t, [w.start - 0.06, w.start + 0.14], [0, 1], { ...clamp, easing: ease });
+      // Bounce: Einlauf mit leichtem Ueberschwingen (back easing), nicht beim Hook ab Frame 0 (all)
+      const b = !bounce || all ? a : interpolate(t, [w.start - 0.06, w.start + 0.3], [0, 1], { ...clamp, easing: back });
       const k = w.key ? interpolate(t, [w.start, w.start + 0.35], [0, 1], clamp) : 0;
       return (
-        <span key={i} style={{ display: "inline-block", marginRight: size * 0.26, opacity: a, translate: `0 ${((1 - a) * 16).toFixed(1)}px`, filter: blur((1 - a) * 6), color: w.key && k > 0 ? "#FFFFFF" : undefined, textShadow: glowText(k) }}>
+        <span key={i} style={{ display: "inline-block", marginRight: size * 0.26, opacity: a, translate: `0 ${((1 - b) * 22).toFixed(1)}px`, filter: blur((1 - a) * 6), color: w.key && k > 0 ? "#FFFFFF" : undefined, textShadow: glowText(k) }}>
           {w.text}
         </span>
       );
@@ -130,6 +133,7 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
   const kind = tl.figure.scenes[cur.id] ?? cur.role;
   const src = tl.format.sources ?? {};
   const keys = tl.figure.keys;
+  const bounce = tl.figure.bounce === true;
   const by = Object.fromEntries(S.map((s) => [s.id, s]));
   const fade = (from: number, d = 0.35) => interpolate(t, [from, from + d], [0, 1], { ...clamp, easing: ease });
 
@@ -150,8 +154,8 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
       text = (
         <>
           <At top={250}><Label text={src.hadith ?? ""} a={fade(s.from + 0.1)} /></At>
-          <At top={330}><Words words={before(s, /^said:?$/)} t={tt} size={42} color={MUTED} weight={500} split={false} /></At>
-          <At top={420}><Words words={after(s, /^said:?$/)} t={tt} size={70} serif lh={1.12} split={false} /></At>
+          <At top={330}><Words words={before(s, /^said:?$/)} t={tt} size={42} color={MUTED} weight={500} split={false} bounce={bounce} /></At>
+          <At top={420}><Words words={after(s, /^said:?$/)} t={tt} size={70} serif lh={1.12} split={false} bounce={bounce} /></At>
         </>
       );
     } else if (k === "verse") {
@@ -162,7 +166,7 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
       const en = v.english.split(/(?=But prostrate)/);
       text = (
         <>
-          <At top={250}><Words words={before(s, /^Quran:?$/)} t={tt} size={42} color={MUTED} weight={500} /></At>
+          <At top={250}><Words words={before(s, /^Quran:?$/)} t={tt} size={42} color={MUTED} weight={500} bounce={bounce} /></At>
           <At top={330}>
             <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 78, lineHeight: 1.7, textAlign: "center", color: TEXT, opacity: fade(s.from + 0.05, 0.5) }}>
               {ar.map((w, i) => (
@@ -185,7 +189,7 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
       const labelAt = s.from + 0.25;
       text = (
         <>
-          <At top={k === "rows" ? 300 : 280}><Words words={s.words} t={tt} size={s.role === "hook" ? 78 : 74} all={s.id === S[0].id} /></At>
+          <At top={k === "rows" ? 300 : 280}><Words words={s.words} t={tt} size={s.role === "hook" ? 78 : 74} all={s.id === S[0].id} bounce={bounce} /></At>
           {label && <At top={GROUND + 40}><Label text={label} a={s.id === S[0].id ? 1 : fade(labelAt)} size={36} /></At>}
         </>
       );

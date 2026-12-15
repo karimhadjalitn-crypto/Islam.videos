@@ -71,7 +71,10 @@ function cues() {
   const add = (file, t) => { if (!BANNED.has(file)) c.push({ file, at: Math.max(0, +t.toFixed(3)) }); };
   const hooks = sentences.filter((s) => s.role === "hook");
   const rev = sentences.find((s) => s.role === "reveal");
-  add("boom", 0); // Einschlag auf Frame 0; loest beim Loop den Riser vom Ende auf
+  // Einschlag auf Frame 0 loest beim Loop den Riser vom Ende auf. Figuren-Videos starten leise (Karim 2026-12-15: erstes Bild lesbar,
+  // aber nicht ueberrumpeln, keine Slams/Booms im ersten Bild); nur mit figure.boomStart bleibt der alte Einstieg (sujud v1).
+  const loudStart = !F.figure || F.figure.boomStart === true;
+  if (loudStart) add("boom", 0);
   for (const h of hooks.slice(1)) { add("boom", h.words[0].start - 0.02); add("swish", h.words[0].start - 0.25); }
   add("riser", rev.words[0].start - RISER);
   add("boom", rev.words[0].start);
@@ -81,7 +84,7 @@ function cues() {
   }
   if (!F.figure) for (const st of steps) add("swish", st.at);
   for (const it of list) add("pop", it.at);
-  add("riser", total - RISER);
+  if (loudStart) add("riser", total - RISER);
   // Figuren-Video: ruhiger Klang, keine Pops auf Schluesselwoertern (Feedback Clip-Studio: sparsame SFX im dunklen Look)
   if (!F.figure) for (const s of sentences) for (const w of s.words) if (w.key && !c.some((x) => Math.abs(x.at - w.start) <= 0.25)) add("pop", w.start);
   return c.sort((a, b) => a.at - b.at);
@@ -95,6 +98,7 @@ const figure = F.figure ? {
     return { t: +Math.max(0, t).toFixed(3), pose: k.pose, dur: k.dur ?? 0.6 };
   }).sort((a, b) => a.t - b.t),
   scenes: F.figure.scenes ?? {},
+  bounce: F.figure.bounce !== false, // Woerter springen mit leichtem Ueberschwingen ein (Clip-Studio-Look); false = alter Einblend-Look (sujud v1)
 } : undefined;
 
 const tl = {

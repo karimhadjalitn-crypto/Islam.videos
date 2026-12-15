@@ -11,6 +11,13 @@ export const research = {
   version: "v1",
   hookType: "most-people-mistake", // vorheriges Video (al-Asr v1): open-question
   loop: { mode: "echo" },
+  // Hook-Check (R5/R6, Karim 2026-12-15)
+  hook: {
+    context: "Satz 1 sagt, zeigt (Figur im Gebet) und schreibt ('In every prayer ...') den Kontext ab Frame 0.",
+    lean: "'one position where you are closest to your Lord': weckt die Frage, welche Haltung das ist.",
+    payoffAt: "Satz 3 (ca. 8-12 s): 'When your forehead touches the ground.'",
+    snapback: "Satz 2: 'And so many of us rush right through it.' (zieht vom Wohlgefuehl zum eigenen Fehler).",
+  },
   topic: "Sujud: die Naehe zum Herrn in der Niederwerfung",
   claims: [
     { id: "h-near", sentence: "In every prayer, there is one position where you are closest to your Lord.", kind: "hadith", hadith: MUSLIM_482 },
@@ -59,6 +66,8 @@ export const research = {
     // Posen-Schluessel: "satz:wort" + off (s); die Pose ist zu diesem Zeitpunkt erreicht, Uebergang dauert dur.
     // Reihenfolge der Bewegungen wie im Gebet: Qiyam -> Ruku' -> I'tidal -> Knie beugen -> (Knie zuerst) -> Sujud -> Julus -> Sujud -> Aufstehen.
     figure: {
+      boomStart: true, // v1 wie geliefert (Boom auf Frame 0, Wort-Einblendung ohne Bounce); neue Figuren-Videos starten leise und mit Bounce
+      bounce: false,
       keys: [
         { at: "s1", pose: "qiyam", dur: 0.01 },
         // s2 "rush": derselbe Ablauf im Zeitraffer (Nachzieh-Spuren im Bild)
