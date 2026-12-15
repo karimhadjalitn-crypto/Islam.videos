@@ -49,5 +49,7 @@ Drei Videos, 4:3 (768x576, 25 fps, mit TikTok-Wasserzeichen; Werte unten sind da
 4. **Echter Morph** (Form A wird zu Form B, per SVG-Pfad-Interpolation) statt Überblenden.
 5. **Tiefenunschärfe** als Übergang oder Fokuswechsel, Makro-Kamerafahrt über eine Fläche.
 6. **Weniger zeigen:** pro Szene eine Aussage, die Zuschauer*in versteht; alles andere raus ("so wenig wie möglich").
-7. Offene Frage an Karim: Kleine **Serifen-Kursive nur für Beschriftungen** (wie bei Max) trotz "eine Grotesk"? Und dunkle+Orange-Stimmung (Max benutzt sie) bleibt wegen "schreit nach Claude" nur als kleiner Akzent.
+7. **Entschieden (Karim, 2026-12-15):** Kleine **Serifen-Kursive nur für Beschriftungen** kommt dazu (Hauptschrift bleibt die Grotesk). Orange nur als kleiner Akzent ist ok (nicht dunkel + Orange als Gesamtlook, wegen "schreit nach Claude").
 8. Arbeitsreihenfolge je Clip: Text/Schnitt -> statische Ebene -> Bewegung -> **Grade/Glow/Kamera** -> Ton.
+
+9. **Offene Frage (Karim, 2026-12-15): Grundton hell (Creme/Beige/Weiß) oder schwarz?** Empfehlung von Claude: überwiegend dunkel (tiefes Blauschwarz, nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Noch nicht entschieden/getestet.
