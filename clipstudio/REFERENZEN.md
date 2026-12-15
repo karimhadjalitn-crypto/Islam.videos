@@ -53,3 +53,39 @@ Drei Videos, 4:3 (768x576, 25 fps, mit TikTok-Wasserzeichen; Werte unten sind da
 8. Arbeitsreihenfolge je Clip: Text/Schnitt -> statische Ebene -> Bewegung -> **Grade/Glow/Kamera** -> Ton.
 
 9. **Entschieden (Karim, 2026-12-15): ab jetzt dunkel.** Überwiegend tiefes Blauschwarz (nicht reines Schwarz) mit hellen Szenen als gezielter Kontrast, ca. 70/30 wie bei Max. Umgesetzt ab ayman-3 (`look: "dark"`, siehe `CLAUDE.md`). Punkte 1-3, 5 und 7 sind damit umgesetzt; 4 (echter SVG-Morph) noch offen. **Ausnahme zu Punkt 1 (Karim, 2026-12-15):** das Rednerbild wird NICHT gegradet/abgedunkelt, nur der Hintergrund ist dunkel.
+
+## R5: "Triple Hook Method" (Screenrecording eines Reels, kallawaymarketing, 125 s) (Karim, 2026-12-15)
+Quelle: Bildschirmaufnahme (Instagram-Reels-Oberfläche). Ton lokal mit faster-whisper medium.en transkribiert, Bild in Stichproben angesehen (Ton selbst höre ich nicht). **Alle Zahlen und "wir haben Daten"-Aussagen sind Behauptungen des Sprechers, nicht von mir überprüft.** Es geht um Hooks (die ersten Sekunden) für Ersteller, nicht um Redner-Clips; relevant ist, was für unseren Schnitt und Aufbau gilt.
+
+### Was er sagt (gekürzt)
+- **Der Hook hat drei Teile: Kontext, Lean, Contrarian Snapback.**
+- **1. Kontext:** Der erste Satz muss sofort sagen, worum es im Video geht. Zuschauer*innen schauen nur, wenn sie ein eigenes Interesse am Thema haben. Kontext gleichzeitig **sagen, zeigen und als Text schreiben**, am besten alle drei. Schon wenn der Kontext erst in der zweiten Satzhälfte kommt, sollen die Skip-Raten deutlich steigen ("Daten" laut Sprecher).
+- **2. Lean:** Neugier in eine Richtung wecken, damit man "sich hineinlehnt": ein Beleg oder eine Zahl, ein konkreter Schmerzpunkt oder Nutzen, oder etwas Interessantes/Schockierendes/Unerwartetes. Test: die ersten ein bis zwei Sätze für sich lesen: Ist der Kontext sofort klar, und gibt es einen Grund, weiterzuschauen?
+- **3. Contrarian Snapback:** Wie beim Angeln erst den Haken in eine Richtung ziehen lassen, dann in eine andere ruckeln. Etwas sagen, das den Zuschauer von der Richtung wegzieht, in die er sich lehnte. Ohne Wendung wird es vorhersehbar.
+
+### Was man im Bild sieht (Stichproben, Beschreibung)
+- **Schwarzer Grund, weiße Schrift, rot/grün nur als Bedeutungsfarbe** (rot = schlecht/Skip, grün = gut). Bestätigt unseren dunklen Look.
+- **Titel als Mischung:** Kursiv-Serife (klein, elegant) + fette Grotesk ("How To Create a Killer Hook", "The Triple Hook Method" mit Serife in "Method"). Bestätigt unsere Entscheidung "Serifen-Kursive nur für Beschriftungen".
+- **Redner wechselt:** klein unten (Bild-in-Bild) und vollbildig. Oben darüber wechselnde Grafik-Karten: Telefon-Mockup, Dokument mit Zeilen (HOOK / BODY / CTA, der Hook-Teil zeichnet sich grün), Rangliste, Kurve (Skip-Rate, grün gegen rot gezeichnet), Häkchen-Liste ("Is the context immediately clear? ✓"). Dieselbe Idee wie bei uns (Redner abwechselnd, Grafik zeigt, was gesagt wird).
+- **Erklärung durch ein Bild/Gleichnis:** Angel-Haken als gezeichnete Bogenlinie mit Ruck, dazu "Hook-Lean-Snap" als drei Schritte. Eine Idee pro Bild, selbst gezeichnet.
+- **Nummerierte Liste mit Fokus:** 01 The Context / 02 The Lean / 03 Contrarian Snapback; der Punkt, um den es gerade geht, ist scharf, die anderen unscharf/gedimmt. Entspricht unserer Rangliste (`rank`) und dem Fokuszug.
+- **Untertitel:** immer **ein Wort auf einmal**, weiß, fett, feste Stelle zwischen Grafik und Redner, keine Box. Wörter wechseln im Sprechtempo.
+- **Tempo:** In den ersten 4 s mindestens vier Bildwechsel (Dokumentkarte, Telefon mit Clip, Telefon mit Grafik); danach laut Stichprobe alle paar Sekunden ein neues Bild.
+- **Erstes Bild:** Titel steht sofort, der erste Satz kommt gesprochen und als Wort-Untertitel ab Sekunde 0.
+
+## R6: "Jeder gute Hook erzeugt eine Frage" (Screenrecording eines Reels, robertmckeaveney, 57 s) (Karim, 2026-12-15)
+Quelle wie R5. Gelehrt wird: **Ein Hook funktioniert, weil er eine Frage im Kopf auslöst; die Antwort ist die Belohnung (Payoff).** Wer sich keine Frage stellt, schaut nicht, um die Antwort zu bekommen. Beispiele (er zeigt vier fremde Clips): eine pinke Wand wird gestrichen ("Was streicht er? Warum in der Ecke?"), ein Sprung ("Wo landet er? Wie viele Drehungen?"), "Ich gehe nicht aus diesem Raum, bis ich 100.000 $ verdient habe" ("Schafft er es? Wie?"), "Kann man mit 1 Stunde lernen eine Prüfung bestehen?" (die Frage steht direkt im Hook).
+- **Bild:** Redner groß im unteren Teil, **die Beispiel-Clips klein oben** (als eigenes Fenster), Text "Great hook = question" fest über dem Redner, Wort-für-Wort-Untertitel, am Ende eine Profilkarte (Folgen). In den ersten rund 4 s spricht er noch nicht: das erste Bild ist ein stummer Clip mit der Textzeile, die den Gedanken nennt.
+- Die Zahlen ("5.635 Likes" usw.) sind Oberfläche des Reels, nicht Teil der Lehre.
+
+### Was ich für meinen Schnitt daraus mitnehme
+Ehrlich vorweg: Das sind Heuristiken von Marketing-Ersteller*innen (teils mit der Behauptung, sie hätten Daten), kein bewiesenes Gesetz. Karims Regeln gehen vor (Redner redet ab 0,0 s, Karim bestimmt den Anfang, erstes Bild nicht überrumpeln).
+1. **Hook-Check für jeden Clip** (kommt in den Prüfbericht): Lies die ersten 1-2 Sätze allein. (a) Ist sofort klar, worum es geht (Kontext)? (b) Weckt es eine Frage oder Neugier, in welche Richtung? (c) Wann kommt die Antwort/der Payoff? (d) Gibt es eine Wendung (Snapback), und wo? Bei schwachem Ergebnis mache ich Karim einen Vorschlag; den Anfang entscheidet er.
+2. **Kontext dreifach, aber ruhig:** gesagt (Redner), gezeigt und als Text in den ersten Bildern. Idee: eine kleine Serifen-Zeile ab Bild 0 (z. B. "Koran · al-Muddaththir 74" oder "Frage an die Leute der Hölle"), dezent, nichts Lautes. Noch nicht eingebaut, wird mit Karim abgestimmt.
+3. **Die Frage sichtbar machen:** Wenn der Redner eine Frage stellt, ist diese Frage der Hook; sie bekommt das größte Wort im Bild (bei ayman-3: "why are you in Jahannam?"). Antwort/Payoff nicht verzögern; die erste Antwort sollte kommen, bevor Neugier zu Frust wird.
+4. **Wendung betonen:** An der Stelle, wo der Redner die Richtung dreht (bei ayman-3: von "gang/circle/boys" zu "wir beten das an, mehr als Allah"), ein Bildmittel setzen, das die Wende fühlbar macht (harter Hell/Dunkel-Wechsel, Redner kurz groß, Wort allein). Nur eine Wende pro Clip betonen.
+5. **Eine Idee pro Bild, selbst gezeichnet, gerne als Gleichnis** (wie der Angelhaken). Bei uns: Linien-Grafik/Typo, keine Personen und keine Fotos.
+6. **Liste mit Fokus** (aktueller Punkt scharf, andere gedimmt) bleibt unser Mittel für Aufzählungen.
+7. **Wort-für-Wort-Untertitel** an fester Stelle sind bei beiden Referenzen Standard; wir mischen weiter (Typo-Block, Wort-für-Wort, ruhige Zeile), beim Einstieg lieber Wort-für-Wort an fester Stelle, weil es ruhig und sofort lesbar ist.
+8. **Kleine Fenster für Belege:** Wenn der Redner etwas Konkretes nennt (Vers, Hadith, Zahl), kann der Beleg als kleine Karte erscheinen (wie die Clips oben bei R6). Bei uns: Vers-Karte mit Arabisch und Angabe (macht ayman-3 schon, Karim findet das gut).
+9. **Nicht übernehmen:** Fotos/Clips fremder Menschen als Füllbild (Gesichter, Urheberrecht), Profilkarte "Folge mir" am Ende (unser Loop bleibt nahtlos, kein Outro).

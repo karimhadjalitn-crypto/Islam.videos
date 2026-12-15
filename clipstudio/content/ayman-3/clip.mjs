@@ -16,6 +16,12 @@ export const clip = {
   leadDeep: "#0B7A5C", // Mint auf hellem Grund (Kontrast)
   // Medium.en hoerte "gan"/"poise"; Nachpruefung des Ausschnitts mit medium.en ergibt "gang"/"boys".
   replace: { 50: "gang", 54: "boys", 70: "subḥānahu", 72: "taʿālā", 73: "", 79: "subḥānahu", 81: "taʿālā", 82: "", 87: "Qurʾān" },
+  hook: {
+    context: "Ja, über Jannah/Jahannam (Wort steht in den ersten 3 s), aber das Thema 'Gebet' kommt erst nach 6 s.",
+    lean: "Frage 'Why are you in Jahannam?' (Sekunde 3-6), Neugier auf die Antwort.",
+    payoffAt: "ca. 6-8 s (\"I used to be amongst those that didn't pray\").",
+    snapback: "'We've taken someone else's allies' / 'we worship that more than Allah' (letztes Drittel): von Gebet zu Ego, Stolz, Hochmut.",
+  },
   scenes: [
     { type: "typo", start: 0, bg: "dark", speaker: "frame", name: true,
       block: { x: 96, y: 820, lines: [{ w: [0, 1, 2], size: "s" }, { w: [3], size: "xl", lead: true }, { w: [4, 5, 6, 7], size: "s" }] } },
