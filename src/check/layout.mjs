@@ -6,7 +6,8 @@ import * as fontkit from "fontkit";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 // Muss mit src/theme.ts uebereinstimmen.
-const CONTENT = { x: 72, y: 220, w: 1080 - 72 - 156, h: 1920 - 220 - 440 };
+const CONTENT_DEFAULT = { x: 72, y: 220, w: 1080 - 72 - 156, h: 1920 - 220 - 440 };
+export const CORE_CONTENT = { x: 140, y: 330, w: 1080 - 140 - 200, h: 1920 - 330 - 520 };
 const TOL = 3;
 
 // ---- Messung: rendert Stichproben-Frames im Browser und sammelt die Boxen aus dem LayoutReporter ----
@@ -49,7 +50,8 @@ const inter = (a, b) => {
   return w > 3 && h > 3 ? w * h : 0;
 };
 
-export function analyzeLayout(samples, scenes, fps) {
+export function analyzeLayout(samples, scenes, fps, zone = CONTENT_DEFAULT) {
+  const CONTENT = zone;
   const issues = [];
   for (const s of samples) {
     const sec = s.frame / fps;

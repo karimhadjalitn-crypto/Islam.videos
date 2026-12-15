@@ -4,6 +4,9 @@ export const W = 1080;
 export const H = 1920;
 // Muss mit src/theme.ts uebereinstimmen (SAFE).
 export const SAFE = { top: 220, bottom: 440, left: 72, right: 156 };
+const SAFE_DEFAULT = SAFE;
+// Figuren-Videos: zentraler Kern (Karim 2026-12-15), Mitte x 510. Muss mit CORE in src/VideoF.tsx uebereinstimmen.
+export const CORE_ZONE = { top: 330, bottom: 520, left: 140, right: 200 };
 const TEXT_LUMA = 60; // Hintergrund/Schimmer liegt unter ~30, Text deutlich darueber
 const NOISE = 25; // bis zu 25 helle Pixel je Zone gelten als Anti-Aliasing-Ueberhang kursiver Glyphen, nicht als Text
 
@@ -14,7 +17,7 @@ export function grayImage(file) {
 }
 
 // Zaehlt helle (Text-)Pixel in den verbotenen Raendern und im Inhaltsbereich.
-export function zoneReport(file) {
+export function zoneReport(file, SAFE = SAFE_DEFAULT) {
   const { data } = grayImage(file);
   const r = { top: 0, bottom: 0, left: 0, right: 0, content: 0 };
   for (let y = 0; y < H; y++) {

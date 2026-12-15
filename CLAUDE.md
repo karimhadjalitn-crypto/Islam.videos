@@ -86,3 +86,5 @@ Seit 2026-12-14 liegt der Fokus auf den Redner-Clips (`clipstudio/`), eigener Ti
   - Laenge: eher kuerzer (Ziel 20-35 s). Das Tor gibt ab 85 Woertern einen Hinweis; zuerst Wiederholungen und Fuellsaetze kuerzen und Karim Vorschlaege machen.
   - Dunkler Grund mit Verlauf, Leuchten nur auf Schluesselwoertern, Serif-Kursiv fuer Quellen, Fokus-Zug am Szenenanfang, sparsame SFX.
   - sujud v1 ist freigegeben und bleibt wie es ist.
+  - **Zentral statt am Rand (Karim 2026-12-15):** TikTok blendet oben, unten und rechts eigene Elemente ein; Text und Animationen sitzen daher zentral, nicht zu weit links, die Animationen dafuer kleiner. Kern bei Figuren-Videos: x 140-880 (Mitte 510), y 330-1400 (`CORE` in `src/VideoF.tsx`; `check-video` prueft denselben Kasten). Kein neuer Rahmen, keine Farbaenderung am Rand: nur die Lage und Groesse der Elemente aendern sich. Gilt als Regel fuer alle Pipelines; das Clip-Studio ist noch nicht darauf angepasst.
+  - **Kein neues Video ohne Auftrag:** Regel- und Lage-Aenderungen gelten fuer kuenftige Videos. Bereits gelieferte Videos nicht von selbst neu rendern.

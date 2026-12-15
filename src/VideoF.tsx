@@ -26,8 +26,11 @@ const blur = (px: number) => (px > 0.05 ? `blur(${px.toFixed(2)}px)` : undefined
 const TEXT = "#E9E5DC";
 const MUTED = "#8E8A82";
 const GOLD = "#D8C08A";
-const GROUND = 1335;
-const FS = 1.42; // Massstab der Hauptfigur
+// Zentraler Kern (Karim 2026-12-15): TikTok blendet oben, unten und rechts eigene Elemente ein; alles Wichtige bleibt in diesem Kasten
+// (x 140-880, y 330-1400, Mitte x 510, nicht zu weit links), die Animationen sind dafuer kleiner. check-video prueft denselben Kasten.
+export const CORE = { x: 140, w: 740, cx: 510, top: 410 };
+const GROUND = 1210;
+const FS = 1.0; // Massstab der Hauptfigur
 const glowText = (k: number) => (k > 0.01 ? `0 0 ${(18 * k).toFixed(1)}px rgba(255,255,255,${(0.55 * k).toFixed(2)}), 0 0 ${(4 * k).toFixed(1)}px rgba(255,255,255,${(0.6 * k).toFixed(2)})` : undefined);
 
 // Woerter erscheinen zu ihrer Sprechzeit; `all` zeigt alle sofort (Hook ab Frame 0).
@@ -54,11 +57,11 @@ const Words: React.FC<{ words: Wd[]; t: number; size: number; serif?: boolean; a
   </div>
 );
 
-const At: React.FC<{ top: number; children: React.ReactNode; left?: number; width?: number }> = ({ top, children, left = 72, width = 852 }) => (
+const At: React.FC<{ top: number; children: React.ReactNode; left?: number; width?: number }> = ({ top, children, left = CORE.x, width = CORE.w }) => (
   <div style={{ position: "absolute", top, left, width }}>{children}</div>
 );
 
-const Label: React.FC<{ text: string; a: number; size?: number }> = ({ text, a, size = 40 }) => (
+const Label: React.FC<{ text: string; a: number; size?: number }> = ({ text, a, size = 34 }) => (
   <div data-tb="source" style={{ fontFamily: fonts.serif, fontStyle: "italic", fontWeight: 500, fontSize: size, color: GOLD, textAlign: "center", opacity: a, letterSpacing: 0.5 }}>{text}</div>
 );
 
@@ -79,12 +82,12 @@ const Stage: React.FC<{ keys: Key[]; t: number; opacity?: number; glow?: number;
   let cx = 0;
   for (let i = 0; i < 8; i++) cx += centerX(poseAt(keys, Math.max(0, t - i * 0.08)));
   cx /= 8;
-  const x0 = 540 - cx * FS - 40;
+  const x0 = CORE.cx - cx * FS;
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
       <GlowDefs id="fg" />
       <line x1={0} y1={GROUND + 2} x2={1080} y2={GROUND + 2} stroke="#FFFFFF" strokeOpacity={0.07 * opacity} strokeWidth={2} />
-      <rect x={x0 - 50 * FS} y={GROUND - 1} width={330 * FS} height={9} rx={4} fill="none" stroke="#FFFFFF" strokeOpacity={0.22 * opacity} strokeWidth={2} />
+      <rect x={x0 - 90 * FS} y={GROUND - 1} width={420 * FS} height={9} rx={4} fill="none" stroke="#FFFFFF" strokeOpacity={0.22 * opacity} strokeWidth={2} />
       {trails && [3, 2, 1].map((i) => (
         <Figure key={i} id="fg" pose={poseAt(keys, Math.max(0, t - i * 0.07))} x={x0} y={GROUND} scale={FS} opacity={opacity * (0.32 - i * 0.08)} />
       ))}
@@ -98,15 +101,15 @@ const Rows: React.FC<{ t: number; from: number }> = ({ t, from }) => {
   const S = POSES.sujud;
   const figs: React.ReactNode[] = [];
   for (const d of [2, 1, 0]) {
-    const sc = 1.1 - d * 0.2, gy = GROUND - d * 120, o = 1 - d * 0.32;
+    const sc = 0.9 - d * 0.15, gy = GROUND - d * 110, o = 1 - d * 0.32;
     const appear = (i: number) => interpolate(t, [from + 0.05 + i * 0.09, from + 0.45 + i * 0.09], [0, 1], { ...clamp, easing: ease });
-    figs.push(<Figure key={`m${d}`} id="rw" uid={`rw-m${d}`} pose={S} x={500 + d * 80} y={gy} scale={sc} opacity={o * appear(d)} />);
-    figs.push(<Figure key={`f${d}`} id="rw" uid={`rw-f${d}`} pose={S} x={130 + d * 80} y={gy} scale={sc} female opacity={o * appear(d + 3)} />);
+    figs.push(<Figure key={`m${d}`} id="rw" uid={`rw-m${d}`} pose={S} x={500 + d * 40} y={gy} scale={sc} opacity={o * appear(d)} />);
+    figs.push(<Figure key={`f${d}`} id="rw" uid={`rw-f${d}`} pose={S} x={160 + d * 40} y={gy} scale={sc} female opacity={o * appear(d + 3)} />);
   }
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
       <GlowDefs id="rw" strength={0.8} />
-      {[0, 1, 2].map((d) => <line key={d} x1={0} y1={GROUND + 2 - d * 120} x2={1080} y2={GROUND + 2 - d * 120} stroke="#FFFFFF" strokeOpacity={0.07 - d * 0.02} strokeWidth={2} />)}
+      {[0, 1, 2].map((d) => <line key={d} x1={0} y1={GROUND + 2 - d * 110} x2={1080} y2={GROUND + 2 - d * 110} stroke="#FFFFFF" strokeOpacity={0.07 - d * 0.02} strokeWidth={2} />)}
       {figs}
     </svg>
   );
@@ -153,9 +156,9 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
     if (k === "hadith") {
       text = (
         <>
-          <At top={250}><Label text={src.hadith ?? ""} a={fade(s.from + 0.1)} /></At>
-          <At top={330}><Words words={before(s, /^said:?$/)} t={tt} size={42} color={MUTED} weight={500} split={false} bounce={bounce} /></At>
-          <At top={420}><Words words={after(s, /^said:?$/)} t={tt} size={70} serif lh={1.12} split={false} bounce={bounce} /></At>
+          <At top={CORE.top}><Label text={src.hadith ?? ""} a={fade(s.from + 0.1)} /></At>
+          <At top={CORE.top + 66}><Words words={before(s, /^said:?$/)} t={tt} size={36} color={MUTED} weight={500} split={false} bounce={bounce} /></At>
+          <At top={CORE.top + 140}><Words words={after(s, /^said:?$/)} t={tt} size={58} serif lh={1.12} split={false} bounce={bounce} /></At>
         </>
       );
     } else if (k === "verse") {
@@ -166,15 +169,15 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
       const en = v.english.split(/(?=But prostrate)/);
       text = (
         <>
-          <At top={250}><Words words={before(s, /^Quran:?$/)} t={tt} size={42} color={MUTED} weight={500} bounce={bounce} /></At>
-          <At top={330}>
-            <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 78, lineHeight: 1.7, textAlign: "center", color: TEXT, opacity: fade(s.from + 0.05, 0.5) }}>
+          <At top={CORE.top}><Words words={before(s, /^Quran:?$/)} t={tt} size={36} color={MUTED} weight={500} bounce={bounce} /></At>
+          <At top={CORE.top + 80}>
+            <div data-tb="arabic" dir="rtl" lang="ar" style={{ fontFamily: fonts.arabic, fontSize: 66, lineHeight: 1.7, textAlign: "center", color: TEXT, opacity: fade(s.from + 0.05, 0.5) }}>
               {ar.map((w, i) => (
                 <span key={i} style={{ color: i >= spokenFrom && hl > 0 ? "#FFFFFF" : i >= spokenFrom ? TEXT : MUTED, textShadow: i >= spokenFrom ? glowText(hl) : undefined }}>{w + (i < ar.length - 1 ? " " : "")}</span>
               ))}
             </div>
             <div style={{ height: 26 }} />
-            <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 500, fontSize: 50, lineHeight: 1.25, textAlign: "center", opacity: fade(s.from + 0.15, 0.5) }}>
+            <div data-tb="text" style={{ fontFamily: fonts.serif, fontWeight: 500, fontSize: 42, lineHeight: 1.25, textAlign: "center", opacity: fade(s.from + 0.15, 0.5) }}>
               <span style={{ color: MUTED }}>{en[0]}</span>
               <span style={{ color: hl > 0 ? "#FFFFFF" : TEXT, textShadow: glowText(hl) }}>{en[1] ?? ""}</span>
             </div>
@@ -189,8 +192,8 @@ export const VideoF: React.FC<{ tl: TimelineF }> = ({ tl }) => {
       const labelAt = s.from + 0.25;
       text = (
         <>
-          <At top={k === "rows" ? 300 : 280}><Words words={s.words} t={tt} size={s.role === "hook" ? 78 : 74} all={s.id === S[0].id} bounce={bounce} /></At>
-          {label && <At top={GROUND + 40}><Label text={label} a={s.id === S[0].id ? 1 : fade(labelAt)} size={36} /></At>}
+          <At top={CORE.top}><Words words={s.words} t={tt} size={s.role === "hook" ? 66 : 62} all={s.id === S[0].id} bounce={bounce} /></At>
+          {label && <At top={GROUND + 34}><Label text={label} a={s.id === S[0].id ? 1 : fade(labelAt)} size={30} /></At>}
         </>
       );
     }
