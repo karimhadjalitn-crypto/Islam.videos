@@ -69,6 +69,7 @@ Eigenstaendiges Projekt. Nichts aus anderen Projekten importieren oder vermische
 - Bild: Hook-Zeile ab Frame 0 komplett lesbar, kein blur(0px), keine Karten. Arabische Textboxen sind in der Layoutpruefung hoeher als das sichtbare Glyph (ca. 2,4 x Schriftgroesse): Abstand dafuer einplanen.
 
 ## Schwerpunkt
+- **Stand 2026-12-15: Die ElevenLabs-Skript-Pipeline (Format A/B, Figuren-Video) ruht** (Karim: erstmal deaktivieren). Nicht von selbst neue Videos damit bauen. Quran-Videos laufen in einem eigenen Projekt `quran.videos` (anderer Chat, Wissen von hier ist dorthin kopiert).
 Seit 2026-12-14 liegt der Fokus auf den Redner-Clips (`clipstudio/`), eigener TikTok-Account. Die ElevenLabs-Videos (Format A/B) ruhen, bis Karim sie wieder will.
 
 ## Redner-Clips: eigenes Studio
