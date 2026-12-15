@@ -85,3 +85,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 56. (2026-12-15) Pipeline-Seiten (Artefakte) bei Aenderungen still aktualisieren, Link nicht jedes Mal schicken. Nur auf Nachfrage oder wenn eine Seite neu ist.
 57b. (2026-12-15) Redner-Fenster: Lichtschein dahinter, kein weisser Rand, abgerundet, etwas groesser. Standard im schwarzen Look (rahmen "leuchten").
 57c. (2026-12-15) Redner-Fenster BREITER (nicht hoeher): x -10, w 1100, h 640. Hoeher war falsch verstanden. Standard im schwarzen Look.
+57d. (2026-12-15) Redner-Fenster weiter unten (y 440), Icon+Wort ab y 1140. Karim: "so ist sehr gut".

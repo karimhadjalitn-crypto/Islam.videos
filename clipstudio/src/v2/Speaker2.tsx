@@ -33,7 +33,7 @@ export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: numbe
   const core = React.useContext(CoreCtx);
   const rahmen = React.useContext(RahmenCtx);
   const R0 = !core ? RECT[mode] : mode === "band" ? { ...RECT.band, x: 96, w: 888, rad: 14 } : mode === "frame" ? { ...RECT.frame, y: 250, h: 600 } : mode === "small" ? { ...RECT.small, x: 302, w: 476, h: 268 } : RECT[mode]; // im Kern: kleiner Rahmen etwas groesser, kein Rand-zu-Rand-Band // im Kern kein Rand-zu-Rand-Band (rechts liegt TikTok-Oberflaeche)
-  const R = rahmen === "leuchten" && mode === "frame" ? { ...R0, x: -10, w: 1100, h: 640, y: 300, rad: 44 } : (rahmen === "rund" || rahmen === "rundglow") && mode !== "tv" ? { ...R0, rad: 44 } : R0;
+  const R = rahmen === "leuchten" && mode === "frame" ? { ...R0, x: -10, w: 1100, h: 640, y: 440, rad: 44 } : (rahmen === "rund" || rahmen === "rundglow") && mode !== "tv" ? { ...R0, rad: 44 } : R0;
   const settle = r(t, from, from + 0.45, 1.03, 1);
   const push = mode === "band" ? r(t, from, to, 1, 1.06, inOut) : 1; // langsamer Zoom im Band
   const tvK = r(t, from - 0.05, from + 0.6, 0, 1, inOut);

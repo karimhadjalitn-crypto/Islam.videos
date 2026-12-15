@@ -42,7 +42,7 @@ const IconShow: React.FC<{ t: number; icons: NonNullable<Scene2["icons"]>; ink: 
   const col = ic.lead ? lead : ink;
   const px = Math.min(150, fitPx(ic.w.map((w) => clean(w.text)).join(" "), "l"));
   return (
-    <div style={{ position: "absolute", left: 96, width: MAXW, top: lz ? 1000 : 905, textAlign: "center", scale: String(pop) }}>
+    <div style={{ position: "absolute", left: 96, width: MAXW, top: lz ? 1140 : 905, textAlign: "center", scale: String(pop) }}>
       <div style={{ display: "flex", justifyContent: "center" }}><LineIcon name={ic.name} k={k} size={lz ? 280 : 330} color={col} width={4.5} /></div>
       <div style={{ marginTop: 6, fontFamily: FONT, fontWeight: 800, fontStyle: "italic", fontSize: px, letterSpacing: -5, lineHeight: 1, color: col }}>
         {ic.w.map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="l" px={px} color={col} bounce /></React.Fragment>)}
