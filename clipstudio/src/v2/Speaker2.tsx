@@ -2,7 +2,7 @@
 // Kein Gleiten quer durchs Bild: Szenenwechsel sind harte Schnitte, das Bild setzt sich nur kurz (Skalierung 1,03 -> 1).
 import React from "react";
 import { OffthreadVideo, staticFile } from "remotion";
-import { K, FONT, SERIF } from "./theme2";
+import { K, FONT, SERIF, CoreCtx } from "./theme2";
 import { r, lin, inOut } from "../lib";
 
 export type Mode = "frame" | "small" | "band" | "tv" | "hidden";
@@ -30,7 +30,8 @@ const Monitor: React.FC<{ k: number }> = ({ k }) => {
 
 export const Speaker2: React.FC<{ t: number; mode: Mode; from: number; to: number; src: string; name?: string; ink: string; grade?: "dark" | "light" }> = ({ t, mode, from, to, src, name, ink, grade }) => {
   if (mode === "hidden") return null;
-  const R = RECT[mode];
+  const core = React.useContext(CoreCtx);
+  const R = core && mode === "band" ? { ...RECT.band, x: 96, w: 888 } : RECT[mode]; // im Kern kein Rand-zu-Rand-Band (rechts liegt TikTok-Oberflaeche)
   const settle = r(t, from, from + 0.45, 1.03, 1);
   const push = mode === "band" ? r(t, from, to, 1, 1.06, inOut) : 1; // langsamer Zoom im Band
   const tvK = r(t, from - 0.05, from + 0.6, 0, 1, inOut);

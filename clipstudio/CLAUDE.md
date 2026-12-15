@@ -66,3 +66,10 @@ Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwa
 - **Erstes Bild: lesbar, aber nicht ueberrumpeln.** Ab Bild 0 steht der erste Satz ruhig da (kein Anlauf mit leerem Bild), aber ohne laute Effekte: keine Slams/Blitze/Boom-Einschlaege im ersten Bild, keine Ueberladung. Name des Redners klein und dezent.
 - **Nasheeds** (Karim fragte, 2026-12-15): ohne Instrumente, nur wenn Lizenz geklaert; Datei von Karim, unter der Rede leise mit Ducking, weich ein-/ausblenden. Ob "ohne Instrumente" stimmt, kann ich nicht hoeren: Karim entscheidet. Noch nicht eingebaut.
 - **Hook-Check im Prüfbericht** (aus R5/R6, siehe `REFERENZEN.md`): in `clip.mjs` das Feld `hook: { context, lean, payoffAt, snapback }` ausfuellen; `make.mjs` schreibt es in den Bericht. Fehlt es, steht dort eine Erinnerung. Nur Vorschlaege machen, wenn der Anfang schwach ist; den Anfang bestimmt Karim.
+
+## Zentral-Regel (Karim, 2026-12-15, gilt auch fuer die Prediger-Clips)
+- TikTok legt oben, unten und rechts eigene Oberflaeche ueber das Bild. Redner-Rahmen, Text, Verse und Grafiken liegen deshalb **zentral** im Kern: x 140-880, y 330-1400, nicht zu weit links, dafuer etwas kleiner.
+- **Kein neuer Rand, keine Farbaenderung am Rand**: nur Position und Groesse aendern. Der Grund (Verlauf, Korn) bleibt vollflaechig.
+- Technik: `core: true` (Standard fuer neue Clips, `clip.mjs` kann `core: false` setzen) setzt den gesamten Vordergrund in `VideoV2.tsx` per `CORE` (Faktor 0,833, Ursprung 140/330). Im Kern gibt es kein Rand-zu-Rand-Band (Speaker `band` wird so breit wie `frame`).
+- ayman-2 und ayman-3 haben `core: false` (so geliefert, bleiben reproduzierbar). Nichts davon ohne Karims Wunsch neu rendern.
+- Geprueft nur an Standbildern von ayman-3 mit Overlay der TikTok-Zonen; ein voller Clip im neuen Layout wurde noch nicht gebaut. Beim naechsten Clip Standbilder aller Szenentypen ansehen (Verse, `rank`, Band, Monitor).

@@ -1,3 +1,4 @@
+import React from "react";
 // Stil v2: eine Leitfarbe pro Video (aus dem Zeitplan) + Off-White, Tinte, Nachtblau. Eine Grotesk-Familie (Inter Tight).
 export const K = { light: "#F1F0EB", ink: "#101522", dark: "#0B111C", white: "#FFFFFF", paper: "#E9E7E1", night: "#0A0E16", snow: "#EEF0F3" };
 export const SERIF = '"Cormorant Garamond", serif'; // nur fuer kleine Beschriftungen (kursiv)
@@ -20,6 +21,10 @@ export const SIZE = {
   xxl: { px: 300, weight: 800, italic: true, ls: -11 },
 } as const;
 export type SizeKey = keyof typeof SIZE;
+// Zentral-Regel (Karim, 2026-12-15): TikTok legt oben, unten und rechts eigene Oberflaeche ueber das Bild. Alles Inhaltliche liegt im Kern
+// x 140-880, y 330-1400; der Inhalt wird als Ganzes dorthin gesetzt (nur Position und Groesse, kein neuer Rand, keine Farbaenderung).
+export const CORE = { x: 140, y: 330, s: 0.833, srcX: 96, srcY: 210 };
+export const CoreCtx = React.createContext(false);
 export const MAXW = 888; // nutzbare Breite (x 96 bis 984)
 // Grosse Woerter passend machen (Naeherung: mittlere Zeichenbreite 0,56 em bei 800 kursiv)
 export const fitPx = (text: string, size: SizeKey, maxW = MAXW) => {

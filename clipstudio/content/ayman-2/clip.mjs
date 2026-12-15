@@ -2,6 +2,7 @@
 // Zahlen in den Szenen sind Wort-Indizes im Transkript (Quellzeit). Woerter ausserhalb der Segmente fallen weg.
 export const clip = {
   version: 2,
+  core: false, // altes Layout (vor der Zentral-Regel vom 2026-12-15), damit der gelieferte Clip reproduzierbar bleibt
   slug: "ayman-2",
   speaker: "Akhi Ayman",
   source: "Akhi Ayman",
