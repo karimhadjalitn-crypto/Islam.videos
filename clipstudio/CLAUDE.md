@@ -58,3 +58,10 @@ Karim: "ab jetzt dunkel". Grundton tiefes Blauschwarz (Verlauf, nie reines Schwa
 - `replace` mit `""` blendet ein Wort aus (z. B. zweiter Teil von "ta 'ala").
 - Schnitt: nie mitten in einen Gedanken schneiden, der hoerbar weitergeht (ayman-3: "They will reply | I used to be" wirkte abgehackt, Karim). Lieber den angefangenen Satzteil ganz weglassen, Frage direkt in die Antwort.
 - Koranverse im Clip (Karim findet gut, dass Stelle und Angabe dastehen, beibehalten): Text von api.quran.com (Uthmani) und Tafsir Ibn Kathir (quran.com) pruefen, in `verses` festhalten; landet im Pruefbericht.
+
+## Einstieg und Laenge (Karim, 2026-12-15, nach Blick in die TikTok-Zahlen: die meisten gehen in den ersten Sekunden)
+- **Der Redner redet ab 0,0 s.** Kein Anlauf, keine Atempause, keine Stille am Anfang. Segment 1 beginnt auf dem ersten hoerbaren Laut. `make.mjs` warnt, wenn die ersten 0,25 s fast still sind oder das erste Wort spaet kommt.
+- **Wo das Video anfaengt (welcher Satz), entscheidet Karim.** Nicht von mir umstellen. Ich darf einen staerkeren Einstieg vorschlagen, aber nur als Vorschlag.
+- **Laenge:** eher kuerzer, Ziel 20-30 s (alles darueber nur, wenn Karim es will oder der Gedanke sonst nicht traegt). `v2.mjs` gibt ab 30 s einen Hinweis. Bei zu langen Clips Wiederholungen, Fuellsaetze und Pausen zuerst kuerzen und Karim Kuerzungsvorschlaege machen.
+- **Erstes Bild: lesbar, aber nicht ueberrumpeln.** Ab Bild 0 steht der erste Satz ruhig da (kein Anlauf mit leerem Bild), aber ohne laute Effekte: keine Slams/Blitze/Boom-Einschlaege im ersten Bild, keine Ueberladung. Name des Redners klein und dezent.
+- **Nasheeds** (Karim fragte, 2026-12-15): ohne Instrumente, nur wenn Lizenz geklaert; Datei von Karim, unter der Rede leise mit Ducking, weich ein-/ausblenden. Ob "ohne Instrumente" stimmt, kann ich nicht hoeren: Karim entscheidet. Noch nicht eingebaut.

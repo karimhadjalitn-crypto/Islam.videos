@@ -111,6 +111,9 @@ const stages = {
     const a = cutArgs(clip, P.video, P.audio);
     run("ffmpeg", a.video, "Bild schneiden (Segmente, jedes Bild ein Schluesselbild)");
     run("ffmpeg", a.audio, "Ton schneiden (Segmente mit kurzen Blenden)");
+    // Der Redner muss ab 0,0 s sprechen: Pegel der ersten 0,25 s pruefen (Karim 2026-12-15)
+    const head = spawnSync("bash", ["-c", `ffmpeg -hide_banner -nostats -t 0.25 -i "${P.audio}" -af volumedetect -f null - 2>&1 | grep max_volume`], { encoding: "utf8" }).stdout.match(/(-?[\d.]+) dB/);
+    if (head && +head[1] < -30) console.warn(`WARNUNG: erste 0,25 s sind fast still (max ${head[1]} dB). Der Redner soll sofort reden: Segmentanfang nach hinten schieben.`);
   } : () => {
     // -g 1 -bf 0: jedes Bild ein Schluesselbild, sonst fehlen beim Rendern Teile des Videofensters
     run("ffmpeg", ["-y", "-v", "error", "-i", clip.input, "-t", String(total), "-an", "-vf", "scale=1280:720,fps=30", "-c:v", "libx264", "-crf", "17", "-g", "1", "-bf", "0", "-pix_fmt", "yuv420p", P.video], "Bild schneiden");

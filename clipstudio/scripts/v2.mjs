@@ -20,6 +20,10 @@ export function buildTimelineV2(clip, raw) {
   };
   const ws = (arr) => arr.filter((i) => clip.replace?.[i] !== "").map(W); // Ersetzung "" = Wort nicht anzeigen
   const segStarts = segs.map((s) => s.a);
+  // Regeln von Karim (2026-12-15): der Redner redet ab 0,0 s (kein Anlauf, keine Atempause); Laenge eher kuerzer (Ziel 20-30 s).
+  const lead0 = raw[clip.scenes[0].start].start - segs[0].a;
+  if (lead0 > 0.15) console.warn(`WARNUNG: erstes Wort beginnt ${lead0.toFixed(2)} s nach dem Segmentanfang -> Segment 1 spaeter beginnen lassen (Redner soll sofort reden).`);
+  if (total > 30) console.warn(`HINWEIS: Laenge ${total.toFixed(1)} s (Ziel 20-30 s). Kuerzen oder Karim fragen, ob die Laenge so gewollt ist.`);
   const scenes = clip.scenes.map((s, k) => {
     // Szene beginnt kurz vor ihrem ersten Wort; beginnt dort ein neues Segment, genau am Schnitt (verdeckt den Sprung im Bild)
     const firstRaw = raw[s.start].start;
