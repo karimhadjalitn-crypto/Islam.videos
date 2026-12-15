@@ -81,3 +81,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 
 53. (2026-12-15) Die Zentral-Regel (oben/unten/rechts TikTok-Oberflaeche, Inhalt in den Kern, kleiner, kein neuer Rand) war auch fuer die Prediger-Clips gemeint. Clip-Studio: `core`-Layout eingebaut (`CORE` in `clipstudio/src/v2/theme2.ts`), Standard fuer neue Clips, ayman-2/3 bleiben alt. Nur an Standbildern geprueft.
 54. (2026-12-15) Karim schickte einen TikTok-Screenshot von ayman-3 und schrieb "Baue es dementsprechend um". Ich habe ayman-3 neu gerendert; das war nicht gewollt ("Unnötig"). "Umbauen" heisst: Pipeline/Layout fuer kuenftige Clips anpassen, nicht das gelieferte Video neu rendern. Im Zweifel kurz fragen. ayman-3 wurde auf den gelieferten Stand zurueckgesetzt (core: false).
+55. (2026-12-15) Redner, wenn eingeblendet, mittig statt links (Karim: kommt auf TikTok besser an). Im Kern-Layout umgesetzt, der kleine Rahmen (small) zentriert; nur fuer neue Clips.

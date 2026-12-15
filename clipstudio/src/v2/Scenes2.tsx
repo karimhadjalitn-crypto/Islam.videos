@@ -1,6 +1,6 @@
 // Szenen in Stil v2. Jede Szene: eine Idee, 1-2 Bewegungen, harter Schnitt zur naechsten.
 import React from "react";
-import { K, FONT, ARABIC, SERIF, Bg, bgColor, fg, MAXW } from "./theme2";
+import { K, FONT, ARABIC, SERIF, Bg, bgColor, fg, MAXW, CoreCtx } from "./theme2";
 import { TypoBlock, Subs2, Word, Wd2, Line } from "./Type2";
 import { Speaker2, Mode } from "./Speaker2";
 import { LineIcon } from "./Icons2";
@@ -43,13 +43,14 @@ const Typo: React.FC<P> = ({ t, s, lead, src, speakerName }) => {
 
 // Liste: Zeile fuer Zeile, mit sich zeichnendem Symbol; die aktuelle Zeile voll, fruehere treten zurueck
 const Ledger: React.FC<P> = ({ t, s, lead, src }) => {
+  const core = React.useContext(CoreCtx);
   const ink = fg(s.bg), soft = softOf(s.bg);
   const rows = s.rows ?? [];
   const active = rows.reduce((a, row, i) => (t >= row.w[0].at - 0.06 ? i : a), -1);
   return (
     <>
       <Speaker2 t={t} mode={s.speaker} from={s.from} to={s.to} src={src} ink={ink} grade={s.grade} />
-      <div style={{ position: "absolute", left: 572, top: 236, width: 412, fontFamily: FONT, fontSize: 44 }}>
+      <div style={core ? { position: "absolute", left: 96, top: 522, width: MAXW, textAlign: "center", fontFamily: FONT, fontSize: 44 } : { position: "absolute", left: 572, top: 236, width: 412, fontFamily: FONT, fontSize: 44 }}>
         {(s.header ?? []).map((w, j) => <React.Fragment key={j}>{j ? " " : null}<Word t={t} w={w} size="s" px={44} color={soft} /></React.Fragment>)}
       </div>
       {rows.map((row, i) => {
