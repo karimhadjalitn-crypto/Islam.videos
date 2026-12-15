@@ -69,7 +69,7 @@ export function buildTimelineV2(clip, raw) {
   });
   add("riser", total - RISER, -4);
   return {
-    version: 2, slug: clip.slug, fps: 30, totalSeconds: total, durationInFrames: Math.ceil(total * 30), lead: clip.lead, leadDeep: clip.leadDeep, look: clip.look, core: clip.core !== false,
+    version: 2, slug: clip.slug, fps: 30, totalSeconds: total, durationInFrames: Math.ceil(total * 30), lead: clip.lead, leadDeep: clip.leadDeep, look: clip.look, core: clip.core !== false, rahmen: clip.rahmen !== undefined ? (clip.rahmen ?? undefined) : (clip.look === "black" ? "leuchten" : undefined),
     clipFile: `clips/${clip.slug}.mp4`, speaker: clip.speaker, scenes, loop: { mode: "echo", echoSeconds: ECHO },
     segments: segs, sfx: sfx.sort((a, b) => a.at - b.at),
   };

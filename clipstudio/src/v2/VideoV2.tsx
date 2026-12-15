@@ -3,10 +3,10 @@
 import React from "react";
 import { AbsoluteFill, Freeze, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { SCENES, Scene2, bgColor } from "./Scenes2";
-import { bgFill, CORE, CoreCtx } from "./theme2";
+import { bgFill, CORE, CoreCtx, RahmenCtx, RahmenStil } from "./theme2";
 import { r, blur } from "../lib";
 
-export type TL2 = { version: 2; durationInFrames: number; totalSeconds: number; lead: string; leadDeep?: string; look?: "dark" | "black"; core?: boolean; clipFile: string; speaker: string; scenes: Scene2[]; loop: { echoSeconds: number } };
+export type TL2 = { version: 2; durationInFrames: number; totalSeconds: number; lead: string; leadDeep?: string; look?: "dark" | "black"; core?: boolean; rahmen?: RahmenStil; clipFile: string; speaker: string; scenes: Scene2[]; loop: { echoSeconds: number } };
 
 const Frame: React.FC<{ tl: TL2 }> = ({ tl }) => {
   const f = useCurrentFrame();
@@ -26,13 +26,13 @@ const Frame: React.FC<{ tl: TL2 }> = ({ tl }) => {
       {/* Randabfall nur auf dem Grund, unter dem Inhalt (Rednerbild bleibt unveraendert) */}
       {dark && !black && <AbsoluteFill style={{ background: "radial-gradient(130% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0," + (s.bg === "light" ? 0.16 : 0.42) + ") 100%)" }} />}
       <AbsoluteFill style={{ scale: String(push * (1 + focus * 0.035)), translate: drift, transformOrigin: "50% 42%", filter: blur(focus * 14) }}>
-        <CoreCtx.Provider value={!!tl.core}>
+        <RahmenCtx.Provider value={tl.rahmen}><CoreCtx.Provider value={!!tl.core}>
           {tl.core ? (
             <AbsoluteFill style={{ transformOrigin: "0 0", translate: `${CORE.x - CORE.srcX * CORE.s}px ${CORE.y - CORE.srcY * CORE.s}px`, scale: String(CORE.s) }}>
               <Comp t={t} s={s} lead={lead} src={tl.clipFile} speakerName={tl.speaker} />
             </AbsoluteFill>
           ) : <Comp t={t} s={s} lead={lead} src={tl.clipFile} speakerName={tl.speaker} />}
-        </CoreCtx.Provider>
+        </CoreCtx.Provider></RahmenCtx.Provider>
       </AbsoluteFill>
       <AbsoluteFill style={{ display: black ? "none" : undefined, opacity: s.bg === "light" ? 0.05 : dark ? 0.06 : 0.035, mixBlendMode: s.bg === "light" ? "multiply" : "screen", backgroundImage: `url(${staticFile("grain.png")})`, backgroundSize: "540px 960px", backgroundPosition: `${(f * 137) % 540}px ${(f * 89) % 960}px` }} />
     </AbsoluteFill>

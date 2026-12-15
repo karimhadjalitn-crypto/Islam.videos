@@ -83,3 +83,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 54. (2026-12-15) Karim schickte einen TikTok-Screenshot von ayman-3 und schrieb "Baue es dementsprechend um". Ich habe ayman-3 neu gerendert; das war nicht gewollt ("Unnötig"). "Umbauen" heisst: Pipeline/Layout fuer kuenftige Clips anpassen, nicht das gelieferte Video neu rendern. Im Zweifel kurz fragen. ayman-3 wurde auf den gelieferten Stand zurueckgesetzt (core: false).
 55. (2026-12-15) Redner, wenn eingeblendet, mittig statt links (Karim: kommt auf TikTok besser an). Im Kern-Layout umgesetzt, der kleine Rahmen (small) zentriert; nur fuer neue Clips.
 56. (2026-12-15) Pipeline-Seiten (Artefakte) bei Aenderungen still aktualisieren, Link nicht jedes Mal schicken. Nur auf Nachfrage oder wenn eine Seite neu ist.
+57b. (2026-12-15) Redner-Fenster: Lichtschein dahinter, kein weisser Rand, abgerundet, etwas groesser. Standard im schwarzen Look (rahmen "leuchten").
