@@ -42,3 +42,6 @@ Anlass: Ein Bekannter fand den Ayman-Clip "merkt man voll, ist von KI, bisschen 
 - Rednerbild je Szene fest: `frame`, `small`, `band` (volle Breite), `tv` (gezeichneter Monitor), `hidden`.
 - Bei unklarem Ton mit `medium.en` transkribieren: `python3 clipstudio/scripts/transcribe.py <video> <words.json> medium.en`.
 - Schriften: Inter Tight 400/500/700/800 normal+kursiv (latin + latin-ext fuer ā/ī/ū).
+
+## Referenzen und Colorgrading
+Alle Referenzen von Karim (R1-R4) und was daraus folgt: `clipstudio/REFERENZEN.md`. Neue Referenzen dort ergaenzen, alte nicht verwerfen. Wichtigste neue Erkenntnis (R4, @maxkinzel): Colorgrading ist ein eigener letzter Schritt, ein einheitlicher Look statt Flachfarben; "so viel wie noetig, so wenig wie moeglich".
