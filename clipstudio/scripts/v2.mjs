@@ -45,6 +45,14 @@ export function buildTimelineV2(clip, raw) {
     return o;
   });
   scenes.forEach((s, k) => { s.to = k + 1 < scenes.length ? scenes[k + 1].from : total; });
+  // Lesbarkeit (Karim, 2026-12-16): letztes Wort darf nicht nur einen Moment stehen, zu viele Woerter pro Sekunde -> kuerzen oder Animation
+  scenes.forEach((s, k) => {
+    const ws2 = [...(s.block?.lines ?? []).flatMap((l) => l.w), ...(s.icons ?? []).flatMap((i) => i.w)].sort((a, b) => a.at - b.at);
+    if (ws2.length < 2) return;
+    const last = ws2[ws2.length - 1], dwell = s.to - last.at, dur = s.to - Math.min(s.from, ws2[0].at), wps = ws2.length / dur;
+    if (dwell < 0.5) console.warn(`LESEN: Szene ${k} ("${ws2.map((w) => w.text).join(" ")}"): letztes Wort "${last.text}" nur ${dwell.toFixed(2)} s sichtbar -> Wort streichen, Szene teilen oder mit Animation arbeiten.`);
+    else if (wps > 3.2) console.warn(`LESEN: Szene ${k}: ${ws2.length} Woerter in ${dur.toFixed(1)} s (${wps.toFixed(1)}/s) ist zu schnell -> nur die wichtigsten Woerter zeigen.`);
+  });
   if (clip.look === "black") {
     const shown = scenes.filter((s) => s.speaker !== "hidden").reduce((a, s) => a + (s.to - s.from), 0) / total;
     if (shown < 0.6) console.warn(`HINWEIS: Redner nur ${(shown * 100).toFixed(0)} % der Zeit im Bild (Karim: nicht zu oft wegtun, Richtwert mind. 60 %, vor allem am Anfang mittig im Bild).`);

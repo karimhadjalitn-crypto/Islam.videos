@@ -88,3 +88,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 57d. (2026-12-15) Redner-Fenster weiter unten (y 440), Icon+Wort ab y 1140. Karim: "so ist sehr gut".
 58. (2026-12-16) Karim: ab jetzt bei den Clips nicht zu viel rausschneiden, nur wenn noetig oder wenn er es sagt. Lange Pausen kuerzen ist ok, Inhalt bleibt drin; inhaltliche Schnitte nur bei Pflicht-Gruenden (unbelegt/falsch) und dann im Bericht nennen.
 59. (2026-12-16) Karim: im Video nicht zu viel Text auf einmal zeigen, sonst geht es zu weit nach unten. Max. 2 Zeilen pro Textblock (Ausnahme: kurze Woerter), Text muss oberhalb der unteren TikTok-Zone bleiben. (Erst falsch als "kurze Chat-Antworten" verstanden.)
+60. (2026-12-16) Karim: Redner-Fenster ein Stueck nach rechts (mittig, x 20). Lesbarkeit: bei schnellem Reden nur wichtigste Woerter oder passende Animation, letztes Wort nicht nur einen Moment zeigen (Warnung LESEN: in v2.mjs). Gilt ab jetzt, nicht rueckwirkend.

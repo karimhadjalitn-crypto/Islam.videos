@@ -84,7 +84,7 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 - Vorschau-Beispiel (nur Standbilder, kein Video): `content/ayman-4b/clip.mjs` (ayman-4 im neuen Look). Geprueft nur an Standbildern; ein ganzer Clip in diesem Look wurde noch nicht gebaut. Unten im Bild bleibt im Kern viel Schwarz (Redner oben, Text/Bild darunter) - beim ersten echten Clip anschauen, ob das gut wirkt.
 
 ## Redner-Fenster im schwarzen Look: Lichtschein (Karim, 2026-12-15)
-- Standard bei `look: "black"`: `rahmen: "leuchten"` = weicher weisser Lichtschein HINTER dem Fenster, kein Rand/keine Linie, Ecken stark abgerundet (rad 44), Fenster breiter (x -10, w 1100, h 640, y 440; rechts ca. 70 px in der TikTok-Icon-Zone, mehr wird abgeschnitten; Icon+Wort darunter ab y 1140, Icon 280). Der dunkle Video-Schatten ist dabei aus.
+- Standard bei `look: "black"`: `rahmen: "leuchten"` = weicher weisser Lichtschein HINTER dem Fenster, kein Rand/keine Linie, Ecken stark abgerundet (rad 44), Fenster breiter (x 20, w 1100, h 640, y 440 -- 2026-12-16 um 30 px nach rechts, damit mittig; rechts ca. 70 px in der TikTok-Icon-Zone, mehr wird abgeschnitten; Icon+Wort darunter ab y 1140, Icon 280). Der dunkle Video-Schatten ist dabei aus.
 - Abschaltbar mit `rahmen: null` im clip.mjs. Nur fuer neue Clips, gelieferte nicht neu rendern.
 
 ## Schnitt-Regel (Karim, 2026-12-16)
@@ -94,3 +94,8 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 ## Text-Menge (Karim, 2026-12-16)
 - Nicht zu viel Text auf einmal: hoechstens 2 Zeilen pro Textblock (3 nur bei sehr kurzen Woertern). Lieber eine Szene mehr.
 - Grund: mit dem Redner-Fenster bei y 440-1080 rutscht ein 3-4-zeiliger Block zu weit nach unten (TikTok-Beschreibung ab Bild-y ~1420).
+
+## Lesbarkeit der Schrift (Karim, 2026-12-16)
+- Redet der Redner schnell oder viel, kommt man beim Lesen nicht mit (z. B. letztes Wort nur einen Moment sichtbar). Dann: nur die wichtigsten Woerter zeigen (Fuellwoerter weglassen) oder, wenn es passt, mit einer passenden Animation arbeiten (Wort gross einblenden/halten) statt jedes Wort zu schreiben.
+- Richtwert: letztes Wort einer Szene mind. ~0,5 s sichtbar, hoechstens ~3 Woerter/s. `v2.mjs` warnt mit `LESEN:`; Warnungen vor dem Rendern abarbeiten.
+- Redner-Fenster liegt jetzt etwas weiter rechts (x 20 statt -10), damit es mittig wirkt.
