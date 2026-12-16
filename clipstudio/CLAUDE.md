@@ -86,3 +86,7 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 ## Redner-Fenster im schwarzen Look: Lichtschein (Karim, 2026-12-15)
 - Standard bei `look: "black"`: `rahmen: "leuchten"` = weicher weisser Lichtschein HINTER dem Fenster, kein Rand/keine Linie, Ecken stark abgerundet (rad 44), Fenster breiter (x -10, w 1100, h 640, y 440; rechts ca. 70 px in der TikTok-Icon-Zone, mehr wird abgeschnitten; Icon+Wort darunter ab y 1140, Icon 280). Der dunkle Video-Schatten ist dabei aus.
 - Abschaltbar mit `rahmen: null` im clip.mjs. Nur fuer neue Clips, gelieferte nicht neu rendern.
+
+## Schnitt-Regel (Karim, 2026-12-16)
+- Nicht zu viel rausschneiden. Inhalt bleibt drin, nur wenn noetig (unbelegt/falsch, Rote Linien) oder wenn Karim es sagt. Lange Pausen (> ~0,9 s) kuerzen ist ok.
+- Die 20-30-s-Faustregel tritt dahinter zurueck: lieber laenger als Inhalt weglassen.
