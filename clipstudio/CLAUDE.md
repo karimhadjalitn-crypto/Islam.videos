@@ -90,3 +90,7 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 ## Schnitt-Regel (Karim, 2026-12-16)
 - Nicht zu viel rausschneiden. Inhalt bleibt drin, nur wenn noetig (unbelegt/falsch, Rote Linien) oder wenn Karim es sagt. Lange Pausen (> ~0,9 s) kuerzen ist ok.
 - Die 20-30-s-Faustregel tritt dahinter zurueck: lieber laenger als Inhalt weglassen.
+
+## Text-Menge (Karim, 2026-12-16)
+- Nicht zu viel Text auf einmal: hoechstens 2 Zeilen pro Textblock (3 nur bei sehr kurzen Woertern). Lieber eine Szene mehr.
+- Grund: mit dem Redner-Fenster bei y 440-1080 rutscht ein 3-4-zeiliger Block zu weit nach unten (TikTok-Beschreibung ab Bild-y ~1420).

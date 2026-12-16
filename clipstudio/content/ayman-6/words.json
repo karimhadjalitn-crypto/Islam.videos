@@ -1,0 +1,637 @@
+[
+ {
+  "text": "Are",
+  "start": 0.32,
+  "end": 0.46
+ },
+ {
+  "text": "we",
+  "start": 0.46,
+  "end": 0.56
+ },
+ {
+  "text": "not",
+  "start": 0.56,
+  "end": 0.68
+ },
+ {
+  "text": "forgetting",
+  "start": 0.68,
+  "end": 1.0
+ },
+ {
+  "text": "ourselves",
+  "start": 1.0,
+  "end": 1.42
+ },
+ {
+  "text": "akhir?",
+  "start": 1.42,
+  "end": 1.74
+ },
+ {
+  "text": "We've",
+  "start": 2.95,
+  "end": 3.24
+ },
+ {
+  "text": "forgotten",
+  "start": 3.24,
+  "end": 3.48
+ },
+ {
+  "text": "our",
+  "start": 3.48,
+  "end": 3.76
+ },
+ {
+  "text": "identity",
+  "start": 3.76,
+  "end": 4.34
+ },
+ {
+  "text": "as",
+  "start": 5.5,
+  "end": 5.66
+ },
+ {
+  "text": "the",
+  "start": 5.66,
+  "end": 5.84
+ },
+ {
+  "text": "Sheikh",
+  "start": 5.84,
+  "end": 6.0
+ },
+ {
+  "text": "mentioned",
+  "start": 6.0,
+  "end": 6.4
+ },
+ {
+  "text": "earlier",
+  "start": 6.4,
+  "end": 6.98
+ },
+ {
+  "text": "The",
+  "start": 7.85,
+  "end": 8.06
+ },
+ {
+  "text": "Insan",
+  "start": 8.06,
+  "end": 8.54
+ },
+ {
+  "text": "and",
+  "start": 8.54,
+  "end": 9.24
+ },
+ {
+  "text": "the",
+  "start": 9.24,
+  "end": 9.48
+ },
+ {
+  "text": "jinn",
+  "start": 9.48,
+  "end": 9.64
+ },
+ {
+  "text": "were",
+  "start": 9.64,
+  "end": 9.82
+ },
+ {
+  "text": "created",
+  "start": 9.82,
+  "end": 10.26
+ },
+ {
+  "text": "for",
+  "start": 10.26,
+  "end": 10.5
+ },
+ {
+  "text": "one",
+  "start": 10.5,
+  "end": 10.72
+ },
+ {
+  "text": "purpose,",
+  "start": 10.72,
+  "end": 11.18
+ },
+ {
+  "text": "bro",
+  "start": 11.44,
+  "end": 12.0
+ },
+ {
+  "text": "Is",
+  "start": 13.0,
+  "end": 13.2
+ },
+ {
+  "text": "to",
+  "start": 13.2,
+  "end": 13.42
+ },
+ {
+  "text": "worship",
+  "start": 13.42,
+  "end": 13.7
+ },
+ {
+  "text": "Allah",
+  "start": 13.7,
+  "end": 14.06
+ },
+ {
+  "text": "subhanahu",
+  "start": 14.06,
+  "end": 14.56
+ },
+ {
+  "text": "wa",
+  "start": 14.56,
+  "end": 14.68
+ },
+ {
+  "text": "ta",
+  "start": 14.68,
+  "end": 14.84
+ },
+ {
+  "text": "'ala",
+  "start": 14.84,
+  "end": 14.94
+ },
+ {
+  "text": "to",
+  "start": 14.94,
+  "end": 15.16
+ },
+ {
+  "text": "your",
+  "start": 15.16,
+  "end": 15.36
+ },
+ {
+  "text": "best",
+  "start": 15.36,
+  "end": 15.56
+ },
+ {
+  "text": "of",
+  "start": 15.56,
+  "end": 15.76
+ },
+ {
+  "text": "your",
+  "start": 15.76,
+  "end": 15.94
+ },
+ {
+  "text": "abilities",
+  "start": 15.94,
+  "end": 16.62
+ },
+ {
+  "text": "You",
+  "start": 18.05,
+  "end": 18.24
+ },
+ {
+  "text": "please",
+  "start": 18.24,
+  "end": 18.62
+ },
+ {
+  "text": "Allah",
+  "start": 18.62,
+  "end": 18.9
+ },
+ {
+  "text": "subhanahu",
+  "start": 18.9,
+  "end": 19.32
+ },
+ {
+  "text": "wa",
+  "start": 19.32,
+  "end": 19.46
+ },
+ {
+  "text": "ta",
+  "start": 19.46,
+  "end": 19.56
+ },
+ {
+  "text": "'ala",
+  "start": 19.56,
+  "end": 19.58
+ },
+ {
+  "text": "to",
+  "start": 19.58,
+  "end": 19.8
+ },
+ {
+  "text": "your",
+  "start": 19.8,
+  "end": 20.0
+ },
+ {
+  "text": "best",
+  "start": 20.0,
+  "end": 20.22
+ },
+ {
+  "text": "of",
+  "start": 20.22,
+  "end": 20.42
+ },
+ {
+  "text": "your",
+  "start": 20.42,
+  "end": 20.6
+ },
+ {
+  "text": "abilities",
+  "start": 20.6,
+  "end": 21.36
+ },
+ {
+  "text": "What",
+  "start": 22.55,
+  "end": 22.8
+ },
+ {
+  "text": "of",
+  "start": 22.8,
+  "end": 22.94
+ },
+ {
+  "text": "a",
+  "start": 22.94,
+  "end": 23.1
+ },
+ {
+  "text": "religion",
+  "start": 23.1,
+  "end": 23.58
+ },
+ {
+  "text": "from",
+  "start": 23.58,
+  "end": 24.46
+ },
+ {
+  "text": "the",
+  "start": 24.46,
+  "end": 24.64
+ },
+ {
+  "text": "moment",
+  "start": 24.64,
+  "end": 24.92
+ },
+ {
+  "text": "you",
+  "start": 24.92,
+  "end": 25.14
+ },
+ {
+  "text": "are",
+  "start": 25.14,
+  "end": 25.34
+ },
+ {
+  "text": "born",
+  "start": 25.34,
+  "end": 25.64
+ },
+ {
+  "text": "to",
+  "start": 25.64,
+  "end": 26.52
+ },
+ {
+  "text": "the",
+  "start": 26.52,
+  "end": 26.68
+ },
+ {
+  "text": "moment",
+  "start": 26.68,
+  "end": 26.98
+ },
+ {
+  "text": "that",
+  "start": 26.98,
+  "end": 27.16
+ },
+ {
+  "text": "you",
+  "start": 27.16,
+  "end": 27.34
+ },
+ {
+  "text": "die?",
+  "start": 27.34,
+  "end": 27.68
+ },
+ {
+  "text": "it",
+  "start": 27.68,
+  "end": 28.5
+ },
+ {
+  "text": "has",
+  "start": 28.5,
+  "end": 28.72
+ },
+ {
+  "text": "a",
+  "start": 28.72,
+  "end": 28.94
+ },
+ {
+  "text": "cheat",
+  "start": 28.94,
+  "end": 29.12
+ },
+ {
+  "text": "code",
+  "start": 29.12,
+  "end": 29.32
+ },
+ {
+  "text": "for",
+  "start": 29.32,
+  "end": 29.56
+ },
+ {
+  "text": "every",
+  "start": 29.56,
+  "end": 30.0
+ },
+ {
+  "text": "single",
+  "start": 30.0,
+  "end": 30.48
+ },
+ {
+  "text": "step",
+  "start": 30.48,
+  "end": 30.86
+ },
+ {
+  "text": "in",
+  "start": 30.86,
+  "end": 31.16
+ },
+ {
+  "text": "your",
+  "start": 31.16,
+  "end": 31.36
+ },
+ {
+  "text": "life",
+  "start": 31.36,
+  "end": 31.86
+ },
+ {
+  "text": "there's",
+  "start": 31.86,
+  "end": 33.28
+ },
+ {
+  "text": "no",
+  "start": 33.28,
+  "end": 33.42
+ },
+ {
+  "text": "other",
+  "start": 33.42,
+  "end": 33.76
+ },
+ {
+  "text": "religions",
+  "start": 33.76,
+  "end": 34.08
+ },
+ {
+  "text": "that",
+  "start": 34.08,
+  "end": 34.36
+ },
+ {
+  "text": "gives",
+  "start": 34.36,
+  "end": 34.62
+ },
+ {
+  "text": "you",
+  "start": 34.62,
+  "end": 34.8
+ },
+ {
+  "text": "that",
+  "start": 34.8,
+  "end": 35.1
+ },
+ {
+  "text": "cheat",
+  "start": 35.1,
+  "end": 35.54
+ },
+ {
+  "text": "code",
+  "start": 35.54,
+  "end": 36.72
+ },
+ {
+  "text": "what",
+  "start": 37.35,
+  "end": 37.6
+ },
+ {
+  "text": "the",
+  "start": 37.6,
+  "end": 37.74
+ },
+ {
+  "text": "cheat",
+  "start": 37.74,
+  "end": 37.94
+ },
+ {
+  "text": "code",
+  "start": 37.94,
+  "end": 38.18
+ },
+ {
+  "text": "bro",
+  "start": 38.18,
+  "end": 38.58
+ },
+ {
+  "text": "this",
+  "start": 38.58,
+  "end": 39.18
+ },
+ {
+  "text": "ain't",
+  "start": 39.18,
+  "end": 39.38
+ },
+ {
+  "text": "no",
+  "start": 39.38,
+  "end": 39.5
+ },
+ {
+  "text": "GTA",
+  "start": 39.5,
+  "end": 39.94
+ },
+ {
+  "text": "for",
+  "start": 39.94,
+  "end": 40.3
+ },
+ {
+  "text": "you",
+  "start": 40.3,
+  "end": 41.04
+ },
+ {
+  "text": "to",
+  "start": 41.04,
+  "end": 41.74
+ },
+ {
+  "text": "get",
+  "start": 41.74,
+  "end": 41.86
+ },
+ {
+  "text": "your",
+  "start": 41.86,
+  "end": 42.02
+ },
+ {
+  "text": "money",
+  "start": 42.02,
+  "end": 42.26
+ },
+ {
+  "text": "up",
+  "start": 42.26,
+  "end": 42.88
+ },
+ {
+  "text": "mother",
+  "start": 43.25,
+  "end": 43.62
+ },
+ {
+  "text": "get",
+  "start": 43.62,
+  "end": 43.82
+ },
+ {
+  "text": "your",
+  "start": 43.82,
+  "end": 44.02
+ },
+ {
+  "text": "deeds",
+  "start": 44.02,
+  "end": 44.28
+ },
+ {
+  "text": "up",
+  "start": 44.28,
+  "end": 44.6
+ },
+ {
+  "text": "how",
+  "start": 44.6,
+  "end": 45.16
+ },
+ {
+  "text": "about",
+  "start": 45.16,
+  "end": 45.34
+ },
+ {
+  "text": "that",
+  "start": 45.34,
+  "end": 45.74
+ },
+ {
+  "text": "get",
+  "start": 45.74,
+  "end": 46.22
+ },
+ {
+  "text": "your",
+  "start": 46.22,
+  "end": 46.4
+ },
+ {
+  "text": "deeds",
+  "start": 46.4,
+  "end": 46.64
+ },
+ {
+  "text": "up",
+  "start": 46.64,
+  "end": 47.06
+ },
+ {
+  "text": "stick",
+  "start": 47.06,
+  "end": 47.68
+ },
+ {
+  "text": "to",
+  "start": 47.68,
+  "end": 47.82
+ },
+ {
+  "text": "your",
+  "start": 47.82,
+  "end": 48.0
+ },
+ {
+  "text": "five",
+  "start": 48.0,
+  "end": 48.16
+ },
+ {
+  "text": "daily",
+  "start": 48.16,
+  "end": 48.44
+ },
+ {
+  "text": "prayers",
+  "start": 48.44,
+  "end": 48.92
+ },
+ {
+  "text": "you",
+  "start": 48.92,
+  "end": 49.54
+ },
+ {
+  "text": "know",
+  "start": 49.54,
+  "end": 49.66
+ }
+]
