@@ -87,3 +87,4 @@ Wird bei jedem kuenftigen Video angewendet. Neue Eintraege oben, mit Datum und V
 57c. (2026-12-15) Redner-Fenster BREITER (nicht hoeher): x -10, w 1100, h 640. Hoeher war falsch verstanden. Standard im schwarzen Look.
 57d. (2026-12-15) Redner-Fenster weiter unten (y 440), Icon+Wort ab y 1140. Karim: "so ist sehr gut".
 58. (2026-12-16) Karim: ab jetzt bei den Clips nicht zu viel rausschneiden, nur wenn noetig oder wenn er es sagt. Lange Pausen kuerzen ist ok, Inhalt bleibt drin; inhaltliche Schnitte nur bei Pflicht-Gruenden (unbelegt/falsch) und dann im Bericht nennen.
+59. (2026-12-16) Karim: Antworten kurz halten, nicht zu viel Text auf einmal, sonst wird es zu lang auf dem Handy.
