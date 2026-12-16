@@ -1,0 +1,906 @@
+{
+ "version": 2,
+ "slug": "ayman-7",
+ "fps": 30,
+ "totalSeconds": 49.48,
+ "durationInFrames": 1485,
+ "lead": "#FF2B2B",
+ "leadDeep": "#FF2B2B",
+ "look": "black",
+ "core": true,
+ "rahmen": "leuchten",
+ "clipFile": "clips/ayman-7.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": true,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1185,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Why",
+        "at": 0,
+        "end": 0.3
+       },
+       {
+        "text": "are",
+        "at": 0.3,
+        "end": 0.54
+       },
+       {
+        "text": "we",
+        "at": 0.54,
+        "end": 0.74
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "continuing",
+        "at": 0.74,
+        "end": 1.18
+       },
+       {
+        "text": "our",
+        "at": 1.18,
+        "end": 1.66
+       },
+       {
+        "text": "lives",
+        "at": 1.66,
+        "end": 2.08
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 2.4
+  },
+  {
+   "type": "typo",
+   "from": 2.4,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "like",
+        "at": 2.08,
+        "end": 2.3
+       },
+       {
+        "text": "Allah",
+        "at": 2.3,
+        "end": 2.6
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "cannot",
+        "at": 3.46,
+        "end": 4.06
+       },
+       {
+        "text": "see",
+        "at": 4.06,
+        "end": 4.7
+       },
+       {
+        "text": "us",
+        "at": 4.7,
+        "end": 5.1
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 5.96
+  },
+  {
+   "type": "typo",
+   "from": 5.96,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "sinning",
+        "at": 6.06,
+        "end": 6.04
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "there",
+        "at": 6.04,
+        "end": 6.56
+       },
+       {
+        "text": "will",
+        "at": 6.56,
+        "end": 6.7
+       },
+       {
+        "text": "come",
+        "at": 6.7,
+        "end": 6.88
+       },
+       {
+        "text": "a",
+        "at": 6.88,
+        "end": 7.04
+       },
+       {
+        "text": "day",
+        "at": 7.04,
+        "end": 7.42
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 7.92
+  },
+  {
+   "type": "typo",
+   "from": 7.92,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "50,000",
+        "at": 8.96,
+        "end": 9.32
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "years",
+        "at": 9.74,
+        "end": 9.96
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 8.96,
+    "text": "فِى يَوْمٍ كَانَ مِقْدَارُهُۥ خَمْسِينَ أَلْفَ سَنَةٍ",
+    "y": 1430,
+    "size": 56,
+    "label": "al-Maʿārij 70:4"
+   },
+   "to": 12
+  },
+  {
+   "type": "typo",
+   "from": 12,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "naked,",
+        "at": 12.2,
+        "end": 12.72
+       }
+      ],
+      "size": "l"
+     },
+     {
+      "w": [
+       {
+        "text": "uncircumcised",
+        "at": 13.66,
+        "end": 14.52
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 12.2,
+    "text": "تُحْشَرُونَ حُفَاةً عُرَاةً غُرْلًا",
+    "y": 1430,
+    "size": 56,
+    "label": "Ṣaḥīḥ al-Bukhārī 6527"
+   },
+   "to": 14.32
+  },
+  {
+   "type": "typo",
+   "from": 14.32,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "you're",
+        "at": 14.52,
+        "end": 15.2
+       },
+       {
+        "text": "going",
+        "at": 15.2,
+        "end": 15.36
+       },
+       {
+        "text": "to",
+        "at": 15.36,
+        "end": 15.56
+       },
+       {
+        "text": "be",
+        "at": 15.56,
+        "end": 15.72
+       },
+       {
+        "text": "stood",
+        "at": 15.72,
+        "end": 16.04
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "in",
+        "at": 16.04,
+        "end": 16.24
+       },
+       {
+        "text": "front",
+        "at": 16.24,
+        "end": 16.36
+       },
+       {
+        "text": "of",
+        "at": 16.36,
+        "end": 16.52
+       },
+       {
+        "text": "Allah",
+        "at": 16.52,
+        "end": 16.9
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 17.28
+  },
+  {
+   "type": "typo",
+   "from": 17.28,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "every",
+        "at": 19.58,
+        "end": 20.34
+       },
+       {
+        "text": "single",
+        "at": 20.34,
+        "end": 20.72
+       },
+       {
+        "text": "one",
+        "at": 20.72,
+        "end": 20.98
+       },
+       {
+        "text": "of",
+        "at": 20.98,
+        "end": 21.12
+       },
+       {
+        "text": "us",
+        "at": 21.12,
+        "end": 21.34
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "lower",
+        "at": 21.7,
+        "end": 21.94
+       },
+       {
+        "text": "our",
+        "at": 21.94,
+        "end": 22.32
+       },
+       {
+        "text": "gaze",
+        "at": 22.32,
+        "end": 22.9
+       }
+      ],
+      "size": "m",
+      "lead": true
+     }
+    ]
+   },
+   "to": 22.96
+  },
+  {
+   "type": "typo",
+   "from": 22.96,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "not",
+        "at": 23.34,
+        "end": 23.44
+       },
+       {
+        "text": "gonna",
+        "at": 23.44,
+        "end": 23.56
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "look",
+        "at": 23.56,
+        "end": 23.76
+       },
+       {
+        "text": "around",
+        "at": 23.76,
+        "end": 24.1
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 24.26
+  },
+  {
+   "type": "typo",
+   "from": 24.26,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "not",
+        "at": 25.14,
+        "end": 25.24
+       },
+       {
+        "text": "gonna",
+        "at": 25.24,
+        "end": 25.38
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "look",
+        "at": 25.38,
+        "end": 25.56
+       },
+       {
+        "text": "at",
+        "at": 25.56,
+        "end": 25.7
+       },
+       {
+        "text": "the",
+        "at": 25.7,
+        "end": 25.84
+       },
+       {
+        "text": "women",
+        "at": 25.84,
+        "end": 26.14
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 29.08
+  },
+  {
+   "type": "typo",
+   "from": 29.08,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1160,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "no",
+        "at": 29.28,
+        "end": 29.74
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 30.8
+  },
+  {
+   "type": "typo",
+   "from": 30.8,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "even",
+        "at": 31,
+        "end": 31.78
+       },
+       {
+        "text": "if",
+        "at": 31.78,
+        "end": 32
+       },
+       {
+        "text": "a",
+        "at": 32,
+        "end": 32.12
+       },
+       {
+        "text": "woman",
+        "at": 32.12,
+        "end": 32.38
+       },
+       {
+        "text": "was",
+        "at": 32.38,
+        "end": 32.66
+       },
+       {
+        "text": "pregnant",
+        "at": 32.66,
+        "end": 33.16
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "lose",
+        "at": 34.04,
+        "end": 34.3
+       },
+       {
+        "text": "her",
+        "at": 34.3,
+        "end": 34.5
+       },
+       {
+        "text": "child.",
+        "at": 34.5,
+        "end": 34.96
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 32.66,
+    "text": "وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا",
+    "y": 1430,
+    "size": 56,
+    "label": "al-Ḥajj 22:2 (Teil)"
+   },
+   "to": 35.18
+  },
+  {
+   "type": "typo",
+   "from": 35.18,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "even",
+        "at": 35.32,
+        "end": 35.68
+       },
+       {
+        "text": "if",
+        "at": 35.68,
+        "end": 35.92
+       },
+       {
+        "text": "a",
+        "at": 35.92,
+        "end": 36.08
+       },
+       {
+        "text": "child",
+        "at": 36.08,
+        "end": 36.9
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "hair",
+        "at": 40.18,
+        "end": 40.46
+       },
+       {
+        "text": "would",
+        "at": 40.46,
+        "end": 40.7
+       },
+       {
+        "text": "turn",
+        "at": 40.7,
+        "end": 40.92
+       },
+       {
+        "text": "grey.",
+        "at": 40.92,
+        "end": 41.26
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 40.18,
+    "text": "يَوْمًا يَجْعَلُ ٱلْوِلْدَٰنَ شِيبًا",
+    "y": 1430,
+    "size": 56,
+    "label": "al-Muzzammil 73:17 (Teil)"
+   },
+   "to": 42.06
+  },
+  {
+   "type": "typo",
+   "from": 42.06,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "you",
+        "at": 42.26,
+        "end": 42.44
+       },
+       {
+        "text": "think",
+        "at": 42.44,
+        "end": 42.66
+       },
+       {
+        "text": "we'll",
+        "at": 44.94,
+        "end": 45.16
+       },
+       {
+        "text": "be",
+        "at": 45.16,
+        "end": 45.3
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "prepared?",
+        "at": 45.3,
+        "end": 45.66
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 46.74
+  },
+  {
+   "type": "typo",
+   "from": 46.74,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Nah",
+        "at": 46.89,
+        "end": 47.24
+       },
+       {
+        "text": "bro.",
+        "at": 47.24,
+        "end": 47.58
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "the",
+        "at": 47.78,
+        "end": 48.16
+       },
+       {
+        "text": "day",
+        "at": 48.16,
+        "end": 48.32
+       },
+       {
+        "text": "will",
+        "at": 48.32,
+        "end": 48.44
+       },
+       {
+        "text": "come.",
+        "at": 48.44,
+        "end": 48.76
+       }
+      ],
+      "size": "m",
+      "lead": true
+     }
+    ]
+   },
+   "to": 49.48
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0.7,
+   "b": 6.66,
+   "off": 0
+  },
+  {
+   "a": 7.3,
+   "b": 24.3,
+   "off": 5.96
+  },
+  {
+   "a": 25.22,
+   "b": 37.44,
+   "off": 22.96
+  },
+  {
+   "a": 38.26,
+   "b": 49.82,
+   "off": 35.18
+  },
+  {
+   "a": 50.7,
+   "b": 51.64,
+   "off": 46.74
+  },
+  {
+   "a": 52.9,
+   "b": 54.1,
+   "off": 47.68
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "swish",
+   "at": 2.34,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 5.9,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 7.86,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 11.94,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 14.26,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 17.22,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 22.9,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 24.2,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 29.02,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 30.74,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 35.12,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 42,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 46.68,
+   "gain": -2
+  },
+  {
+   "file": "riser",
+   "at": 47.75,
+   "gain": -4
+  }
+ ]
+}
