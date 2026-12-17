@@ -22,8 +22,8 @@ export const clip = {
   scenes: [
     { type: "typo", start: 0, bg: "dark", speaker: "frame", name: true,
       block: { x: 96, y: 1185, lines: [{ w: [0], size: "l" }, { w: [2, 3, 4, 5], size: "m" }] } },
-    { type: "typo", start: 8, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [6, 7], size: "m" }, { w: [8, 9], size: "l", lead: true }] },
-      arabic: { at: 8, text: "لَعَنَ رَسُولُ اللَّهِ ﷺ الْمُتَشَبِّهِينَ مِنَ الرِّجَالِ بِالنِّسَاءِ", y: 1425, size: 50, label: "Ṣaḥīḥ al-Bukhārī 5885 (Teil)" } },
+    { type: "typo", start: 7, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [6, 7], size: "m" }, { w: [8, 9], size: "l", lead: true }] },
+      arabic: { at: 7, fast: true, text: "لَعَنَ رَسُولُ اللَّهِ ﷺ الْمُتَشَبِّهِينَ مِنَ الرِّجَالِ بِالنِّسَاءِ", y: 1425, size: 50, label: "Ṣaḥīḥ al-Bukhārī 5885 (Teil)" } },
     { type: "typo", start: 10, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [10], size: "xl", lead: true }] } },
     { type: "typo", start: 11, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [12, 13, 14], size: "m" }, { w: [15], size: "l", lead: true }] } },
     { type: "typo", start: 18, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [18, 19], size: "l" }] } },

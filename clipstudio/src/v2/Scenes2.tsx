@@ -11,7 +11,7 @@ export type Scene2 = {
   grade?: "dark" | "light"; fx?: boolean;
   anchor?: { before: Wd2; w: Wd2[]; sub: Wd2[] };
   block?: { x: number; y: number; lines: Line[] };
-  arabic?: { at: number; text: string; y: number; x?: number; size: number; align?: "left" | "right"; translit?: Wd2[]; label?: string };
+  arabic?: { at: number; text: string; y: number; x?: number; size: number; align?: "left" | "right"; translit?: Wd2[]; label?: string; fast?: boolean };
   header?: Wd2[]; rows?: { icon: string; w: Wd2[] }[]; chunks?: { w: Wd2[]; keys: number[] }[];
   numeral?: { text: string; at: number }; strikeAt?: number;
   icons?: { name: string; w: Wd2[]; lead?: boolean }[];
@@ -20,7 +20,7 @@ type P = { t: number; s: Scene2; lead: string; src: string; speakerName: string 
 const softOf = (bg: Bg) => (bg === "light" ? "rgba(16,21,34,0.72)" : "rgba(255,255,255,0.78)");
 
 const Arabic: React.FC<{ t: number; a: NonNullable<Scene2["arabic"]>; color: string; soft: string }> = ({ t, a, color, soft }) => {
-  const k = r(t, a.at - 0.05, a.at + 0.9, 0, 1, inOut);
+  const k = r(t, a.at - 0.05, a.at + (a.fast ? 0.5 : 0.9), 0, 1, inOut); // fast: kurze Szene, schneller einblenden
   const right = (a.align ?? "right") === "right";
   return (
     <div style={{ position: "absolute", left: a.x ?? 96, width: MAXW, top: a.y, textAlign: right ? "right" : "left" }}>
