@@ -102,7 +102,7 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 
 ## Start-Regel: Hook (Karim, 2026-12-17)
 - Analyse: die meisten springen in Sekunde 1 ab. Deshalb: Frame 0 darf nicht ruhig sein, die ersten Woerter sind gross.
-- Umgesetzt (schwarzer Look, `clip.opening: false` schaltet aus): Redner-Fenster zoomt in den ersten 0,5 s von 1,12 auf 1 (`Speaker2`), das erste Wort steht schon auf Bild 0, die erste Zeile wird auf mindestens `l` gesetzt, wenn sie <= 12 Zeichen hat (sonst warnt `v2.mjs` mit `START:`: Zeile kuerzen oder teilen).
+- Umgesetzt (schwarzer Look, `clip.opening: false` schaltet aus): Redner-Fenster zoomt in den ersten 0,5 s von 1,12 auf 1 (`Speaker2`), das erste Wort steht schon auf Bild 0, die erste Zeile wird auf mindestens `l` gesetzt, wenn sie <= 11 Zeichen hat (m bricht ab ca. 21 Zeichen um) (sonst warnt `v2.mjs` mit `START:`: Zeile kuerzen oder teilen).
 - Redner spricht ab 0,0 s. Karim liefert die starke Eroeffnungsaussage, wir schneiden nicht dafuer um.
 - Gilt nur fuer neue Clips, nichts neu rendern. Immer Verbesserungspotenzial suchen, kleine Justierungen.
 

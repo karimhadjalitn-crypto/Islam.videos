@@ -13,17 +13,19 @@ if (!slug) { console.error("Aufruf: node clipstudio/scripts/regeln.mjs <slug>");
 const content = join(studio, "content", slug);
 const { clip } = await import(pathToFileURL(join(content, "clip.mjs")).href);
 const words = JSON.parse(readFileSync(join(content, "words.json"), "utf8"));
-const MAXC = { s: 35, m: 21, l: 12, xl: 8, xxl: 6 }; // Zeichen pro Zeile (Naeherung aus CLAUDE.md)
+const MAXC = { s: 35, m: 20, l: 11, xl: 8, xxl: 6 }; // Zeichen pro Zeile, gemessen an ayman-10 (m 24 und l 12-13 brachen um)
 const rot = [], frage = [];
 
 // 1. Textzeilen: hoechstens 2 Zeilen pro Block, Zeichenlaenge je Groesse
 for (const [i, s] of (clip.scenes ?? []).entries()) {
   const lines = s.block?.lines ?? [];
-  if (lines.length > 2) rot.push(`Szene ${i}: ${lines.length} Zeilen (max 2)`);
-  for (const l of lines) {
-    const txt = l.w.map((k) => (words[k]?.text ?? "").replace(/[.,;:!?]+$/, "")).join(" ");
-    if (txt.length > (MAXC[l.size] ?? 99) * 1.3) rot.push(`Szene ${i}: Zeile "${txt}" zu lang fuer ${l.size} (${txt.length} Zeichen)`);
-  }
+  // sichtbare Zeilen schaetzen: eine Zeile, die laenger als MAXC ist, bricht um. Zusammen hoechstens 2.
+  const vis = lines.map((l) => {
+    const txt = l.w.map((k) => (clip.replace?.[k] ?? words[k]?.text ?? "").replace(/[.,;:!?]+$/, "")).filter(Boolean).join(" ");
+    return { txt, size: l.size, n: Math.max(1, Math.ceil(txt.length / (MAXC[l.size] ?? 99))) };
+  });
+  const total = vis.reduce((a, v) => a + v.n, 0);
+  if (total > 2) rot.push(`Szene ${i}: ca. ${total} sichtbare Zeilen (max 2): ${vis.map((v) => `"${v.txt}" (${v.size}, ${v.txt.length} Zeichen)`).join(" + ")}`);
   if (s.arabic && (s.arabic.y < 1360 || s.arabic.y > 1430)) rot.push(`Szene ${i}: Arabisch y ${s.arabic.y} ausserhalb 1360-1430`);
 }
 

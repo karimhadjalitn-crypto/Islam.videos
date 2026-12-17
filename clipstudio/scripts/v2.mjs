@@ -58,8 +58,8 @@ export function buildTimelineV2(clip, raw) {
   if (clip.look === "black" && clip.opening !== false && scenes[0].block) {
     const L0 = scenes[0].block.lines[0], txt = L0.w.map((w) => w.text.replace(/[.,;:!?]+$/, "")).join(" ");
     if (L0.size === "s" || L0.size === "m") {
-      if (txt.length <= 12) L0.size = "l";
-      else console.warn(`START: erste Zeile "${txt}" ist klein (${L0.size}) und zu lang fuer gross -> Zeile auf <= 12 Zeichen kuerzen oder auf zwei Zeilen verteilen, damit die ersten Woerter gross sind.`);
+      if (txt.length <= 11) L0.size = "l";
+      else console.warn(`START: erste Zeile "${txt}" ist klein (${L0.size}) und zu lang fuer gross -> Zeile auf <= 11 Zeichen kuerzen oder auf zwei Zeilen verteilen, damit die ersten Woerter gross sind.`);
     }
     L0.w[0].at = Math.min(L0.w[0].at, -0.4);
   }

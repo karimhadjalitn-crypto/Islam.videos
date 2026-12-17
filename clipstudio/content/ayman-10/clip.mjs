@@ -1,0 +1,56 @@
+// Redner-Clip ayman-10 "Change Your Life Before It's Too Late" (schwarzer Look, Lichtschein). Woerter: faster-whisper medium.en.
+// Wenig geschnitten: nur lange Pausen gekuerzt (3,0-4,5 | 6,2-7,2 | 14,8-16,2 | 17,1-18,2 | 20,3-22,3 | 27,9-29,9 | 31,4-33,2 | 41,4-43,2 | 44,5-45,6 | 48,4-49,6), kein Inhalt raus.
+// Startzeiten nach Pegel: 109 (43,15), 127 (49,5).
+// Ton unklar, nicht als Text: 79-80 ("full esteem", vermutlich "Falastin"), 56 "wallahi" nur im Ton.
+export const clip = {
+  version: 2,
+  look: "black",
+  slug: "ayman-10",
+  speaker: "Akhi Ayman",
+  source: "Akhi Ayman",
+  input: "/root/.claude/uploads/a6e69dfb-aa31-54a4-a0aa-fc543327a6a7/924313a3-Change_Your_Life_Before_Its_Too_Late_-_Akhi_Ayman.mov",
+  segments: [[0, 3.5], [4.35, 6.6], [6.97, 15.2], [15.9, 17.35], [17.88, 20.5], [21.98, 28.1], [29.55, 31.55], [32.95, 41.5], [42.95, 44.9], [45.45, 48.6], [49.45, 59.4]],
+  lead: "#FF2B2B",
+  leadDeep: "#FF2B2B",
+  replace: { 0: "", 1: "Everything", 4: "dunyā", 10: "heart.", 17: "mother.", 37: "limit.", 47: "real.", 50: "gone.", 103: "tattoos", 107: "people?", 125: "tattoos.", 145: "Allah,", 155: "tattoos." },
+  hook: {
+    context: "Ja: 'Everything in this dunya is designed to break your heart' ab 0,0 s, dann seine Mutter.",
+    lean: "Persoenlicher Verlust ('my mother's gone', 'I can't sleep') zieht rein.",
+    payoffAt: "ca. 30-55 s: Brueder wollen Tattoos wie der Westen, waehrend die Menschen in Gaza Namen auf ihre Kinder schreiben, um sie zu identifizieren.",
+    snapback: "'the only way to identify them is through the tattoos.'",
+  },
+  scenes: [
+    { type: "typo", start: 0, bg: "dark", speaker: "frame", name: true,
+      block: { x: 96, y: 1185, lines: [{ w: [1], size: "l" }, { w: [2, 3, 4], size: "m" }] } },
+    { type: "typo", start: 6, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [6, 7, 8], size: "m" }, { w: [9, 10], size: "l", lead: true }] } },
+    { type: "typo", start: 11, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [11, 12, 13, 14], size: "m" }, { w: [16, 17], size: "l", lead: true }] } },
+    { type: "typo", start: 18, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [18], size: "l" }, { w: [19, 20, 21], size: "m" }] } },
+    { type: "typo", start: 25, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [26, 27, 28], size: "m" }, { w: [35, 36, 37], size: "l", lead: true }] } },
+    { type: "typo", start: 38, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [42, 43, 44, 45], size: "m" }, { w: [46, 47], size: "l", lead: true }] } },
+    { type: "typo", start: 48, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [48, 49], size: "m" }, { w: [50], size: "xl", lead: true }] } },
+    { type: "typo", start: 51, bg: "dark", speaker: "frame", icons: [{ name: "bed", w: [52, 53] }] },
+    { type: "typo", start: 59, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [61, 62], size: "m" }, { w: [63], size: "l", lead: true }] } },
+    { type: "typo", start: 71, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [71, 72], size: "m" }, { w: [75, 76, 77], size: "m", lead: true }] } },
+    { type: "typo", start: 81, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [81, 82], size: "m" }, { w: [83, 84], size: "l", lead: true }] } },
+    { type: "typo", start: 86, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [87, 88, 89], size: "m" }, { w: [90, 91, 92, 93], size: "m", lead: true }] } },
+    { type: "typo", start: 95, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [94, 95], size: "m" }, { w: [96], size: "xl", lead: true }] } },
+    { type: "typo", start: 100, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [101, 102, 103], size: "m" }, { w: [106, 107], size: "m", lead: true }] } },
+    { type: "typo", start: 109, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [109, 110, 111], size: "m" }, { w: [112, 113, 114], size: "m" }] } },
+    { type: "typo", start: 116, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [117, 118], size: "l", lead: true }] } },
+    { type: "typo", start: 121, bg: "dark", speaker: "frame", icons: [{ name: "marker", w: [121, 122] }] },
+    { type: "typo", start: 125, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [124, 125], size: "l", lead: true }] } },
+    { type: "typo", start: 127, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [128, 129, 130], size: "m" }, { w: [131, 132, 133], size: "m" }] } },
+    { type: "typo", start: 135, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [135, 136, 137], size: "m" }, { w: [138, 139, 140], size: "l", lead: true }] } },
+    { type: "typo", start: 144, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [142, 143], size: "m" }, { w: [144, 145], size: "l", lead: true }] } },
+    { type: "typo", start: 147, bg: "dark", speaker: "frame", block: { x: 96, y: 1150, lines: [{ w: [150, 151], size: "m" }, { w: [154, 155], size: "l", lead: true }] } },
+  ],
+  verses: [],
+  hadith: [
+    { ref: "Sahih al-Bukhari 5937 (Ibn Umar), 5933 (Abu Huraira)", note: "geprueft (fawazahmed0/hadith-api, eng-bukhari): Allah hat die verflucht, die taetowiert und sich taetowieren laesst. Hintergrund fuer 'brothers getting tattoos'; im Video nicht eingeblendet, Redner zitiert ihn nicht." },
+  ],
+  claims: [
+    { text: "Eltern in Gaza schreiben die Namen ihrer Kinder auf deren Koerper, damit man sie identifizieren kann, wenn sie getoetet werden.", kind: "Tatsachenbehauptung", status: "geprueft: Al Jazeera 28.10.2023, CNN/NBC Okt. 2023 berichten das" },
+    { text: "\"Everything in this dunya is designed to break your heart.\"", kind: "Ermahnung des Redners (rhetorisch, pauschal)", status: "markiert, drin" },
+    { text: "\"I'm seeing body parts\"", kind: "persoenlich, sensibel", status: "markiert: nur Text, keine Bilder" },
+  ],
+};
