@@ -1,0 +1,672 @@
+{
+ "version": 2,
+ "slug": "ayman-9",
+ "fps": 30,
+ "totalSeconds": 37.23,
+ "durationInFrames": 1117,
+ "lead": "#FF2B2B",
+ "leadDeep": "#FF2B2B",
+ "look": "black",
+ "core": true,
+ "rahmen": "leuchten",
+ "clipFile": "clips/ayman-9.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": true,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1185,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Allah",
+        "at": 0,
+        "end": 0.42
+       },
+       {
+        "text": "told",
+        "at": 1.22,
+        "end": 1.58
+       },
+       {
+        "text": "you:",
+        "at": 1.58,
+        "end": 1.94
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "if",
+        "at": 2.28,
+        "end": 2.5
+       },
+       {
+        "text": "you",
+        "at": 2.5,
+        "end": 3.48
+       },
+       {
+        "text": "forget",
+        "at": 3.48,
+        "end": 4
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 4.42
+  },
+  {
+   "type": "typo",
+   "from": 4.42,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1160,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "remembrance",
+        "at": 4.62,
+        "end": 5.14
+       },
+       {
+        "text": "of",
+        "at": 5.14,
+        "end": 5.5
+       },
+       {
+        "text": "Me,",
+        "at": 5.5,
+        "end": 5.88
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 6.14
+  },
+  {
+   "type": "typo",
+   "from": 6.14,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "forget",
+        "at": 6.9,
+        "end": 7.18
+       },
+       {
+        "text": "yourself.",
+        "at": 7.18,
+        "end": 7.76
+       }
+      ],
+      "size": "m",
+      "lead": true
+     }
+    ]
+   },
+   "arabic": {
+    "at": 6.9,
+    "text": "نَسُوا۟ ٱللَّهَ فَأَنسَىٰهُمْ أَنفُسَهُمْ",
+    "y": 1370,
+    "size": 60,
+    "label": "al-Ḥashr 59:19 (Teil)"
+   },
+   "to": 7.88
+  },
+  {
+   "type": "typo",
+   "from": 7.88,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "You're",
+        "at": 8.06,
+        "end": 8.38
+       },
+       {
+        "text": "depressed",
+        "at": 8.38,
+        "end": 8.78
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "because",
+        "at": 8.78,
+        "end": 9.14
+       },
+       {
+        "text": "you",
+        "at": 9.14,
+        "end": 9.32
+       },
+       {
+        "text": "forgot",
+        "at": 9.32,
+        "end": 9.6
+       },
+       {
+        "text": "Allah.",
+        "at": 9.6,
+        "end": 9.94
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 10.7
+  },
+  {
+   "type": "typo",
+   "from": 10.7,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "You're",
+        "at": 10.9,
+        "end": 11.2
+       },
+       {
+        "text": "upset",
+        "at": 11.2,
+        "end": 11.54
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "forgot",
+        "at": 12.08,
+        "end": 12.44
+       },
+       {
+        "text": "Allah.",
+        "at": 12.44,
+        "end": 12.8
+       }
+      ],
+      "size": "m",
+      "lead": true
+     }
+    ]
+   },
+   "to": 18.4
+  },
+  {
+   "type": "typo",
+   "from": 18.4,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "We",
+        "at": 18.52,
+        "end": 18.78
+       },
+       {
+        "text": "forget",
+        "at": 18.78,
+        "end": 19.22
+       },
+       {
+        "text": "what",
+        "at": 19.22,
+        "end": 20.44
+       },
+       {
+        "text": "Allah",
+        "at": 20.44,
+        "end": 20.7
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "has",
+        "at": 21.46,
+        "end": 21.78
+       },
+       {
+        "text": "made",
+        "at": 21.78,
+        "end": 22.12
+       },
+       {
+        "text": "ḥalāl.",
+        "at": 23.5,
+        "end": 24.02
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 24.22
+  },
+  {
+   "type": "typo",
+   "from": 24.22,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "We",
+        "at": 24.42,
+        "end": 24.7
+       },
+       {
+        "text": "neglect",
+        "at": 24.7,
+        "end": 25.12
+       },
+       {
+        "text": "the",
+        "at": 25.12,
+        "end": 25.34
+       },
+       {
+        "text": "ḥalāl",
+        "at": 25.34,
+        "end": 25.74
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "and",
+        "at": 25.74,
+        "end": 26.18
+       },
+       {
+        "text": "we",
+        "at": 26.18,
+        "end": 26.34
+       },
+       {
+        "text": "run.",
+        "at": 26.34,
+        "end": 26.7
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 27
+  },
+  {
+   "type": "typo",
+   "from": 27,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "instead",
+        "at": 27.2,
+        "end": 27.72
+       },
+       {
+        "text": "of",
+        "at": 27.72,
+        "end": 27.94
+       },
+       {
+        "text": "fleeing",
+        "at": 27.94,
+        "end": 28.3
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "to",
+        "at": 28.3,
+        "end": 28.6
+       },
+       {
+        "text": "Allah",
+        "at": 28.6,
+        "end": 28.9
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 27.94,
+    "text": "فَفِرُّوٓا۟ إِلَى ٱللَّهِ",
+    "y": 1360,
+    "size": 64,
+    "label": "adh-Dhāriyāt 51:50 (Teil)"
+   },
+   "to": 29.32
+  },
+  {
+   "type": "typo",
+   "from": 29.32,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "the",
+        "at": 30.36,
+        "end": 30.54
+       },
+       {
+        "text": "ḥarām",
+        "at": 30.54,
+        "end": 30.82
+       }
+      ],
+      "size": "l",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "for",
+        "at": 30.82,
+        "end": 31.06
+       },
+       {
+        "text": "what?",
+        "at": 31.06,
+        "end": 31.46
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 31.62
+  },
+  {
+   "type": "typo",
+   "from": 31.62,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "for",
+        "at": 31.81,
+        "end": 32.05
+       },
+       {
+        "text": "a",
+        "at": 32.05,
+        "end": 32.21
+       },
+       {
+        "text": "little",
+        "at": 32.21,
+        "end": 32.37
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "buzz",
+        "at": 32.37,
+        "end": 32.85
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 33.03
+  },
+  {
+   "type": "typo",
+   "from": 33.03,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "icons": [
+    {
+     "name": "glass",
+     "lead": false,
+     "w": [
+      {
+       "text": "clubs",
+       "at": 33.37,
+       "end": 33.85
+      }
+     ]
+    },
+    {
+     "name": "cash",
+     "lead": false,
+     "w": [
+      {
+       "text": "money",
+       "at": 34.59,
+       "end": 34.95
+      }
+     ]
+    },
+    {
+     "name": "masjid",
+     "lead": false,
+     "w": [
+      {
+       "text": "masājid",
+       "at": 35.49,
+       "end": 35.97
+      },
+      {
+       "text": "are",
+       "at": 35.97,
+       "end": 36.11
+      },
+      {
+       "text": "free.",
+       "at": 36.11,
+       "end": 36.43
+      }
+     ]
+    }
+   ],
+   "to": 37.23
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0,
+   "b": 7.88,
+   "off": 0
+  },
+  {
+   "a": 9.7,
+   "b": 20.22,
+   "off": 7.88
+  },
+  {
+   "a": 21.28,
+   "b": 34.5,
+   "off": 18.4
+  },
+  {
+   "a": 35.75,
+   "b": 37.16,
+   "off": 31.619999999999997
+  },
+  {
+   "a": 39.7,
+   "b": 43.3,
+   "off": 33.029999999999994
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "swish",
+   "at": 4.36,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 6.08,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 7.82,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 10.64,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 18.34,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 24.16,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 26.94,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 29.26,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 31.56,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 32.97,
+   "gain": -2
+  },
+  {
+   "file": "riser",
+   "at": 35.5,
+   "gain": -4
+  }
+ ]
+}
