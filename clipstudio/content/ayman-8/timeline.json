@@ -1,0 +1,860 @@
+{
+ "version": 2,
+ "slug": "ayman-8",
+ "fps": 30,
+ "totalSeconds": 39.22,
+ "durationInFrames": 1177,
+ "lead": "#22E07A",
+ "leadDeep": "#22E07A",
+ "look": "black",
+ "core": true,
+ "rahmen": "leuchten",
+ "clipFile": "clips/ayman-8.mp4",
+ "speaker": "Akhi Ayman",
+ "scenes": [
+  {
+   "type": "typo",
+   "from": 0,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": true,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1185,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "your",
+        "at": 0.24,
+        "end": 0.46
+       },
+       {
+        "text": "cheat",
+        "at": 0.46,
+        "end": 0.66
+       },
+       {
+        "text": "code",
+        "at": 0.66,
+        "end": 0.86
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "in",
+        "at": 0.86,
+        "end": 1.06
+       },
+       {
+        "text": "this",
+        "at": 1.06,
+        "end": 1.24
+       },
+       {
+        "text": "life",
+        "at": 1.24,
+        "end": 1.68
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 2.14
+  },
+  {
+   "type": "typo",
+   "from": 2.14,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1160,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "2",
+        "at": 2.34,
+        "end": 2.58
+       },
+       {
+        "text": "4",
+        "at": 2.58,
+        "end": 2.96
+       },
+       {
+        "text": "4",
+        "at": 2.96,
+        "end": 3.32
+       },
+       {
+        "text": "3",
+        "at": 3.32,
+        "end": 3.58
+       },
+       {
+        "text": "4",
+        "at": 3.58,
+        "end": 4.04
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 5.3
+  },
+  {
+   "type": "typo",
+   "from": 5.3,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "2",
+        "at": 5.5,
+        "end": 6.2
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "Fajr",
+        "at": 6.42,
+        "end": 6.84
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 7.42
+  },
+  {
+   "type": "typo",
+   "from": 7.42,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "4",
+        "at": 7.62,
+        "end": 7.68
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "Ẓuhr",
+        "at": 7.98,
+        "end": 8.7
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 8.56
+  },
+  {
+   "type": "typo",
+   "from": 8.56,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "4",
+        "at": 8.76,
+        "end": 9.06
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "ʿAṣr",
+        "at": 9.32,
+        "end": 9.76
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 9.92
+  },
+  {
+   "type": "typo",
+   "from": 9.92,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "3",
+        "at": 10.12,
+        "end": 10.4
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "Maghrib",
+        "at": 10.7,
+        "end": 11.16
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 11.44
+  },
+  {
+   "type": "typo",
+   "from": 11.44,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "4",
+        "at": 11.64,
+        "end": 11.86
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "ʿIshāʾ",
+        "at": 12.1,
+        "end": 12.48
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 12.64
+  },
+  {
+   "type": "typo",
+   "from": 12.64,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "You",
+        "at": 12.84,
+        "end": 12.98
+       },
+       {
+        "text": "stick",
+        "at": 12.98,
+        "end": 13.18
+       },
+       {
+        "text": "to",
+        "at": 13.18,
+        "end": 13.32
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "this",
+        "at": 13.32,
+        "end": 13.44
+       },
+       {
+        "text": "cheat",
+        "at": 13.44,
+        "end": 13.68
+       },
+       {
+        "text": "code",
+        "at": 13.68,
+        "end": 13.86
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 17.32
+  },
+  {
+   "type": "typo",
+   "from": 17.32,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Your",
+        "at": 17.47,
+        "end": 17.7
+       },
+       {
+        "text": "struggles,",
+        "at": 17.7,
+        "end": 18.2
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "trials",
+        "at": 18.6,
+        "end": 19.04
+       },
+       {
+        "text": "and",
+        "at": 19.04,
+        "end": 19.24
+       },
+       {
+        "text": "tribulations",
+        "at": 19.24,
+        "end": 19.78
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "to": 20.82
+  },
+  {
+   "type": "typo",
+   "from": 20.82,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "shapes",
+        "at": 19.78,
+        "end": 20.7
+       },
+       {
+        "text": "you",
+        "at": 20.7,
+        "end": 21.02
+       },
+       {
+        "text": "to",
+        "at": 21.02,
+        "end": 21.22
+       },
+       {
+        "text": "get",
+        "at": 21.22,
+        "end": 21.34
+       },
+       {
+        "text": "to",
+        "at": 21.34,
+        "end": 21.58
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "Jannah.",
+        "at": 21.58,
+        "end": 21.8
+       }
+      ],
+      "size": "xl",
+      "lead": true
+     }
+    ]
+   },
+   "to": 22.2
+  },
+  {
+   "type": "typo",
+   "from": 22.2,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "shapes",
+        "at": 22.7,
+        "end": 23
+       },
+       {
+        "text": "your",
+        "at": 23,
+        "end": 23.24
+       },
+       {
+        "text": "path.",
+        "at": 23.24,
+        "end": 23.62
+       },
+       {
+        "text": "It",
+        "at": 23.88,
+        "end": 24.12
+       },
+       {
+        "text": "shapes",
+        "at": 24.12,
+        "end": 24.52
+       },
+       {
+        "text": "your",
+        "at": 24.52,
+        "end": 25
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "manhood",
+        "at": 25,
+        "end": 25.88
+       }
+      ],
+      "size": "l"
+     }
+    ]
+   },
+   "to": 26.08
+  },
+  {
+   "type": "typo",
+   "from": 26.08,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "in",
+        "at": 26.22,
+        "end": 26.4
+       },
+       {
+        "text": "order",
+        "at": 26.4,
+        "end": 26.56
+       },
+       {
+        "text": "for",
+        "at": 26.56,
+        "end": 26.78
+       },
+       {
+        "text": "you",
+        "at": 26.78,
+        "end": 26.84
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "enter",
+        "at": 27.04,
+        "end": 27.16
+       },
+       {
+        "text": "Jannah.",
+        "at": 27.16,
+        "end": 27.62
+       }
+      ],
+      "size": "m",
+      "lead": true
+     }
+    ]
+   },
+   "to": 28.12
+  },
+  {
+   "type": "typo",
+   "from": 28.12,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "Don't",
+        "at": 28.32,
+        "end": 28.56
+       },
+       {
+        "text": "you",
+        "at": 28.56,
+        "end": 28.64
+       },
+       {
+        "text": "want",
+        "at": 28.64,
+        "end": 28.8
+       },
+       {
+        "text": "to",
+        "at": 28.8,
+        "end": 28.92
+       },
+       {
+        "text": "hear",
+        "at": 28.92,
+        "end": 29.06
+       },
+       {
+        "text": "Allah",
+        "at": 29.06,
+        "end": 29.28
+       }
+      ],
+      "size": "s"
+     },
+     {
+      "w": [
+       {
+        "text": "on Yawm al-Qiyāmah:",
+        "at": 31.62,
+        "end": 32.56
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 32.36
+  },
+  {
+   "type": "typo",
+   "from": 32.36,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1130,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "My",
+        "at": 33.24,
+        "end": 33.48
+       },
+       {
+        "text": "Paradise",
+        "at": 33.48,
+        "end": 33.94
+       }
+      ],
+      "size": "m",
+      "lead": true
+     },
+     {
+      "w": [
+       {
+        "text": "tranquility",
+        "at": 34.22,
+        "end": 35.04
+       },
+       {
+        "text": "and",
+        "at": 35.04,
+        "end": 36.02
+       },
+       {
+        "text": "peace.",
+        "at": 36.02,
+        "end": 36.3
+       }
+      ],
+      "size": "s"
+     }
+    ]
+   },
+   "arabic": {
+    "at": 33.24,
+    "text": "وَٱدْخُلِى جَنَّتِى",
+    "y": 1370,
+    "size": 64,
+    "label": "al-Fajr 89:30"
+   },
+   "to": 36.84
+  },
+  {
+   "type": "typo",
+   "from": 36.84,
+   "bg": "dark",
+   "speaker": "frame",
+   "name": false,
+   "fx": true,
+   "grade": "dark",
+   "block": {
+    "x": 96,
+    "y": 1150,
+    "lines": [
+     {
+      "w": [
+       {
+        "text": "seek",
+        "at": 37.04,
+        "end": 37.2
+       },
+       {
+        "text": "tranquility",
+        "at": 37.2,
+        "end": 37.78
+       }
+      ],
+      "size": "m"
+     },
+     {
+      "w": [
+       {
+        "text": "in",
+        "at": 37.78,
+        "end": 37.94
+       },
+       {
+        "text": "this",
+        "at": 37.94,
+        "end": 38.06
+       },
+       {
+        "text": "dunya?",
+        "at": 38.06,
+        "end": 38.34
+       }
+      ],
+      "size": "m"
+     }
+    ]
+   },
+   "to": 39.22
+  }
+ ],
+ "loop": {
+  "mode": "echo",
+  "echoSeconds": 0.5
+ },
+ "segments": [
+  {
+   "a": 0.3,
+   "b": 17.62,
+   "off": 0
+  },
+  {
+   "a": 18.4,
+   "b": 27.16,
+   "off": 17.32
+  },
+  {
+   "a": 27.76,
+   "b": 40.3,
+   "off": 26.080000000000002
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom",
+   "at": 0,
+   "gain": -3
+  },
+  {
+   "file": "swish",
+   "at": 2.08,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 5.24,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 7.36,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 8.5,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 9.86,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 11.38,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 12.58,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 17.26,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 20.76,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 22.14,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 26.02,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 28.06,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 32.3,
+   "gain": -2
+  },
+  {
+   "file": "swish",
+   "at": 36.78,
+   "gain": -2
+  },
+  {
+   "file": "riser",
+   "at": 37.49,
+   "gain": -4
+  }
+ ]
+}
