@@ -110,4 +110,4 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 - Transkript, Schnitt, Zeitplan, Mix, Render, Mux: lokale Skripte, kein Modell.
 - Regelpruefung: `node clipstudio/scripts/regeln.mjs <slug>`. Rot = Regelverstoss (Zeilen, Zeichen, Arabisch, Start). Gelb "FRAGE" = offene Quelle oder Aussage, nur melden, nicht selbst blockieren; Karim wird gefragt.
 - Design (clip.mjs, Hook, Szenen): nur Opus.
-- Quellen und Aussagen (Verse, Hadith, Tafsir, Aussagen des Redners): immer inhaltlich geprueft, nur vom starken Modell. Ein Pruefvermerk im Feld `note` oder `status` ("geprueft ...") schliesst die Frage.
+- Quellen (Verse, Hadith, Tafsir): immer inhaltlich geprueft, nur vom starken Modell. Sonstige Aussagen des Redners NICHT einzeln recherchieren (Karim, 2026-12-17: schneller arbeiten); `claims` nur fuer offensichtlich heikle Stellen. Ein Pruefvermerk im Feld `note` oder `status` ("geprueft ...") schliesst die Frage.
