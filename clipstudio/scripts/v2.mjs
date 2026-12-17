@@ -53,6 +53,16 @@ export function buildTimelineV2(clip, raw) {
     if (dwell < 0.5) console.warn(`LESEN: Szene ${k} ("${ws2.map((w) => w.text).join(" ")}"): letztes Wort "${last.text}" nur ${dwell.toFixed(2)} s sichtbar -> Wort streichen, Szene teilen oder mit Animation arbeiten.`);
     else if (wps > 3.2) console.warn(`LESEN: Szene ${k}: ${ws2.length} Woerter in ${dur.toFixed(1)} s (${wps.toFixed(1)}/s) ist zu schnell -> nur die wichtigsten Woerter zeigen.`);
   });
+  // Start-Regel (Karim, 2026-12-17): Frame 0 darf nicht ruhig sein, die ersten Woerter gross. Erstes Wort steht schon auf Bild 0,
+  // erste Zeile mindestens "l" (nur wenn sie als "l" in die Breite passt), Redner-Fenster zoomt in den ersten 0,5 s ein (Speaker2).
+  if (clip.look === "black" && clip.opening !== false && scenes[0].block) {
+    const L0 = scenes[0].block.lines[0], txt = L0.w.map((w) => w.text.replace(/[.,;:!?]+$/, "")).join(" ");
+    if (L0.size === "s" || L0.size === "m") {
+      if (txt.length <= 12) L0.size = "l";
+      else console.warn(`START: erste Zeile "${txt}" ist klein (${L0.size}) und zu lang fuer gross -> Zeile auf <= 12 Zeichen kuerzen oder auf zwei Zeilen verteilen, damit die ersten Woerter gross sind.`);
+    }
+    L0.w[0].at = Math.min(L0.w[0].at, -0.4);
+  }
   if (clip.look === "black") {
     const shown = scenes.filter((s) => s.speaker !== "hidden").reduce((a, s) => a + (s.to - s.from), 0) / total;
     if (shown < 0.6) console.warn(`HINWEIS: Redner nur ${(shown * 100).toFixed(0)} % der Zeit im Bild (Karim: nicht zu oft wegtun, Richtwert mind. 60 %, vor allem am Anfang mittig im Bild).`);

@@ -99,3 +99,9 @@ Einschalten mit `look: "black"` in `clip.mjs` (ayman-3/4 bleiben `dark`, nichts 
 - Redet der Redner schnell oder viel, kommt man beim Lesen nicht mit (z. B. letztes Wort nur einen Moment sichtbar). Dann: nur die wichtigsten Woerter zeigen (Fuellwoerter weglassen) oder, wenn es passt, mit einer passenden Animation arbeiten (Wort gross einblenden/halten) statt jedes Wort zu schreiben.
 - Richtwert: letztes Wort einer Szene mind. ~0,5 s sichtbar, hoechstens ~3 Woerter/s. `v2.mjs` warnt mit `LESEN:`; Warnungen vor dem Rendern abarbeiten.
 - Redner-Fenster liegt jetzt etwas weiter rechts (x 20 statt -10), damit es mittig wirkt.
+
+## Start-Regel: Hook (Karim, 2026-12-17)
+- Analyse: die meisten springen in Sekunde 1 ab. Deshalb: Frame 0 darf nicht ruhig sein, die ersten Woerter sind gross.
+- Umgesetzt (schwarzer Look, `clip.opening: false` schaltet aus): Redner-Fenster zoomt in den ersten 0,5 s von 1,12 auf 1 (`Speaker2`), das erste Wort steht schon auf Bild 0, die erste Zeile wird auf mindestens `l` gesetzt, wenn sie <= 12 Zeichen hat (sonst warnt `v2.mjs` mit `START:`: Zeile kuerzen oder teilen).
+- Redner spricht ab 0,0 s. Karim liefert die starke Eroeffnungsaussage, wir schneiden nicht dafuer um.
+- Gilt nur fuer neue Clips, nichts neu rendern. Immer Verbesserungspotenzial suchen, kleine Justierungen.
